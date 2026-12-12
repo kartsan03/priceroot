@@ -4,6 +4,7 @@ import { short, words, number } from './data.js';
 import { label } from './copy.js';
 import { bayer, canvasScene, displayUsd, mcpSmokeCard, observeBars, pairedBars, placeCredits, runMcpSmoke, studioFooter, studioHeader } from './presentation.js';
 import { paintScenes, paintSprites } from './pixel.js';
+import { valuationDecision } from './valuation.js';
 import { verifyReceipt } from './receipt.js';
 import { changeOneDigit, hex, sealFileUrl, sealedRowCheck, sealSteps, verifySavedSeal } from './seal.js';
 export { changeOneDigit, changeField, sealedRowCheck } from './seal.js';
@@ -369,74 +370,112 @@ function initShell() {
   // Change and Undo reuse the same quote. Only the newest digest may update its status.
   let receiptCheck = 0;
   const receiptTamper = $('#tamper-receipt');
-  // Verify a copy of the shown receipt with one digit of its price changed; nothing is sent anywhere.
-  receiptTamper.addEventListener('click', async () => {
-    const base = displayedQuote, on = receiptTamper.getAttribute('aria-pressed') !== 'true';
-    if (!base?.receipt) return;
+  let request;
+  const cases = $$('.quote-cases button');
+  async function verifyDisplayed(receipt, changed = false) {
     const check = ++receiptCheck;
+    status('#agent-action', 'pending', 'Checking the receipt before adding a row…');
     status('#receipt-status', 'pending', 'Checking the receipt in your browser…');
-    const receipt = on ? changeReceiptDigit(base.receipt) : base.receipt, price = receipt.decision?.price_usd;
-    if (Number.isFinite(price)) put('#quote-price', money.format(price));
-    $('#quote-price').dataset.state = on ? 'mismatch' : '';
-    receiptTamper.setAttribute('aria-pressed', String(on));
-    choiceText(receiptTamper, on ? 'Undo the change' : 'Change one digit');
     try {
       const verification = await verifyReceipt(receipt);
       if (receiptCheck !== check) return;
-      status('#receipt-status', verification.ok ? 'match' : 'mismatch', verification.ok
-        ? 'Receipt verified in your browser'
-        : 'One digit changed in the receipt. Its SHA-256 no longer matches.');
+      if (!verification.ok || !request) {
+        status('#agent-action', 'reject', 'Reject · No valuation added.');
+        status('#receipt-status', 'mismatch', changed ? 'One digit changed in the receipt. Its SHA-256 no longer matches.'
+          : !request ? 'Request unavailable.' : 'Receipt missing or invalid.');
+        return;
+      }
+      const result = valuationDecision(request, receipt);
+      const messages = {
+        hold: 'Hold · Quote conflicts with the market. No row added.',
+        reject: 'Reject · Receipt belongs to a different request.',
+        review: result.reason === 'pre_coverage' ? 'Review · Before coverage. No row added.' : 'Review · No usable point price. No row added.',
+        accept: result.row && 'Accept · Add one valuation at ' + money.format(result.row.usdPerDisplayUnit) + ' per display unit.',
+      };
+      status('#agent-action', result.action, messages[result.action]);
+      if (result.action === 'reject') status('#receipt-status', 'mismatch', 'Receipt does not match the selected request.');
+      else status('#receipt-status', 'match', 'Receipt verified in your browser');
     } catch {
-      if (receiptCheck === check) status('#receipt-status', 'error', 'Browser verification unavailable');
+      if (receiptCheck !== check) return;
+      status('#agent-action', 'reject', 'Verification unavailable · No valuation added.');
+      status('#receipt-status', 'error', 'Browser verification unavailable');
     }
+  }
+  receiptTamper.addEventListener('click', () => {
+    const base = displayedQuote, on = receiptTamper.getAttribute('aria-pressed') !== 'true';
+    if (!base?.receipt) return;
+    const receipt = on ? changeReceiptDigit(base.receipt) : base.receipt;
+    const price = receipt.decision?.price_usd;
+    if (Number.isFinite(price)) put('#quote-price', money.format(price));
+    else put('#quote-input', requestLabel(receipt.question.quoted_price_usd));
+    $('#quote-price').dataset.state = on ? 'mismatch' : '';
+    receiptTamper.setAttribute('aria-pressed', String(on));
+    choiceText(receiptTamper, on ? 'Undo the change' : 'Change one digit');
+    verifyDisplayed(receipt, on);
   });
+  function requestLabel(price) {
+    return 'SNDK · ' + money.format(price) + ' · ' + utcMinute(request.time);
+  }
   async function showQuote(result, mode) {
-    const check = ++receiptCheck;
     displayedQuote = result;
+    put('#quote-input', requestLabel(request.price_usd));
+    $('#quote-input').hidden = false;
     receiptTamper.setAttribute('aria-pressed', 'false');
     choiceText(receiptTamper, 'Change one digit');
-    receiptTamper.disabled = !result.receipt;
+    receiptTamper.disabled = !result.receipt?.question || !result.receipt?.decision;
     $('#quote-price').dataset.state = '';
     const receipt = result.receipt, decision = receipt?.decision ?? result;
     const ratio = Number.isFinite(decision.ratio) ? `${decision.ratio.toFixed(3)}×` : '';
-    put('#quote-mode', mode === 'Recorded' ? recordedAnswerLabel(receipt) : mode);
+    put('#quote-mode', mode === 'Recorded' ? 'Recorded answer' : mode);
+    put('#quote-source', mode === 'Recorded' ? recordedAnswerLabel(receipt) : 'Live MCP request');
     put('#quote-verdict', words(decision.verdict));
     const source = receipt?.source?.kind ?? result.quote_source?.kind;
     put('#quote-price', Number.isFinite(decision.price_usd) ? money.format(decision.price_usd) : '—');
     const factor = receipt?.unit?.multiplier;
     put('#quote-multiplier', Number.isFinite(factor) ? Number(factor.toPrecision(6)) + '×' : '—');
     put('#quote-cutoff', utcMinute(receipt?.evidence_cutoff));
-    put('#quote-explanation', source === 'scaled_unit' && ratio
+    put('#quote-explanation', source === 'scaled_unit' && ratio && decision.verdict === 'inconsistent'
       ? `The quote uses the raw unit and is ${ratio} the per-display-unit price.`
+      : decision.verdict === 'consistent' ? 'The quote agrees with nearby trades per display unit.'
+      : receipt?.refusal?.cause === 'pre_coverage' ? 'This event predates coverage, which starts May 1, 2026 UTC.'
       : [words(decision.explanation), ratio].filter(Boolean).join(' · ') || receipt?.refusal?.reason || '');
     put('#quote-hash', receipt?.sha256 ?? '—');
     $('.quote-result').hidden = false;
     $('#quote-loading').hidden = true;
-    status('#receipt-status', 'pending', 'Checking the receipt in your browser…');
-    try {
-      const verification = await verifyReceipt(receipt);
-      if (receiptCheck !== check) return;
-      status('#receipt-status', verification.ok ? 'match' : 'mismatch', verification.ok
-        ? 'Receipt verified in your browser'
-        : verification.reason === 'hash_mismatch' ? 'Receipt digest mismatch' : 'Receipt missing or invalid');
-    } catch {
-      if (receiptCheck === check) status('#receipt-status', 'error', 'Browser verification unavailable');
-    }
+    await verifyDisplayed(receipt);
   }
-  const recorded = getJson('runs/mcp_check_quote_sndk.json').then(readQuoteResponse)
-    .then(result => showQuote(result, 'Recorded'))
-    .catch(() => put('#quote-loading', 'Recorded answer missing.'));
   register($('#live'));
   getJson('cases/sndk_raw_quote.json').then(async preset => {
     const args = { mint: preset.mint, time: preset.time, price_usd: preset.quote.quoted_price_usd };
-    put('#quote-input', `${preset.task.context.symbol} · ${preset.display.naive} · ${args.time.slice(0, 10)} ${args.time.slice(11, 16)} UTC`);
-    $('#quote-input').hidden = false;
-    await recorded;
+    const requests = [args, { ...args, price_usd: 103.66 }, { ...args, time: '2026-04-30T23:59:59Z' }];
+    const [first, extra] = await Promise.all([
+      getJson('runs/mcp_check_quote_sndk.json').then(readQuoteResponse).catch(() => null),
+      getJson('runs/valuation.json').catch(() => []),
+    ]);
+    const results = [first, ...extra.map(receipt => ({ receipt }))];
+    function selectCase(i) {
+      request = requests[i];
+      cases.forEach((button, n) => button.setAttribute('aria-pressed', String(n === i)));
+      status('#live-status', '', live.capped ? 'Live calls used for this page.' : '');
+      return showQuote(results[i], 'Recorded');
+    }
+    request = args;
+    if (first) await selectCase(0);
+    else put('#quote-loading', 'Recorded answer missing. Try the live check.');
+    cases.forEach((button, i) => {
+      button.disabled = !results[i];
+      button.addEventListener('click', () => selectCase(i));
+    });
     liveButton.disabled = false;
     liveButton.addEventListener('click', async () => {
-      const running = live.run(args);
-      liveButton.disabled = live.disabled;
-      status('#live-status', 'pending', 'Checking the live quote…');
+      ++receiptCheck;
+      receiptTamper.disabled = true;
+      status('#agent-action', 'pending', 'Waiting for a live receipt. No row added.');
+      status('#receipt-status', 'pending', 'Checking the live quote…');
+      const running = live.run(request);
+      liveButton.disabled = true;
+      cases.forEach(button => button.disabled = true);
+      status('#live-status', '', '');
       const answer = await running;
       const states = {
         network: 'Could not reach the live check.',
@@ -446,9 +485,14 @@ function initShell() {
         capped: 'Live calls used for this page.',
       };
       if (answer.state === 'done') await showQuote(answer.result, 'Live');
+      else {
+        status('#agent-action', 'reject', 'Live check unavailable · No valuation added.');
+        status('#receipt-status', 'error', 'Select a saved example to replay its receipt.');
+      }
       const result = states[answer.state] ?? '';
       const limit = live.capped && answer.state !== 'capped' ? 'I’ve used the live calls for this page.' : '';
       status('#live-status', result ? 'error' : '', [result, limit].filter(Boolean).join(' '));
+      cases.forEach((button, i) => button.disabled = !results[i]);
       liveButton.disabled = live.disabled;
     });
   }).catch(() => status('#live-status', 'error', 'The live preset is unavailable.'));

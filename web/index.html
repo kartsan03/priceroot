@@ -54,7 +54,7 @@
         <input id="hero-ask-text" name="ask" type="text" placeholder="try a tx, mint, csv row or quote" autocomplete="off" spellcheck="false">
         <button type="submit" class="send" aria-label="Open it in the app"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 15V5M5.5 9.5 10 5l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </form>
-      <p class="hero-note"><strong class="mono" id="headline-number">1.14% median error</strong> on 1,184 matched wallet-event rows across 1,101 transactions it never saw. the hourly close is off by 11.9%.</p>
+      <p class="hero-note"><strong class="mono" id="headline-number">1.14% median error</strong> on 1,184 matched wallet-event rows across 1,101 transactions. hourly close error was 11.94%. <a href="#coverage">why only 1,184 of 2,959?</a></p>
     </section>
 
     <section class="stage" id="demo" aria-labelledby="inspector-title">
@@ -291,14 +291,21 @@
         </article>
         <article class="bento-card">
           <h3>check a quote before acting</h3>
-          <p>agents call four MCP tools over HTTP. a quote comes back with a verdict and a receipt they can hash.</p>
+          <p>choose a quote. the agent checks the receipt and decides whether to add a valuation. this replay never trades.</p>
           <div class="bento-stack">
           <article class="mini rpc" id="live" tabindex="-1" data-block aria-labelledby="live-title">
             <div class="mini-head"><strong id="live-title"><span class="faint">#</span> check_quote</strong><span class="mono faint">mcp · json-rpc</span><span class="mini-stack" aria-hidden="true"><span class="px" data-px="coin"></span><span class="px" data-px="tag"></span></span></div>
+            <p class="quote-guide">Try the agent · Choose a quote to see what enters the ledger.</p>
+            <div class="quote-cases" role="group" aria-label="Recorded SNDK requests">
+              <button type="button" aria-pressed="true" disabled>$829</button>
+              <button type="button" aria-pressed="false" disabled>$103.66</button>
+              <button type="button" aria-pressed="false" disabled>Before coverage</button>
+            </div>
             <p class="rpc-label">request · <span id="quote-mode">loading</span></p>
             <p class="rpc-req mono" id="quote-input" hidden></p>
             <p class="load-state" id="quote-loading">Loading the recorded answer.</p>
             <div class="quote-result" hidden>
+              <output id="agent-action" aria-live="polite"></output>
               <p class="rpc-label">receipt</p>
               <dl class="receipt-fields">
                 <div><dt>Verdict</dt><dd id="quote-verdict"></dd></div>
@@ -316,7 +323,7 @@
             <p class="rpc-credit"><span data-credit>Data provided by CoinGecko</span></p>
             <output class="status live-status" id="live-status" aria-live="polite"></output>
             <details class="more rpc-more"><summary>Receipt details</summary>
-              <dl class="raw-record"><dt>Receipt SHA-256</dt><dd id="quote-hash">—</dd></dl>
+              <dl class="raw-record"><dt>Source</dt><dd id="quote-source"></dd><dt>Receipt SHA-256</dt><dd id="quote-hash">—</dd></dl>
               <div id="proof-mcp"></div>
             </details>
           </article>
@@ -483,7 +490,7 @@
           </ul>
         </article>
       </div>
-      <p class="plan-note">1,184 matched wallet-event rows across 1,101 transactions from 108 wallets: 20 from 2 sealed batches and 88 from 8 fresh-wallet runs, Dec 5–10. of 1,846 non-launch rows, 1,256 had a point estimate and market reference. 72 lacked an hourly close. the Dec 10 comparison uses recorded candles after a partial run (47/48 wallets). priced rows export as a Koinly CSV. <span data-credit>Data provided by CoinGecko</span></p>
+      <p class="plan-note" id="coverage">Of 2,959 held-out rows, we excluded 1,113 at launch, 49 refusals, 17 ranges, 524 without a market reference and 72 without an hourly close. That leaves 1,184 matched wallet-event rows across 1,101 transactions from 108 wallets: 20 from 2 sealed batches and 88 from 8 fresh-wallet runs, Dec 5–10. the Dec 10 comparison uses recorded candles after a partial run (47/48 wallets). priced rows export as a Koinly CSV. <span data-credit>Data provided by CoinGecko</span></p>
       <details class="more bench-more" id="bench-more">
         <summary>Details</summary>
         <div id="home-comparison"></div>

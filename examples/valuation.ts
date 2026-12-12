@@ -1,4 +1,5 @@
 // Offline replay using the real MCP handler with recorded market responses.
+import { valuationDecision } from '../web/valuation.js';
 import { pathToFileURL } from 'node:url';
 import { createMcpHandler } from '../src/mcp.ts';
 import { verifyReceipt, type QuoteReceipt } from '../src/receipt.ts';
@@ -20,17 +21,7 @@ export async function evaluate(request: Request, read = replay, timeoutMs = 5000
     });
     const receipt = await Promise.race([read(request), timeout]);
     if (!verifyReceipt(receipt).ok) return { action: 'reject', reason: 'invalid receipt' };
-    const { question, decision, unit, sha256 } = receipt;
-    if (question.mint !== request.mint || Date.parse(question.time) !== Date.parse(request.time)
-        || question.quoted_price_usd !== request.price_usd || question.declared_unit !== 'ui') {
-      return { action: 'reject', reason: 'different request' };
-    }
-    if (decision.verdict === 'inconsistent') return { action: 'hold', reason: 'inconsistent quote' };
-    if (decision.result_type !== 'point' || decision.verdict !== 'consistent' || unit.price_unit !== 'UI'
-        || !(decision.price_usd > 0) || !(request.price_usd > 0)) {
-      return { action: 'review', reason: receipt.refusal?.cause ?? decision.result_type };
-    }
-    return { action: 'accept', row: { mint: question.mint, time: question.time, usdPerDisplayUnit: decision.price_usd, sha256 } };
+    return valuationDecision(request, receipt);
   } catch {
     return { action: 'review', reason: 'unavailable or timed out' };
   } finally {

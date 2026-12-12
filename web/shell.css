@@ -205,7 +205,7 @@ canvas.scene { position: absolute; left: 0; top: 0; display: block; image-render
 .seal-how small { color: #626269; font-size: 13px; line-height: 1.45; }
 
 /* The MCP quote receipt in the bento */
-.rpc-label { margin: 14px 2px 6px; color: #8a8a93; font: 500 11.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.rpc-label { margin: 14px 2px 6px; color: #626269; font: 500 11.5px/1.35 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
 #live { scroll-margin-top: 90px; }
 .rpc-req { padding: 9px 12px; border-radius: 12px; background: var(--soft2); font-size: 13.5px; overflow-wrap: anywhere; }
 .rpc .receipt-fields { padding: 4px 2px 2px; }
@@ -751,3 +751,16 @@ canvas.scene { position: absolute; left: 0; top: 0; display: block; image-render
   .hero h1 { font-size: 44px; }
   .h1-px { margin: 0 .16em 0 .1em; }
 }
+
+#coverage { scroll-margin-top: 110px; }
+.hero-note a { text-decoration: underline; text-underline-offset: 3px; }
+.quote-guide { font-size: 15px; line-height: 1.4; margin: 12px 0 8px; }
+.quote-cases { display: flex; flex-wrap: wrap; gap: 4px; }
+.quote-cases button { font: inherit; font-size: 13px; font-weight: 550; min-height: 40px; padding: 6px 10px; border: 0; border-radius: 10px; background: var(--soft2); color: var(--ink); cursor: pointer; }
+.quote-cases [aria-pressed=true] { background: var(--ink); color: white; }
+.quote-cases button:disabled { cursor: default; }
+#agent-action { display: block; padding: 10px 12px; margin-top: 8px; border-radius: 12px; font-size: 15px; line-height: 1.4; font-weight: 550; color: #724309; background: #fff3d3; }
+#agent-action[data-state=accept] { color: #075638; background: #ddf8eb; }
+#agent-action[data-state=reject] { color: #962342; background: #ffe6eb; }
+
+.rpc .receipt-fields dt { color: #626269; }

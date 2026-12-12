@@ -6,10 +6,12 @@
 
 Five Solana trades in two pools put SNDK at **$103.66 per display unit** within three seconds of the quote.
 The agent saw **$829**. PriceRoot traced the gap to an eightfold unit conversion and returned `inconsistent`.
-The caller decides whether to trade.
+[Replay the valuation decision](https://priceroot.cryptobebra.xyz/#live) without a key or wallet.
+Choose **$829** to hold the quote, **$103.66** to accept one valuation, or **Before coverage** to flag it for review.
+The browser and [offline caller](examples/valuation.ts) use the [same decision rules](web/valuation.js). No trade is sent.
 
 **Try breaking the evidence.** Open the [recorded quote](https://priceroot.cryptobebra.xyz/#live) and select
-**Change one digit**. The browser recomputes the receipt hash and shows the mismatch. The quote receipt is
+**$103.66**, then **Change one digit**. The digest fails and the agent rejects the row. Undo to restore it. The quote receipt is
 separate from the [daily Solana memo](#verify-in-60-seconds).
 
 | Retrospective comparison | Rows scored | PriceRoot median error | Hourly close |
@@ -17,7 +19,7 @@ separate from the [daily Solana memo](#verify-in-60-seconds).
 | [Ten runs through Dec 10](#the-measured-result) | 1,184 of 2,959 | 1.14% | 11.94% |
 | [Dec 11 follow-up](docs/BENCHMARK.md#dec-11-follow-up) | 517 of 982 | 0.31% | 3.92% |
 
-Only matched rows with a market reference and both estimates count toward the medians.
+Only matched rows with a market reference and both estimates count toward the medians. The [coverage table](docs/BENCHMARK.md) accounts for all 1,775 excluded observations in the ten-run comparison.
 PriceRoot can also return a range or explain why it declined to quote.
 
 ## Watch an agent decide which price to record
