@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="PriceRoot finds what a Solana token was worth at the second it moved, from CoinGecko API trades, or refuses and says why. Published daily and benchmark runs are sealed on Solana mainnet; live quote checks and swap recoveries return a SHA-256 receipt.">
+  <title>PriceRoot</title>
+  <script>
+    function forwardAppRoute() {
+      if (location.hash.startsWith('#/')) location.replace('app.html' + location.hash);
+    }
+    forwardAppRoute();
+    addEventListener('hashchange', forwardAppRoute);
+  </script>
+  <script>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='dark')document.documentElement.classList.add('dark');}catch{}</script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="shell.css">
+  <script type="module" src="shell.js"></script>
+</head>
+<body>
+  <header class="studio-bar" id="header"></header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <p class="avail">
+        <span>built on</span>
+        <span class="avail-item"><i class="dot-coin" aria-hidden="true"></i>coingecko api</span><b aria-hidden="true">•</b>
+        <span class="avail-item"><i class="dot-pool" aria-hidden="true"></i>geckoterminal</span><b aria-hidden="true">•</b>
+        <span class="avail-item"><i class="dot-solana" aria-hidden="true"></i>solana</span><b aria-hidden="true">•</b>
+        <span class="avail-item"><i class="dot-mcp" aria-hidden="true"></i>mcp</span>
+      </p>
+      <h1 id="headline">meet <span class="px h1-px" data-px="tag"></span> priceroot</h1>
+      <p class="hero-sub">an agent gets an $829 quote for SNDK. the market shows $103.66 per display unit. priceroot catches the 8× mismatch using <span class="chip"><i class="dot-coin" aria-hidden="true"></i>coingecko</span> and
+        <span class="chip"><i class="dot-pool" aria-hidden="true"></i>geckoterminal</span> trades. live quotes and swap recoveries get a SHA-256 receipt; published daily and benchmark runs are sealed on <span class="chip"><i class="dot-solana" aria-hidden="true"></i>solana</span> mainnet.</p>
+      <div class="hero-cta">
+        <a class="btn btn-dark" href="#live">check the $829 quote</a>
+        <div class="split">
+          <a class="btn btn-soft split-main" href="#demo" data-goto="recovered"><span class="px btn-px" data-px="tag" data-mono="#656561"></span>fix a $0 swap</a>
+          <details class="split-menu">
+            <summary class="btn btn-soft split-caret" aria-label="Pick a demo case"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="split-sheet" role="menu">
+              <button type="button" role="menuitem" data-goto="recovered"><span class="px" data-px="tag"></span><span><strong>Fix a $0 swap</strong><small>wXMR at $317.88, from 5 trades</small></span></button>
+              <button type="button" role="menuitem" data-goto="refusal"><span class="px" data-px="stop"></span><span><strong>Refuse a thin market</strong><small>LOA: $0 traded, so no price</small></span></button>
+              <button type="button" role="menuitem" data-goto="seal"><span class="px" data-px="seal"></span><span><strong>Verify daily proof</strong><small>38 wallets, checked against mainnet</small></span></button>
+            </div>
+          </details>
+        </div>
+
+      </div>
+      <form class="hero-ask" id="hero-ask" action="app.html" method="get">
+        <span class="px hero-ask-px" data-px="lens" aria-hidden="true"></span>
+        <label class="sr-only" for="hero-ask-text">Try your own transaction, mint, CSV row or quote</label>
+        <input id="hero-ask-text" name="ask" type="text" placeholder="try a tx, mint, csv row or quote" autocomplete="off" spellcheck="false">
+        <button type="submit" class="send" aria-label="Open it in the app"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 15V5M5.5 9.5 10 5l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </form>
+      <p class="hero-note"><strong class="mono" id="headline-number">1.14% median error</strong> on 1,184 matched wallet-event rows across 1,101 transactions it never saw. the hourly close is off by 11.9%.</p>
+    </section>
+
+    <section class="stage" id="demo" aria-labelledby="inspector-title">
+      <canvas class="scene" data-scene="meadow" aria-hidden="true"></canvas>
+      <div class="perch" aria-hidden="true">
+        <span class="px" data-px="lens"></span><span class="px" data-px="seal"></span><span class="px" data-px="candle"></span>
+      </div>
+      <div class="window">
+        <div class="window-bar">
+          <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+          <h2 class="window-title" id="inspector-title">price checker</h2>
+          <span class="window-hint mono">real rows from the Dec 7 sealed run</span>
+        </div>
+        <div class="inspector" id="inspector" data-mode="recovered">
+          <div class="modes" role="tablist" aria-label="What to inspect">
+            <span class="modes-ind" aria-hidden="true"></span>
+            <button type="button" role="tab" id="tab-recovered" data-mode="recovered" aria-selected="true" aria-controls="recovered"><span class="px" data-px="tag"></span>Fix a $0 swap</button>
+            <button type="button" role="tab" id="tab-refusal" data-mode="refusal" aria-selected="false" aria-controls="refusal" tabindex="-1"><span class="px" data-px="stop"></span>Refuse a thin market</button>
+            <button type="button" role="tab" id="tab-seal" data-mode="seal" aria-selected="false" aria-controls="seal" tabindex="-1"><span class="px" data-px="seal"></span>Verify daily proof <span class="tab-extra">(38 wallets)</span></button>
+          </div>
+
+          <article class="mode" id="recovered" data-block data-mode-panel="recovered" role="tabpanel" aria-labelledby="tab-recovered"
+            data-day="2026-12-07" data-wallet="9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL" data-needle='"price_usd": 317.87842533441983' data-show="price">
+            <div class="receipt" data-tone="priced">
+              <header class="receipt-head">
+                <span class="token-mark" aria-hidden="true"><span class="px" data-px="coin"></span></span>
+                <span class="token-id"><strong>wXMR</strong><small>Wrapped Monero · Dec 7, 18:57:56 UTC</small></span>
+                <span class="verdict" data-tone="priced">Recovered</span>
+              </header>
+              <p class="figure"><span class="figure-value" data-figure>$317.88</span><span class="figure-unit">per wXMR</span></p>
+              <p class="figure-why">The median of 5 trades within 7 seconds of the transfer, across 3 pools. The wallet’s own transaction is left out.</p>
+              <dl class="receipt-facts">
+                <div><dt>Pools</dt><dd>3 · spread 0.16%</dd></div>
+                <div><dt>Trades used</dt><dd>5 within ±60 s</dd></div>
+                <div><dt>Row value</dt><dd>$0.87</dd></div>
+              </dl>
+              <p class="receipt-credit"><span data-credit>Data provided by CoinGecko</span></p>
+              <div class="seal-strip">
+                <span class="px" data-px="seal" aria-hidden="true"></span>
+                <span class="seal-text"><small>SHA-256 of this run file</small><code data-digest>fba93641…556599d</code></span>
+                <output class="seal-badge" data-state="idle" aria-live="polite">checking</output>
+                <button type="button" class="seal-tamper" aria-pressed="false" disabled><span class="choice-text">Change one digit</span></button>
+              </div>
+            </div>
+            <aside class="trace" aria-label="How it found the price">
+              <p class="trace-title">how it found the price</p>
+              <ol class="trace-steps">
+                <li data-state="ok"><strong>Transaction read</strong><small>Solana mainnet · a transfer in, not signed by the wallet</small></li>
+                <li data-state="ok"><strong>Units checked</strong><small>standard SPL token, multiplier 1</small></li>
+                <li data-state="skip"><strong>Own swap</strong><small>none: a transfer has no other leg to price from</small></li>
+                <li data-state="used"><strong>Nearest trades</strong><small>5 trades in 3 pools, the furthest 7 s away</small></li>
+                <li data-state="ok"><strong>Sealed</strong><small>run file listed in pack 1bf87f89…, memo on Solana</small></li>
+              </ol>
+              <a class="trace-link" href="app.html#/row/2026-12-07/9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL/0">open the full row <span aria-hidden="true">→</span></a>
+            </aside>
+          </article>
+
+          <div class="mode" id="refusal" data-mode-panel="refusal" role="tabpanel" aria-labelledby="tab-refusal" hidden
+            data-day="2026-12-07" data-wallet="8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6" data-needle='"amount": "50694.436953"' data-show="amount">
+            <div class="receipt" data-tone="refused">
+              <header class="receipt-head">
+                <span class="token-mark" aria-hidden="true"><span class="px" data-px="stop"></span></span>
+                <span class="token-id"><strong>LOA</strong><small>Law Of Attraction · Dec 7, 14:00:07 UTC</small></span>
+                <span class="verdict" data-tone="refused">Refused</span>
+              </header>
+              <p class="figure"><span class="figure-value refused">No price</span><span class="figure-unit">thin evidence</span></p>
+              <p class="figure-why">Nobody traded LOA within 30 minutes of the transfer. Its only pool reports a $113.6M reserve and $0 traded in 24 hours.</p>
+              <dl class="receipt-facts">
+                <div><dt>Trades ±30 min</dt><dd>0 of 3 needed</dd></div>
+                <div><dt>Volume, 24 h</dt><dd>$0</dd></div>
+                <div><dt>Received</dt><dd data-figure>50,694 LOA</dd></div>
+              </dl>
+              <p class="receipt-credit"><span data-credit>Data provided by CoinGecko</span></p>
+              <div class="seal-strip">
+                <span class="px" data-px="seal" aria-hidden="true"></span>
+                <span class="seal-text"><small>SHA-256 of this run file</small><code data-digest>b7378cd2…a20f5cf</code></span>
+                <output class="seal-badge" data-state="idle" aria-live="polite">checking</output>
+                <button type="button" class="seal-tamper" aria-pressed="false" disabled><span class="choice-text">Change one digit</span></button>
+              </div>
+            </div>
+            <aside class="trace" aria-label="Why it refused">
+              <p class="trace-title">why it refused</p>
+              <ol class="trace-steps">
+                <li data-state="ok"><strong>Transaction read</strong><small>an airdrop: a transfer in, not signed by the wallet</small></li>
+                <li data-state="warn"><strong>Pool checked</strong><small>LOA / USDC, $113.6M reserve, $0 volume in 24 h</small></li>
+                <li data-state="fail"><strong>Trades near the second</strong><small>0 at ±60 s, ±5 min and ±30 min; 3 are needed</small></li>
+                <li data-state="fail"><strong>Last candle</strong><small>Jun 8, 2026, six months before the transfer</small></li>
+                <li data-state="skip"><strong>Pool price not used</strong><small>$0.002915 × 50,694 would have booked $147.77</small></li>
+              </ol>
+              <a class="trace-link" href="app.html#/row/2026-12-07/8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6/2">open the full row <span aria-hidden="true">→</span></a>
+            </aside>
+          </div>
+
+          <article class="mode" id="seal" data-block data-mode-panel="seal" role="tabpanel" aria-labelledby="tab-seal" hidden>
+            <div class="receipt" data-tone="sealed">
+              <header class="receipt-head">
+                <span class="token-mark" aria-hidden="true"><span class="px" data-px="seal"></span></span>
+                <span class="token-id"><strong id="seal-name">The newest sealed run</strong><small id="seal-intro">Loading the seal ledger.</small></span>
+                <span class="verdict" data-tone="sealed">Sealed</span>
+              </header>
+              <p class="load-state" data-loading>Loading the seal ledger.</p>
+              <div class="hash-pair">
+                <div class="hash-row"><span class="hash-label">SHA-256 of the file, computed in your browser</span><code class="hash" id="seal-hash">Ready to hash</code></div>
+                <div class="hash-row"><span class="hash-label">SHA-256 written in the Solana memo<span id="seal-when"></span></span><code class="hash" id="seal-expected">—</code></div>
+              </div>
+              <ol class="seal-how">
+                <li><strong>hash it here</strong><small>your browser downloads the pack and computes its SHA-256</small></li>
+                <li><strong>read the memo</strong><small>the same hash went into a Solana memo when the run finished</small></li>
+                <li><strong>break it</strong><small>change one digit and the two hashes stop matching</small></li>
+              </ol>
+              <div class="seal-actions">
+                <button type="button" class="btn btn-dark btn-sm" id="verify-seal" disabled>Verify on Solana</button>
+                <button type="button" class="btn btn-soft btn-sm" id="tamper-seal" aria-pressed="false" disabled><span class="choice-text">Change one digit</span></button>
+                <a class="seal-tx" id="seal-transaction" hidden rel="noreferrer">Solscan <span aria-hidden="true">↗</span></a>
+              </div>
+              <output class="status" id="seal-status" aria-live="polite">Not checked yet</output>
+            </div>
+            <aside class="trace" aria-label="What is sealed">
+              <figure class="scope" aria-labelledby="scope-title">
+                <figcaption class="scope-caption"><strong id="scope-title">Verdicts in the sealed runs</strong><span id="scope-count">Loading evidence</span></figcaption>
+                <canvas id="evidence-scope" tabindex="0" role="button" aria-label="Evidence ring. Use arrow keys to browse and Enter to pin a verdict" aria-describedby="scope-help"></canvas>
+                <div class="scope-readout">
+                  <span id="scope-mode">Verdict lens</span>
+                  <strong id="scope-token">—</strong>
+                  <span class="scope-pill" id="scope-verdict">Loading</span>
+                  <span class="scope-delta mono" id="scope-delta"></span>
+                </div>
+                <p class="scope-help"><span id="scope-help">Hover to inspect, click to pin.</span> <a id="scope-link" href="app.html#/run">Open ↗</a></p>
+                <div class="sr-only" id="scope-announcement" role="status"></div>
+              </figure>
+              <details class="audit-log"><summary>Developer audit log</summary>
+                <dl class="raw-record">
+                  <dt>Sealed file</dt><dd id="seal-file">—</dd>
+                  <dt>Solana memo</dt><dd id="seal-memo">—</dd>
+                  <dt>Ledger time</dt><dd id="seal-time">—</dd>
+                  <dt>Slot</dt><dd id="seal-slot">—</dd>
+                </dl>
+              </details>
+            </aside>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="works wrap" aria-label="Built on">
+      <p class="works-label">built on</p>
+      <ul class="works-list">
+        <li><span class="px" data-px="coin"></span>coingecko api</li>
+        <li><span class="px" data-px="chart"></span>geckoterminal</li>
+        <li><span class="px" data-px="seal"></span>solana mainnet</li>
+        <li><span class="px" data-px="lens"></span>solscan</li>
+        <li><span class="px" data-px="candle"></span>mcp</li>
+        <li><span class="px" data-px="receipt"></span>koinly csv</li>
+        <li class="works-own">or your own model key</li>
+      </ul>
+    </section>
+
+    <section class="statement wrap" aria-labelledby="statement-title">
+      <h2 class="sr-only" id="statement-title">What priceroot is</h2>
+      <p class="statement-text">ask what a token was worth <span class="inline-bots" aria-hidden="true"><span class="px" data-px="lens"></span><span class="px" data-px="seal"></span><span class="px" data-px="candle"></span></span> at the second it moved. priceroot reads the trades <span class="px inline-art" data-px="chart" aria-hidden="true"></span> and refuses when the market can’t say <span class="px inline-art" data-px="receipt" aria-hidden="true"></span>.</p>
+    </section>
+
+    <section class="jobs wrap" aria-labelledby="jobs-title">
+      <div class="jobs-scene">
+        <canvas class="scene" data-scene="sea" aria-hidden="true"></canvas>
+        <div class="jobs-card">
+          <h2 id="jobs-title">six checks behind every price.</h2>
+          <p class="lede">one row, one question, one answer. each check runs before a price is allowed out.</p>
+          <ul class="jobs-grid">
+            <li><span class="px" data-px="lens"></span><div><h3>find the right token</h3><p>matches a ticker-only CSV row to one token by amount and time, not to the first search hit.</p></div></li>
+            <li><span class="px" data-px="stop"></span><div><h3>check the units</h3><p>catches Token-2022 scaled amounts, where one pool quotes per raw unit and another per display unit.</p></div></li>
+            <li><span class="px" data-px="seal"></span><div><h3>use the swap’s own price</h3><p>if the row’s own swap set the price, the other side of that swap is the answer.</p></div></li>
+            <li><span class="px" data-px="candle"></span><div><h3>or the nearest trades</h3><p>otherwise the median of other wallets’ trades around that second, the wallet’s own trade left out.</p></div></li>
+            <li><span class="px" data-px="tag"></span><div><h3>refuse when it can’t tell</h3><p>no trades near the second, an idle pool, a token CoinGecko doesn’t index: it refuses and names the cause.</p></div></li>
+            <li><span class="px" data-px="coin"></span><div><h3>seal it on solana</h3><p>each run file is hashed and its SHA-256 written to a Solana memo, so nobody can edit it later.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="bento wrap" aria-labelledby="bento-title">
+      <div class="split-head">
+        <h2 id="bento-title">every answer comes<br> with proof.</h2>
+        <p>a price comes with the trades behind it. a refusal comes with its cause. both are sealed in the published runs, and both open in the app with every CoinGecko call listed.</p>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card">
+          <h3>every price shows its trades</h3>
+          <p>the row, the window it searched, and what it left out. open it and the trades are there.</p>
+          <div class="mini">
+            <div class="mini-head"><span class="px" data-px="lens"></span><strong>QEPE at 14:40:30 UTC</strong><span class="pill pill-live">priced</span><a class="pill pill-btn" href="app.html?row=QEPE#/run/daily/2026-12-04/27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK">open the row</a></div>
+            <p class="mini-path mono">Dec 4 · watchlist run · trades ±60 s</p>
+            <p class="mini-sub"><strong>how it was priced</strong> <span>closest trades first</span></p>
+            <ul class="mini-rows">
+              <li class="on"><span class="mono">±1 s</span><span>5 trades, median</span><b class="mono">$0.0011944</b><i class="pill pill-held">used</i></li>
+              <li><span class="mono">own tx</span><span>the wallet’s swap</span><b class="mono">—</b><i class="pill">left out</i></li>
+              <li><span class="mono">spread</span><span>highest ÷ lowest</span><b class="mono">1.0001</b><i class="pill">tight</i></li>
+            </ul>
+          </div>
+        </article>
+        <article class="bento-card">
+          <h3>it runs every morning, then seals</h3>
+          <p>two scheduled jobs price the same wallets each day. each run file is sealed right after.</p>
+          <div class="mini">
+            <div class="mini-head mini-sched"><span class="px" data-px="candle"></span><strong>schedule</strong><span class="mono faint">utc · every day</span></div>
+            <ul class="mini-routines">
+              <li><span class="px" data-px="lens"></span><span><strong>watchlist, 38 wallets</strong><small class="mono">every day at 04:35 UTC</small></span><button type="button" class="toggle" role="switch" aria-checked="true" aria-label="Watchlist routine"></button></li>
+              <li><span class="px" data-px="candle"></span><span><strong>fresh wallets</strong><small class="mono">every day at 07:10 UTC</small></span><button type="button" class="toggle" role="switch" aria-checked="true" aria-label="Fresh wallets routine"></button></li>
+              <li><span class="px" data-px="seal"></span><span><strong>seal the run file</strong><small class="mono">after each run, on mainnet</small></span><button type="button" class="toggle" role="switch" aria-checked="true" aria-label="Seal routine"></button></li>
+            </ul>
+          </div>
+        </article>
+        <article class="bento-card">
+          <h3>every refusal names its cause</h3>
+          <p>Dec 7 checked 90 rows: 49 priced, 2 given a range, 39 refused. each refusal says why, so you know what to file by hand.</p>
+          <div class="mini mini-refused">
+            <div class="mini-head"><span class="px" data-px="stop"></span><strong>refused on Dec 7</strong><span class="mono faint">39 rows</span></div>
+            <ul class="notes">
+              <li class="note-top"><div><span class="hl">launch second · 16</span> <span class="pill pill-new">most</span><small class="mono">bought in the token’s first second</small></div><a class="pill pill-btn" href="app.html#/method">why</a></li>
+              <li><span>not indexed · 14</span><small class="mono">CoinGecko has no record of the token</small></li>
+              <li><span>thin evidence · 8</span><small class="mono">fewer than 3 trades near the second</small></li>
+              <li><span>no market · 1</span><small class="mono">no pool traded it at all</small></li>
+            </ul>
+            <div class="note-split" role="img" aria-label="Refusals on Dec 7 by cause: launch second 16, not indexed 14, thin evidence 8, no market 1">
+              <span style="--n:16"></span><span style="--n:14"></span><span style="--n:8"></span><span style="--n:1"></span>
+            </div>
+            <div class="note-total">
+              <p class="note-total-label mono">all 90 rows checked on Dec 7</p>
+              <div class="note-total-bar" role="img" aria-label="Dec 7: 90 rows checked, 49 priced, 2 given a range, 39 refused"><span class="t-priced" style="--n:49"></span><span class="t-range" style="--n:2"></span><span class="t-refused" style="--n:39"></span></div>
+              <ul class="note-total-key mono"><li><i class="t-priced" aria-hidden="true"></i>49 priced</li><li><i class="t-range" aria-hidden="true"></i>2 range</li><li><i class="t-refused" aria-hidden="true"></i>39 refused</li></ul>
+            </div>
+            <p class="note-foot"><span class="mono faint">16 + 14 + 8 + 1 = 39 refused</span><a class="pill pill-btn" href="app.html#/row/2026-12-07/8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6/2">open a refused row</a></p>
+          </div>
+        </article>
+        <article class="bento-card">
+          <h3>check a quote before acting</h3>
+          <p>agents call four MCP tools over HTTP. a quote comes back with a verdict and a receipt they can hash.</p>
+          <div class="bento-stack">
+          <article class="mini rpc" id="live" tabindex="-1" data-block aria-labelledby="live-title">
+            <div class="mini-head"><strong id="live-title"><span class="faint">#</span> check_quote</strong><span class="mono faint">mcp · json-rpc</span><span class="mini-stack" aria-hidden="true"><span class="px" data-px="coin"></span><span class="px" data-px="tag"></span></span></div>
+            <p class="rpc-label">request · <span id="quote-mode">loading</span></p>
+            <p class="rpc-req mono" id="quote-input" hidden></p>
+            <p class="load-state" id="quote-loading">Loading the recorded answer.</p>
+            <div class="quote-result" hidden>
+              <p class="rpc-label">receipt</p>
+              <dl class="receipt-fields">
+                <div><dt>Verdict</dt><dd id="quote-verdict"></dd></div>
+                <div><dt>Price per display unit</dt><dd id="quote-price"></dd></div>
+                <div><dt>Multiplier</dt><dd id="quote-multiplier"></dd></div>
+                <div><dt>Evidence cutoff</dt><dd id="quote-cutoff"></dd></div>
+              </dl>
+              <p class="quote-why" id="quote-explanation"></p>
+              <output class="status" id="receipt-status" aria-live="polite"></output>
+            </div>
+            <div class="rpc-actions">
+              <button type="button" class="pill pill-btn" id="tamper-receipt" aria-pressed="false" disabled><span class="choice-text">Change one digit</span></button>
+              <button type="button" class="pill pill-btn" id="run-live" disabled>Run it live</button>
+            </div>
+            <p class="rpc-credit"><span data-credit>Data provided by CoinGecko</span></p>
+            <output class="status live-status" id="live-status" aria-live="polite"></output>
+            <details class="more rpc-more"><summary>Receipt details</summary>
+              <dl class="raw-record"><dt>Receipt SHA-256</dt><dd id="quote-hash">—</dd></dl>
+              <div id="proof-mcp"></div>
+            </details>
+          </article>
+          <div class="connect" id="connect" aria-labelledby="connect-title">
+            <p class="connect-title" id="connect-title"><span class="px" data-px="plug" aria-hidden="true"></span>connect your agent in 10 seconds</p>
+            <div class="connect-pills" role="group" aria-label="MCP client">
+              <button type="button" class="connect-pill" data-client="claude" aria-pressed="true">Claude Code</button>
+              <button type="button" class="connect-pill" data-client="json" aria-pressed="false">Cursor / MCP JSON</button>
+              <button type="button" class="connect-pill" data-client="stdio" aria-pressed="false">Local stdio</button>
+            </div>
+            <div class="connect-cmd"><code class="mono" id="connect-cmd" data-origin="https://priceroot.cryptobebra.xyz">claude mcp add --transport http priceroot https://priceroot.cryptobebra.xyz/mcp</code><button type="button" class="connect-copy" data-copy="cmd" aria-label="Copy the command">Copy</button></div>
+            <p class="connect-try"><span class="connect-try-label">try asking your agent:</span> <span class="connect-prompt" id="connect-prompt" data-full="Use the priceroot tools: verify today’s daily proof on Solana, then recover the USD price of Solana swap 3SoP4d2sx7xTnRGebyPm4yGoS2y5m6U3Ak6p5832gcaKRWHCgEipRsvybTR4MGqZ5C665fg7SKcJmE16jqeHfEYP.">“verify today’s daily proof on Solana, then recover the USD price of swap 3SoP4d…jqeHfEYP”</span><button type="button" class="connect-copy" data-copy="prompt" aria-label="Copy the prompt">Copy</button></p>
+            <output class="connect-status" id="connect-status" aria-live="polite"></output>
+          </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="callout wrap" aria-labelledby="callout-title">
+      <span class="px callout-art" data-px="plug" aria-hidden="true"></span>
+      <div>
+        <h2 id="callout-title">your agent can call it too, over mcp or http.</h2>
+        <ul class="tiles" aria-label="Ways to use it">
+          <li title="MCP endpoint"><span class="mono">mcp</span></li>
+          <li title="HTTP API"><span class="mono">{ }</span></li>
+          <li title="Command line"><span class="mono">&gt;_</span></li>
+          <li title="Koinly CSV"><span class="px" data-px="receipt"></span></li>
+          <li title="Solana"><span class="px" data-px="seal"></span></li>
+          <li title="Charts"><span class="px" data-px="chart"></span></li>
+          <li title="Node 22"><span class="mono">js</span></li>
+          <li class="tile-accent" title="PriceRoot"><span class="px" data-px="tag" data-mono="#ffffff"></span></li>
+          <li class="tile-more"><span class="mono">+2</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="where wrap" aria-labelledby="where-title">
+      <h2 id="where-title">where priceroot runs.</h2>
+      <div class="where-grid">
+        <article class="where-card">
+          <div class="where-scene">
+            <canvas class="scene" data-scene="where" data-variant="0" aria-hidden="true"></canvas>
+            <div class="where-app">
+              <ul>
+                <li><span class="px" data-px="receipt"></span><span><strong>Swap replay</strong><small>$0 row recovered</small></span><time>recorded</time></li>
+                <li><span class="px" data-px="stop"></span><span><strong>Refusal case</strong><small>No trades, no price</small></span><time>recorded</time><i class="side-dot blue" aria-hidden="true"></i></li>
+                <li><span class="px" data-px="seal"></span><span><strong>Seal check</strong><small>SHA-256 in the browser</small></span><time>live</time></li>
+              </ul>
+              <p class="where-status"><span class="mono">▭</span><span><strong>this page</strong><small>no key, no wallet</small></span><em class="st st-idle">ready</em></p>
+            </div>
+          </div>
+          <h3>in your browser</h3>
+          <p>the recorded cases replay with no key and no wallet. the seal check hashes the file on your machine.</p>
+          <a class="arrow-link" href="app.html#/case">replay a case <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="where-card">
+          <div class="where-scene">
+            <canvas class="scene" data-scene="where" data-variant="1" aria-hidden="true"></canvas>
+            <div class="where-app">
+              <ul>
+                <li><span class="px" data-px="lens"></span><span><strong>Watchlist</strong><small>38/38 wallets, sealed</small></span><time>04:35 UTC</time><i class="side-dot blue" aria-hidden="true"></i></li>
+                <li><span class="px" data-px="candle"></span><span><strong>Fresh wallets</strong><small>47/48 wallets, sealed</small></span><time>07:10 UTC</time></li>
+                <li><span class="px" data-px="seal"></span><span><strong>Run seal</strong><small>pack.json on mainnet</small></span><time>04:38 UTC</time></li>
+              </ul>
+              <p class="where-status"><span class="mono">▭</span><span><strong>cron server</strong><small>runs every day</small></span><em class="st st-on">awake</em></p>
+            </div>
+          </div>
+          <h3>on a cron server</h3>
+          <p>two jobs run each morning on a small server. every run file gets its own mainnet seal.</p>
+          <a class="arrow-link" href="app.html#/run/daily/2026-12-07/98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe">see the latest watchlist run <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="where-card">
+          <div class="where-scene">
+            <canvas class="scene" data-scene="where" data-variant="2" aria-hidden="true"></canvas>
+            <div class="where-app">
+              <ul>
+                <li><span class="px" data-px="coin"></span><span><strong>check_quote</strong><small>SNDK: inconsistent</small></span><time>17:00</time></li>
+                <li><span class="px" data-px="tag"></span><span><strong>defensible_price</strong><small>a price or a refusal</small></span><time>tool</time></li>
+                <li><span class="px" data-px="receipt"></span><span><strong>recover_swap</strong><small>a signature in, a Koinly row out</small></span><time>tool</time></li>
+                <li><span class="px" data-px="seal"></span><span><strong>verify_daily_proof</strong><small>SHA-256 vs the Solana memo</small></span><time>tool</time></li>
+              </ul>
+              <p class="where-status"><span class="mono">▭</span><span><strong>/mcp</strong><small>streamable HTTP, no key</small></span><em class="st st-warm">open</em></p>
+            </div>
+          </div>
+          <h3>inside your agent</h3>
+          <p>four MCP tools: price a row, check a quote, recover a swap from its signature, verify the daily proof. one command connects.</p>
+          <a class="arrow-link" href="https://github.com/kartsan03/priceroot#readme" rel="noreferrer">read the docs <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 class="wrap" id="sources-title">every number traced<br> to its source.</h2>
+      <div class="tape" id="tape" aria-hidden="true">
+        <div class="tape-track">
+          <span><span class="px" data-px="coin"></span>coingecko api</span><span><span class="px" data-px="chart"></span>geckoterminal</span><span><span class="px" data-px="seal"></span>solana rpc</span><span><span class="px" data-px="receipt"></span>memo program</span><span><span class="px" data-px="lens"></span>solscan</span><span><span class="px" data-px="candle"></span>ohlcv</span><span><span class="px" data-px="stop"></span>trades</span><span><span class="px" data-px="tag"></span>sha-256</span>
+          <span><span class="px" data-px="coin"></span>coingecko api</span><span><span class="px" data-px="chart"></span>geckoterminal</span><span><span class="px" data-px="seal"></span>solana rpc</span><span><span class="px" data-px="receipt"></span>memo program</span><span><span class="px" data-px="lens"></span>solscan</span><span><span class="px" data-px="candle"></span>ohlcv</span><span><span class="px" data-px="stop"></span>trades</span><span><span class="px" data-px="tag"></span>sha-256</span>
+        </div>
+      </div>
+      <div class="cols wrap">
+        <p>token info, pools, trades and hourly candles come from the CoinGecko API and GeckoTerminal. <span class="credit-line"><span data-credit>Data provided by CoinGecko</span></span></p>
+        <p>transactions are read from Solana mainnet, and every seal is a memo that anyone can read back on Solscan.</p>
+        <p>a model is optional. the checks run without one, and you can bring your own key for plain-language answers. <button type="button" class="tape-toggle mono" id="tape-pause" aria-pressed="false">pause the tape</button></p>
+      </div>
+    </section>
+
+    <section class="proofword wrap" aria-labelledby="proof-title">
+      <h2 id="proof-title">for every price, priceroot keeps the <span class="sr-only">proof</span></h2>
+      <div class="word-box"><canvas class="word" data-scene="word" data-word="proof" aria-hidden="true"></canvas></div>
+      <ul class="squares">
+        <li>SHA-256 memo for each published run</li>
+        <li>verify it in your browser</li>
+        <li>change one digit, watch it fail</li>
+      </ul>
+    </section>
+
+    <section class="bench wrap" id="benchmarks" aria-labelledby="bench-title">
+      <div class="split-head">
+        <h2 id="bench-title">measured on trades<br> it never saw.</h2>
+        <div class="seg" role="group" aria-label="Measure">
+          <span class="seg-ind" aria-hidden="true"></span>
+          <button type="button" data-metric="median" aria-pressed="true">median error</button>
+          <button type="button" data-metric="share" aria-pressed="false">rows &gt;20% off <span class="seg-tag mono">same 1,184</span></button>
+        </div>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <div class="plan-art"><canvas class="scene" data-scene="card" data-variant="0" data-px="4" aria-hidden="true"></canvas></div>
+          <h3>priceroot</h3>
+          <p class="plan-sub">the agent, on held-out trades it never saw.</p>
+          <p class="plan-figure"><strong class="fig" data-fig="agent" data-median="1.14%" data-share="1.69%">1.14%</strong> <span class="fig-unit" data-median="median error" data-share="of rows more than 20% off">median error</span></p>
+          <a class="btn btn-white" href="app.html#/method">read the method</a>
+          <ul class="checks">
+            <li>same 1,184 rows as the baseline</li>
+            <li>95% interval 0.76% to 1.62%</li>
+            <li>wallet lists sealed before each run</li>
+            <li class="dash">launch-second trades left out</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <div class="plan-art"><canvas class="scene" data-scene="card" data-variant="1" data-px="4" aria-hidden="true"></canvas></div>
+          <h3>hourly close</h3>
+          <p class="plan-sub">the naive baseline: the token’s hourly closing price.</p>
+          <p class="plan-figure"><strong class="fig" data-fig="naive" data-median="11.9%" data-share="37.2%">11.9%</strong> <span class="fig-unit" data-median="median error" data-share="of rows more than 20% off">median error</span></p>
+          <a class="btn btn-white" href="#bench-more" data-open-more>see both side by side</a>
+          <ul class="checks">
+            <li>same 1,184 rows</li>
+            <li>95% interval 8.59% to 15.85%</li>
+            <li class="dash">mixes raw and display units</li>
+            <li class="dash">no idea of the launch second</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <div class="plan-art"><canvas class="scene" data-scene="card" data-variant="2" data-px="4" aria-hidden="true"></canvas></div>
+          <h3>your own check</h3>
+          <p class="plan-sub">recompute every number here from the evaluation pack.</p>
+          <p class="plan-figure"><strong class="fig">$0</strong> <span class="fig-unit">no key, no API data</span></p>
+          <a class="btn btn-white" href="https://github.com/kartsan03/priceroot#readme" rel="noreferrer">get the pack</a>
+          <ul class="checks">
+            <li>one line per held-out trade</li>
+            <li>per-wallet counts in flow.csv</li>
+            <li>fails if one number differs</li>
+          </ul>
+        </article>
+      </div>
+      <p class="plan-note">1,184 matched wallet-event rows across 1,101 transactions from 108 wallets: 20 from 2 sealed batches and 88 from 8 fresh-wallet runs, Dec 5–10. of 1,846 non-launch rows, 1,256 had a point estimate and market reference. 72 lacked an hourly close. the Dec 10 comparison uses recorded candles after a partial run (47/48 wallets). priced rows export as a Koinly CSV. <span data-credit>Data provided by CoinGecko</span></p>
+      <details class="more bench-more" id="bench-more">
+        <summary>Details</summary>
+        <div id="home-comparison"></div>
+      </details>
+      <p class="wallet-key mono">wallet counts · daily proof: 38 watchlist wallets · benchmark: 108 wallets (20 from the 2 sealed batches, 88 picked fresh)</p>
+    </section>
+
+    <section class="terrace" aria-label="What it is doing right now">
+      <canvas class="scene" data-scene="terrace" aria-hidden="true"></canvas>
+      <div class="task t1"><span class="px" data-px="lens"></span><span class="task-pill"><i class="dot-coin" aria-hidden="true"></i>pricing 90 watchlist rows</span></div>
+      <div class="task t2"><span class="px" data-px="seal"></span><span class="task-pill"><i class="dot-solana" aria-hidden="true"></i>leaving out the wallet’s own trade</span></div>
+      <div class="task t3"><span class="px" data-px="tag"></span><span class="task-pill"><i class="dot-pool" aria-hidden="true"></i>refusing 14 unindexed tokens</span></div>
+      <div class="task t4"><span class="px" data-px="stop"></span><span class="task-pill"><i class="dot-mcp" aria-hidden="true"></i>sealing pack.json on mainnet</span></div>
+    </section>
+
+    <section class="steps wrap" aria-labelledby="steps-title">
+      <h2 id="steps-title">from a csv row to a sealed<br> price in four steps.</h2>
+      <ol class="step-grid">
+        <li class="step s1">
+          <span class="step-n">1</span>
+          <h3>paste a row</h3>
+          <p>a wallet and a date, a transaction, a CSV row, a mint, or a quote.</p>
+          <a class="px-btn" href="app.html#/case"><span class="px" data-px="receipt"></span>paste a row</a>
+        </li>
+        <li class="step s2">
+          <span class="step-n">2</span>
+          <h3>find the token</h3>
+          <p>the ticker is matched to one token by amount and time, and scaled units are checked.</p>
+          <div class="step-chips"><span class="mini-chip"><span class="px" data-px="coin"></span>matched</span><span class="mini-chip alt"><span class="px" data-px="stop"></span>no match</span></div>
+        </li>
+        <li class="step s3">
+          <span class="step-n">3</span>
+          <h3>find the trades</h3>
+          <p>the row’s own swap first, then other wallets’ trades around that second.</p>
+          <div class="step-bots" aria-hidden="true"><span class="px" data-px="lens"></span><span class="px" data-px="seal"></span><span class="px" data-px="tag"></span><span class="px" data-px="stop"></span><span class="px" data-px="candle"></span><span class="px" data-px="coin"></span></div>
+        </li>
+        <li class="step s4">
+          <span class="step-n">4</span>
+          <h3>seal it</h3>
+          <p>the run file’s SHA-256 goes into a Solana memo. check it right here.</p>
+          <p class="step-memo mono">memo · sha-256 1bf87f89…</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="machines wrap" aria-labelledby="machines-title">
+      <div class="split-head">
+        <h2 id="machines-title">the same receipt on<br> every machine.</h2>
+        <p>the browser and the Node command line run the same check on the same file. if one digit changes, both say so.</p>
+      </div>
+      <div class="machines-scene">
+        <canvas class="scene" data-scene="meadow" data-tall="true" aria-hidden="true"></canvas>
+        <div class="device laptop">
+          <div class="screen">
+            <ul class="dev-side"><li class="on"><span class="px" data-px="seal"></span>Seal</li><li><span class="px" data-px="coin"></span>Quote</li><li><span class="px" data-px="receipt"></span>Row</li></ul>
+            <div class="dev-chat dev-proof"><p class="dev-title">Verify seal</p><p class="dev-file mono">pack-2026-12-07.json</p><p class="dev-hash mono">sha-256 1bf87f89…347d09d</p><p class="dev-ok"><span class="px" data-px="seal"></span>matches the Solana memo</p><p class="dev-btn">change one digit</p></div>
+          </div>
+          <div class="keys" aria-hidden="true"></div>
+          <span class="dev-pill">in your browser</span>
+        </div>
+        <div class="device monitor">
+          <div class="screen">
+            <ul class="dev-side"><li class="on"><span class="px" data-px="seal"></span>Seal</li><li><span class="px" data-px="coin"></span>Quote</li><li><span class="px" data-px="receipt"></span>Row</li></ul>
+            <div class="dev-chat term mono"><p class="dev-title">node src/seal.ts verify</p><p>eval/seals.json</p><p class="ok">PASS · exit 0</p><p>--tamper</p><p class="bad">TAMPER_DETECTED · exit 1</p></div>
+          </div>
+          <div class="stand" aria-hidden="true"></div>
+          <span class="dev-pill">node 22 cli</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq wrap" id="questions" aria-labelledby="faq-title">
+      <div class="faq-side">
+        <h2 id="faq-title">questions.</h2>
+        <p>stuck on something else? open an issue on <a href="https://github.com/kartsan03/priceroot/issues" rel="noreferrer">github</a>.</p>
+        <nav class="link-row faq-links" aria-label="Open the app">
+          <a href="app.html#/case">price checker</a>
+          <a href="app.html#/run">daily runs</a>
+          <a href="app.html#/method">how it works</a>
+          <a href="https://cryptobebra.xyz" rel="noreferrer">studio</a>
+        </nav>
+        <div class="faq-bot" aria-hidden="true"><span class="px" data-px="tag"></span><span class="zz mono">z</span><span class="zz mono">z</span></div>
+      </div>
+      <div class="faq-list">
+        <details class="qa"><summary>is priceroot free?<i aria-hidden="true"></i></summary><p>Yes. The code is open source and the recorded cases replay with no key. Live checks use the server’s CoinGecko API key, capped per page.</p></details>
+        <details class="qa"><summary>how does it use the coingecko api?<i aria-hidden="true"></i></summary><p>It looks up the token, lists its pools, and reads onchain trades and hourly candles around the event second through the CoinGecko API and GeckoTerminal. Each call is listed in the case.</p></details>
+        <details class="qa"><summary>how does it use solana?<i aria-hidden="true"></i></summary><p>It reads the transaction behind a row from mainnet. After each published daily or benchmark run it writes the SHA-256 of the run file into a memo transaction, so anyone can check the file later. Live quote checks and swap recoveries return a SHA-256 receipt instead; they write no memo.</p></details>
+        <details class="qa"><summary>when does it refuse?<i aria-hidden="true"></i></summary><p>When it can’t back a price: a buy in the launch second, a token CoinGecko doesn’t index, no market, or fewer than 3 trades near the event. It names the cause.</p></details>
+        <details class="qa"><summary>what is a seal?<i aria-hidden="true"></i></summary><p>A Solana memo that holds the SHA-256 of a run file. Hash the file yourself; if one byte differs, the hash won’t match the memo. Published daily and benchmark runs are sealed this way; a live quote check or swap recovery gets a SHA-256 integrity receipt, not a memo.</p></details>
+        <details class="qa"><summary>can my agent call it?<i aria-hidden="true"></i></summary><p>Yes. Point any MCP client at /mcp (streamable HTTP, no key), or run it locally over stdio. Four tools: defensible_price prices a row or refuses, check_quote says whether a quote matches the market, recover_swap prices a swap from its signature, and verify_daily_proof rehashes the newest sealed pack against its Solana memo.</p></details>
+        <details class="qa"><summary>do i need to connect a wallet?<i aria-hidden="true"></i></summary><p>No. A public wallet address is enough. It never asks for keys or signatures.</p></details>
+        <details class="qa"><summary>why not use the hourly price?<i aria-hidden="true"></i></summary><p>On the same 1,184 matched wallet-event rows the hourly close was 11.9% off at the median and more than 20% off on 37.2% of them. PriceRoot was 1.14% off, and more than 20% off on 20 rows.</p></details>
+      </div>
+    </section>
+
+    <section class="end" aria-labelledby="end-title">
+      <canvas class="scene" data-scene="end" aria-hidden="true"></canvas>
+      <div class="end-copy">
+        <h2 id="end-title">price your first row.</h2>
+        <p>it takes about a minute.<br> no wallet connection, no key for the replays.</p>
+        <div class="end-cta">
+          <a class="btn btn-dark" href="#demo" data-goto="recovered">try the live demo</a>
+          <a class="btn btn-white" href="https://github.com/kartsan03/priceroot" rel="noreferrer">star on github</a>
+        </div>
+      </div>
+      <div class="swimmers" aria-hidden="true">
+        <span class="px sw1" data-px="lens"></span><span class="px sw2" data-px="coin"></span><span class="px sw3" data-px="seal"></span><span class="px sw4" data-px="tag"></span><span class="px sw5" data-px="candle"></span><span class="px sw6" data-px="stop"></span>
+      </div>
+    </section>
+  </main>
+  <footer class="ascii-footer"></footer>
+</body>
+</html>

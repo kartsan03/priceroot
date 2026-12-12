@@ -1,0 +1,40 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdir, writeFile, readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { batchBaseline, writeBaseline } from '../src/baseline_batch.ts';
+import { event, temp, tier } from './helpers.ts';
+
+test('batch baseline scores the naive hour close against the batch truths, rows unchanged for the agent arm', async t => {
+  const dir = await temp(t), at = Date.parse(event.time) / 1000;
+  await mkdir(join(dir, 'wallets'));
+  const row = (id: string, cause: string, market: number | null) => ({ event: { ...event, id }, tier, cause_class: cause, market, own_fill: 2.2,
+    market_error_percent: market === null ? null : Math.abs(2 / market - 1) * 100, own_fill_error_percent: Math.abs(2 / 2.2 - 1) * 100 });
+  await writeFile(join(dir, 'wallets', 'w.json'), JSON.stringify({ eval: { results: [row('a', 'normal', 2.1), row('b', 'launch_window', null)] } }));
+  const paths: string[] = [];
+  const http: any = { calls: 0, evidence: new Map(), cg: async (path: string) => { http.calls++; paths.push(path);
+    return { data: { attributes: { ohlcv_list: [[at - 600, 1, 9, 1, 5, 100]] } } }; } };
+  const report = await batchBaseline([dir], http);
+  assert.deepEqual(paths, Array(2).fill('/onchain/networks/solana/tokens/UnlistedMint/ohlcv/hour'));
+  assert.equal(report.results.naive[0].tier.price_usd, 5);
+  assert.ok(Math.abs(report.results.naive[0].market_error_percent - (5 / 2.1 - 1) * 100) < 1e-9);
+  assert.equal(report.results.naive[1].market_error_percent, null);
+  assert.equal(report.arms.naive.market.n, 1);
+  assert.equal(report.arms.naive.market.false_prices, 1);
+  assert.equal(report.arms.agent.market.false_prices, 0);
+  assert.equal(report.arms.naive.coingecko_calls_per_row, 1);
+  assert.equal(report.arms.agent.coingecko_calls_per_row, null);
+  const path = join(dir, 'baseline.json');
+  report.results.agent[0].trace = ['https://example.org/?api_key=hide'];
+  report.results.naive[0].trace = report.results.agent[0].trace;
+  await writeBaseline(path, report);
+  delete report.results.naive[0].trace;
+  report.results.agent[0].trace = ['https://example.org/?api_key=[redacted]'];
+  assert.deepEqual(JSON.parse(await readFile(path, 'utf8')), JSON.parse(JSON.stringify(report)));
+  report.results.agent[0].trace = 1n;
+  await assert.rejects(writeBaseline(path, report), /BigInt/);
+  assert.equal(JSON.parse(await readFile(path, 'utf8')).results.agent.length, 2);
+  assert.deepEqual(Object.keys(report.arms.naive.per_cause), ['launch_window', 'normal']);
+  assert.equal(report.arms.naive.non_launch.n, 1);
+  assert.equal(report.arms.agent.non_launch.coingecko_calls_per_row, null);
+});

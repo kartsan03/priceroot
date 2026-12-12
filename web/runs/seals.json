@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "universe",
+    "file": "universe_v1.json",
+    "sha256": "3de0d1734bce07033b295dff115d7037abcf26a2251e28eb60a901fb0939cd07",
+    "memo": "unpriced:v1:universe:3de0d1734bce07033b295dff115d7037abcf26a2251e28eb60a901fb0939cd07",
+    "signature": "4Db4VfqgZZX38tZBvDiXhybR9rSEM7v9cfqvE43CvmowaheyX3K5uptktaiVBGdwGBqkAj9oGN8Emh6QdGS3KF8j",
+    "slot": 477419793,
+    "confirmed_at": "2026-12-04T15:12:32.747Z",
+    "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT",
+    "source_file": "eval/predeclared/universe_v1.json"
+  }
+]

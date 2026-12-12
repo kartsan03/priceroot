@@ -1,0 +1,47 @@
+{
+ "day": "2026-12-11",
+ "rule": "fresh-r4",
+ "method_commit": "fea907e",
+ "universe_sha256": "465e28092ecd183ab8d361cc58e91fc4d694122ac3865aab927456a296b36adc",
+ "universe_seal": "51vZRqKH36PvaXppKwvJbVtkqGSXBy8CVhBFzD9wPY1hpvvCquiGqVCa4u211Cd9kR5uKH69S2SE9YU14HxofQP",
+ "summary_sha256": "28bb66139b46c3867389f065d77829864a874cdde3c0dcb8532abb0187731403",
+ "run_seal": "5nmv4ZUj17Ns45gnmcV9oB8tc9hjNq7aig7Ui4Z2GodLLgk2gQ8nwyZPHXNa1Xzfd7MeWmnmtLQQe6NqQA2pwGF1",
+ "wallets_picked": 48,
+ "wallets_complete": 48,
+ "wallets_partial": 0,
+ "wallets_error": 0,
+ "wallets_retried": 1,
+ "wallets_recovered": 1,
+ "exceptions_discovered": 21431,
+ "investigated": 842,
+ "material": 634,
+ "material_priced_tier_1_2": 584,
+ "by_tier": {
+  "exact_trade": 330,
+  "counter_leg": 124,
+  "nearest_trades": 164,
+  "candle_range": 5,
+  "could_not_determine": 219
+ },
+ "refusals_by_cause": {
+  "launch_window": 62,
+  "no_market": 6,
+  "not_indexed": 44,
+  "pre_coverage": 5,
+  "thin_evidence": 102
+ },
+ "heldout_n": 982,
+ "heldout_market_n": 540,
+ "heldout_market_p50": 0.29646396935548264,
+ "paired_n": 517,
+ "paired_agent_p50": 0.31,
+ "paired_naive_p50": 3.92,
+ "requests_recorded": {
+  "coingecko": 18292,
+  "rpc": 5230,
+  "coingecko_pick": 47
+ },
+ "http_retries": 10,
+ "wall_seconds": 4510,
+ "seconds_per_investigated_row": 5.4
+}

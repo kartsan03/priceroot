@@ -1,0 +1,22 @@
+{
+ "from": "2026-11-04T00:00",
+ "to": "2026-12-04T00:00",
+ "wallets": {
+  "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue": {
+   "trades": 106,
+   "transfers_in": 457,
+   "events": 15,
+   "heldout": 30,
+   "mints": 43
+  },
+  "2dDscGyYPQbpvopF4QiZMpaNGrj9TJBiKH5bFULri828": {
+   "trades": 1,
+   "transfers_in": 2,
+   "events": 1,
+   "heldout": 1,
+   "mints": 2
+  }
+ },
+ "cap_events": 40,
+ "cap_heldout": 30
+}

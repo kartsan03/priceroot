@@ -1,0 +1,1803 @@
+[
+  {
+    "event": {
+      "id": "receipt:solana_477607735_53YYd7DnJvAV2xQbQiCY2PrxUcH94UH16xqsejsvcmiuLuzo3EZe8zeeCwvppjc5Wa8Z7dbYWSbU3KVb9CZJZSy4_3_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:24:51Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "194951.251642",
+      "counterparty": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "tx_hash": "53YYd7DnJvAV2xQbQiCY2PrxUcH94UH16xqsejsvcmiuLuzo3EZe8zeeCwvppjc5Wa8Z7dbYWSbU3KVb9CZJZSy4",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "decision": {
+      "category": "unknown",
+      "price_usd": 0.00082230023232776,
+      "tier_used": "nearest_trades",
+      "confidence": 0.871365419955628,
+      "escalate": true,
+      "reason": "Priced at $0.00082230023232776: median of 5 trades within 37 s (pools HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB, CoinGecko trades/range), own transaction excluded.",
+      "evidence_urls": [
+        "https://solscan.io/tx/53YYd7DnJvAV2xQbQiCY2PrxUcH94UH16xqsejsvcmiuLuzo3EZe8zeeCwvppjc5Wa8Z7dbYWSbU3KVb9CZJZSy4",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+        "https://solscan.io/token/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=2",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=3",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=4",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=5",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=6",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=9",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=10",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/minute?before_timestamp=1796441091&currency=usd&include_inactive_source=true&limit=120",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/hour?before_timestamp=1796459092&currency=usd&include_inactive_source=true&limit=48",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-05T02%3A23&per_page=300&to=2026-12-05T02%3A26",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?cursor=eyJidCI6IjIwMjYtMTItMDVUMDI6MjU6NTAuMDAwMDAwMDAwWiIsImJuIjo0Nzc2MDgwMTIsInR4IjoiMldOdHdjMUZqQjZLWkdDbXNEWGNUZ0hncGFiaUxReXJVNzZSaG05RzRmUGRxR0c1VGZyVmhEanB1NHVDYTRON29xWDhESmo2eUNmWWhGaTRaamNWRlVEdyIsImxpIjoxMCwid2YiOjE3OTY0MzczODAsImZwIjoiYzExMGRjZmZkMTFhOGIzYjJiZWJkM2ZmOTIyZjA0YjQxNDlkMzdmMjVjMmQ4NWNmYTBkOTQwODhhNjY5YWRhNCIsImlhdCI6MTc5NjUzMTc4OX0&from=2026-12-05T02%3A23&per_page=300&to=2026-12-05T02%3A26",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?cursor=eyJidCI6IjIwMjYtMTItMDVUMDI6MjU6MzguMDAwMDAwMDAwWiIsImJuIjo0Nzc2MDc5NTgsInR4IjoiM21lV3pwWDR1MlBvTjdBVXRkYjJzODNyc0plQkZiWnZnNHFXc21uZEtSVmROeG51WmVhbXI3dzlDTXZjM0pGdVFuV0Y1b3d0Mkw0WXJ6eHRQem5VSjloWSIsImxpIjoxLCJ3ZiI6MTc5NjQzNzM4MCwiZnAiOiJjMTEwZGNmZmQxMWE4YjNiMmJlYmQzZmY5MjJmMDRiNDE0OWQzN2YyNWMyZDg1Y2ZhMGQ5NDA4OGE2NjlhZGE0IiwiaWF0IjoxNzk2NTMxNzkxfQ&from=2026-12-05T02%3A23&per_page=300&to=2026-12-05T02%3A26"
+      ]
+    }
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477611341_2khRwc1jA3jX5PRwJBtrGLABJwSQnYc9dUNR62QUw5NJBXCEhiMg8G2ZBPjvCxVHzt2Vvp6uLWBbSx43ngQiWWhn_5_12_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:37:48Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "188129.405276",
+      "counterparty": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "tx_hash": "2khRwc1jA3jX5PRwJBtrGLABJwSQnYc9dUNR62QUw5NJBXCEhiMg8G2ZBPjvCxVHzt2Vvp6uLWBbSx43ngQiWWhn",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "decision": {
+      "category": "unknown",
+      "price_usd": 0.0007869252471957326,
+      "tier_used": "nearest_trades",
+      "confidence": 0.9946312499336395,
+      "escalate": true,
+      "reason": "Priced at $0.0007869252471957326: median of 5 trades within 1 s (pools HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB, CoinGecko trades/range), own transaction excluded.",
+      "evidence_urls": [
+        "https://solscan.io/tx/2khRwc1jA3jX5PRwJBtrGLABJwSQnYc9dUNR62QUw5NJBXCEhiMg8G2ZBPjvCxVHzt2Vvp6uLWBbSx43ngQiWWhn",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+        "https://solscan.io/token/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=2",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=3",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=4",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=5",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=6",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=9",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=10",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/minute?before_timestamp=1796441868&currency=usd&include_inactive_source=true&limit=120",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/hour?before_timestamp=1796459869&currency=usd&include_inactive_source=true&limit=48",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-05T02%3A36&per_page=300&to=2026-12-05T02%3A39",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?cursor=eyJidCI6IjIwMjYtMTItMDVUMDI6Mzg6MzAuMDAwMDAwMDAwWiIsImJuIjo0Nzc2MTE1MzcsInR4IjoiM2dZNzNVOXFBVjlzVkc0elRad2FKb1d5a21LekpNdHdzU0ttcWVjMUdKdThGbTFxeGJBQ0RDRHBVcXc5RUJaRGk0WFJSN1ZZblYyTWhiM1J2c0phQ1d4UCIsImxpIjoyMiwid2YiOjE3OTY0MzgxNjAsImZwIjoiZWJmMTBhMWY0ODE3MGZlMDg1Zjk3NTFhZmZkNzU0NjExOTQxOTM3YmYwMDRjN2NkYjQxYzY2ODk0ZjQ0YmVhZSIsImlhdCI6MTc5NjUzMTc5Nn0&from=2026-12-05T02%3A36&per_page=300&to=2026-12-05T02%3A39",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?cursor=eyJidCI6IjIwMjYtMTItMDVUMDI6Mzg6MDQuMDAwMDAwMDAwWiIsImJuIjo0Nzc2MTE0MTQsInR4IjoiNGhkYVc4MkVkSnJuY29jS2VUTXAyQnZ3YzNrb2M3WXY2WnhWWkhGZ2p1cWpFcW1jeTRIOFlLZG42QTl0OWNEdmpxTm5Sd2JLdWpFRmVXRDhid2dnSE1RbiIsImxpIjo2MCwid2YiOjE3OTY0MzgxNjAsImZwIjoiZWJmMTBhMWY0ODE3MGZlMDg1Zjk3NTFhZmZkNzU0NjExOTQxOTM3YmYwMDRjN2NkYjQxYzY2ODk0ZjQ0YmVhZSIsImlhdCI6MTc5NjUzMTc5OH0&from=2026-12-05T02%3A36&per_page=300&to=2026-12-05T02%3A39"
+      ]
+    }
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477580614_AxLBoUaX3e712d8emy1n8g4QuRce7z3UK72G6S7nZkwoPepzZX4Raa2EhJpqpqW3G17VsT8Ki53j4ow6HATfDp8_4_14_in",
+      "kind": "receipt",
+      "time": "2026-12-05T00:48:05Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "2390139.695652",
+      "counterparty": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "tx_hash": "AxLBoUaX3e712d8emy1n8g4QuRce7z3UK72G6S7nZkwoPepzZX4Raa2EhJpqpqW3G17VsT8Ki53j4ow6HATfDp8",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "decision": {
+      "category": "unknown",
+      "price_usd": null,
+      "tier_used": "could_not_determine",
+      "confidence": 0,
+      "escalate": true,
+      "reason": "Could not determine: launch_window (event occurred 769 s after the earliest indexed pool opened; own fill required).",
+      "evidence_urls": [
+        "https://solscan.io/tx/AxLBoUaX3e712d8emy1n8g4QuRce7z3UK72G6S7nZkwoPepzZX4Raa2EhJpqpqW3G17VsT8Ki53j4ow6HATfDp8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+        "https://solscan.io/token/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=2",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=3",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=4",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=5",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=6",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=9",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=10",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/minute?before_timestamp=1796435285&currency=usd&include_inactive_source=true&limit=120",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/hour?before_timestamp=1796453286&currency=usd&include_inactive_source=true&limit=48"
+      ]
+    }
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477580651_2Pt4J5yjgkeexzaq6F2jKiqUTauaqaQGEhu837ZK2UTQW4iZWrQ5LuoDMTUsb4pR1S88QJmxRNzffdkXFRXWydtR_3_9_in",
+      "kind": "receipt",
+      "time": "2026-12-05T00:48:13Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "944365.556969",
+      "counterparty": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+      "tx_hash": "2Pt4J5yjgkeexzaq6F2jKiqUTauaqaQGEhu837ZK2UTQW4iZWrQ5LuoDMTUsb4pR1S88QJmxRNzffdkXFRXWydtR",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "decision": {
+      "category": "unknown",
+      "price_usd": null,
+      "tier_used": "could_not_determine",
+      "confidence": 0,
+      "escalate": true,
+      "reason": "Could not determine: launch_window (event occurred 777 s after the earliest indexed pool opened; own fill required).",
+      "evidence_urls": [
+        "https://solscan.io/tx/2Pt4J5yjgkeexzaq6F2jKiqUTauaqaQGEhu837ZK2UTQW4iZWrQ5LuoDMTUsb4pR1S88QJmxRNzffdkXFRXWydtR",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+        "https://solscan.io/token/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=2",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=3",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=4",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=5",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=6",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=9",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=10",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/minute?before_timestamp=1796435293&currency=usd&include_inactive_source=true&limit=120",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/hour?before_timestamp=1796453294&currency=usd&include_inactive_source=true&limit=48"
+      ]
+    }
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477921137_NXgL7Cc6RbgHcpzJdGnRrLQVtfWiELAxJaUuEb8i3QQCiMr5PGqYyfP1KRDmATUXXmDjNegdGGS2XytuAjHY2aL_2_11_in",
+      "kind": "receipt",
+      "time": "2026-12-05T21:01:48Z",
+      "mint": "5wSQpQfbdSKs7amvyxa2XTzWXNyionERZWdDWykYm1At",
+      "symbol": "SOUVENIR",
+      "amount": "1548039.32223",
+      "counterparty": "3k5sSodRuZ8qgzNfHmpckaPuE472JWngeXrMeMGsmYYE",
+      "tx_hash": "NXgL7Cc6RbgHcpzJdGnRrLQVtfWiELAxJaUuEb8i3QQCiMr5PGqYyfP1KRDmATUXXmDjNegdGGS2XytuAjHY2aL",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477949062_43D2kpp7vAJz5EHG8dNPQNPEgnqQ21QfFRKBYuuBBNzQerehGKZ17nqRa3naxyc6Tv1WncyxVcGhz61F5oeddVtA_4_14_in",
+      "kind": "receipt",
+      "time": "2026-12-05T22:41:03Z",
+      "mint": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
+      "symbol": "EET",
+      "amount": "1063302.329516",
+      "counterparty": "4Ugzb7UyduytWHgRxVzFELRzEbGMjnTsVwS3xEqACVqa",
+      "tx_hash": "43D2kpp7vAJz5EHG8dNPQNPEgnqQ21QfFRKBYuuBBNzQerehGKZ17nqRa3naxyc6Tv1WncyxVcGhz61F5oeddVtA",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477685081_4Pz2hDD6FzRVqJ1ZmQtsSnUjWHCEZmatWs8nDD8qRaqXF2wDN83TSjfzHYFo2AYyNWWDT4UnMnVWJTsbhE4oNky9_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:00:48Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "458712.260479",
+      "counterparty": "C9HeA7DsuLRKRGNinniWaY3Dg75MR9iXT6foWwNpJAzb",
+      "tx_hash": "4Pz2hDD6FzRVqJ1ZmQtsSnUjWHCEZmatWs8nDD8qRaqXF2wDN83TSjfzHYFo2AYyNWWDT4UnMnVWJTsbhE4oNky9",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477616018_621d2LQY4KQoCvAFPCY5FWXKUuhDi56g5eKL1iaRfC4BxJFR2B8Vmi2xVUxsoEUzerX49HCyRUoJdYEcAJHzmUze_2_11_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:54:25Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "436038.784866",
+      "counterparty": "C9HeA7DsuLRKRGNinniWaY3Dg75MR9iXT6foWwNpJAzb",
+      "tx_hash": "621d2LQY4KQoCvAFPCY5FWXKUuhDi56g5eKL1iaRfC4BxJFR2B8Vmi2xVUxsoEUzerX49HCyRUoJdYEcAJHzmUze",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477675958_3WipWh8cNjtZsRnkhgBUnTv8YePMVwMVUNghMBNfCgiEoMLwL3AWAJsdBRGmdxZaRrnCdKiBUDKW4pYdMigdjAnT_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T06:28:16Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "419012.56441",
+      "counterparty": "C9HeA7DsuLRKRGNinniWaY3Dg75MR9iXT6foWwNpJAzb",
+      "tx_hash": "3WipWh8cNjtZsRnkhgBUnTv8YePMVwMVUNghMBNfCgiEoMLwL3AWAJsdBRGmdxZaRrnCdKiBUDKW4pYdMigdjAnT",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477702183_2SRqTp54NxPSAEvNMYfzEPjZSTdJFgyDHMSUNScfafQw2MM2NjtgFuNs6eSEMb2rvfojesJHLoZYAF2dLQ6LvopS_2_6_in",
+      "kind": "receipt",
+      "time": "2026-12-05T08:01:46Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "245218.770892",
+      "counterparty": "EcvM1UuREXzCpg3McoZ6YQ5BmLnbFbHdJZ1xoPndSmzJ",
+      "tx_hash": "2SRqTp54NxPSAEvNMYfzEPjZSTdJFgyDHMSUNScfafQw2MM2NjtgFuNs6eSEMb2rvfojesJHLoZYAF2dLQ6LvopS",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477684969_2kPAtRCf89UaeL6nWbauzkdNsUMnGFU2Qg4xhbDYbFfLwdjCFnwXkjj6u9FtbyvEnQfHqDnBSVXNZ6LZifq7huYF_2_13_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:00:23Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "231021.471128",
+      "counterparty": "C9HeA7DsuLRKRGNinniWaY3Dg75MR9iXT6foWwNpJAzb",
+      "tx_hash": "2kPAtRCf89UaeL6nWbauzkdNsUMnGFU2Qg4xhbDYbFfLwdjCFnwXkjj6u9FtbyvEnQfHqDnBSVXNZ6LZifq7huYF",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477596694_3grQxKKReRPFo1F1ZD9n4xRuPH1LaYQWgatx1Ff2MthfkRPuRRWiagJNdJy7b2GDob3zrSygfAiCya7YYr5WxWUj_2_10_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:45:27Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "52990.347307",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "3grQxKKReRPFo1F1ZD9n4xRuPH1LaYQWgatx1Ff2MthfkRPuRRWiagJNdJy7b2GDob3zrSygfAiCya7YYr5WxWUj",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477613709_3GPCcQvcRfYn4jSgNioQ1MnEB8uCjugmNtkY5vJvddtCSBq8CnvYFH4BSsXfaL5tr5ocm4WQcb6FZ4kyb4UbzTSG_2_4_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:46:13Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "51682.846178",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "3GPCcQvcRfYn4jSgNioQ1MnEB8uCjugmNtkY5vJvddtCSBq8CnvYFH4BSsXfaL5tr5ocm4WQcb6FZ4kyb4UbzTSG",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477685825_5s4BNchdmLbUepgXRmF72Ex8P8U7XvVEXKktkgMH5yyeijrhdhukhF2CbASyy6LgDFu9zU9m5qUX2grDqvDqryfX_2_14_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:03:27Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "213288.521888",
+      "counterparty": "C9HeA7DsuLRKRGNinniWaY3Dg75MR9iXT6foWwNpJAzb",
+      "tx_hash": "5s4BNchdmLbUepgXRmF72Ex8P8U7XvVEXKktkgMH5yyeijrhdhukhF2CbASyy6LgDFu9zU9m5qUX2grDqvDqryfX",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477610123_c9NMd37QnwQnBdHG3WA42eW4C2yevCFKfpJecjoAsJYXXnJ5JzxD2ftVBjWP84sbsecXEnrBHjvf7dZ5vA1YVs9_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:33:26Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "48969.161012",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "c9NMd37QnwQnBdHG3WA42eW4C2yevCFKfpJecjoAsJYXXnJ5JzxD2ftVBjWP84sbsecXEnrBHjvf7dZ5vA1YVs9",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477605910_4GUNPsRb2JKGm4kfWHRo2wWLZktbvNWV5r5SjxiJsvcjcYuCY5WRJAUvwhAhmaXsCNrh85nB1EEPi6Zqxg5gBRgQ_2_2_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:18:19Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "33298.966945",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "4GUNPsRb2JKGm4kfWHRo2wWLZktbvNWV5r5SjxiJsvcjcYuCY5WRJAUvwhAhmaXsCNrh85nB1EEPi6Zqxg5gBRgQ",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477690098_5bdxFS27AcDxaPabgNFqsvxj7QqRTueRuF4RgWdN5Zaa632CSEUXkcjJydgfEPuUs1qJr3o38uCARSCeafAT8mLv_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:18:40Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "139666.960008",
+      "counterparty": "EcvM1UuREXzCpg3McoZ6YQ5BmLnbFbHdJZ1xoPndSmzJ",
+      "tx_hash": "5bdxFS27AcDxaPabgNFqsvxj7QqRTueRuF4RgWdN5Zaa632CSEUXkcjJydgfEPuUs1qJr3o38uCARSCeafAT8mLv",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477655779_4pydzBqGsYuNxZN9GLH2m3VFQdtLp7fYKe1rXm8222GCPhJUKjW5nfcUVNkvSvd13ci5TyYLY5ZrzMqeVB7R4PD7_2_1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T05:16:10Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "133134.034584",
+      "counterparty": "9iQW9T5doB4EYKVudwyYf2PeGzAq1BK5fbBpQhhbuDtP",
+      "tx_hash": "4pydzBqGsYuNxZN9GLH2m3VFQdtLp7fYKe1rXm8222GCPhJUKjW5nfcUVNkvSvd13ci5TyYLY5ZrzMqeVB7R4PD7",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477602152_2Mhw7MkjcQJo2qiMLq8tdXGUfmJkuybXpvfTjk9FxKgfBsLbtkpM1EcTfNXRSSgUf2LswuWm275fkWzzNNgN6tox_2_5_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:04:54Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "30444.227522",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "2Mhw7MkjcQJo2qiMLq8tdXGUfmJkuybXpvfTjk9FxKgfBsLbtkpM1EcTfNXRSSgUf2LswuWm275fkWzzNNgN6tox",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477588398_5rSJdNBdkMsVyzb4aFYBxe5EUrKebvWfHDNyY4emGfotze7GQ6Q3KNcyV7CCLXDBbMB97VUVbqEECoEwjpymstM4_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:15:49Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "29465.78932",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "5rSJdNBdkMsVyzb4aFYBxe5EUrKebvWfHDNyY4emGfotze7GQ6Q3KNcyV7CCLXDBbMB97VUVbqEECoEwjpymstM4",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "swap:solana_477922377_4nJTifN4wfKuiFMnbRV5Y17Qd1Jx14WGCQCcHAzWhudXBdMeUQhLV1bFejJzmyx1VSjHMML5WPdnxk2BNRzzPzT4_10_1796504775:from",
+      "kind": "swap",
+      "time": "2026-12-05T21:06:11Z",
+      "mint": "56EWNa8HiQgWncVpvGBMEk16LVL8bRBjzmwWDznUpAui",
+      "symbol": "56EWNa8HiQgWncVpvGBMEk16LVL8bRBjzmwWDznUpAui",
+      "amount": "2.948644",
+      "counterparty": "AGNFpJnMjvS7UK4a9U5nscwGS487peY4mHZW8rRd9zeD",
+      "tx_hash": "4nJTifN4wfKuiFMnbRV5Y17Qd1Jx14WGCQCcHAzWhudXBdMeUQhLV1bFejJzmyx1VSjHMML5WPdnxk2BNRzzPzT4",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/trades?from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:55.232Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "swap:solana_477922377_4nJTifN4wfKuiFMnbRV5Y17Qd1Jx14WGCQCcHAzWhudXBdMeUQhLV1bFejJzmyx1VSjHMML5WPdnxk2BNRzzPzT4_10_1796504775:to",
+      "kind": "swap",
+      "time": "2026-12-05T21:06:11Z",
+      "mint": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
+      "symbol": "6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ",
+      "amount": "0.00977",
+      "counterparty": "AGNFpJnMjvS7UK4a9U5nscwGS487peY4mHZW8rRd9zeD",
+      "tx_hash": "4nJTifN4wfKuiFMnbRV5Y17Qd1Jx14WGCQCcHAzWhudXBdMeUQhLV1bFejJzmyx1VSjHMML5WPdnxk2BNRzzPzT4",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/trades?from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:55.232Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477853940_3HGFGjMbHRhs2YxCC2bHhbYaysQEnRWLtJHBPMedvT3RtCoCknzadAaz3f4vVTooUpmif5CBG6RJ9duAtkqo1pi3_2_6_in",
+      "kind": "receipt",
+      "time": "2026-12-05T17:02:14Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "101374.342317",
+      "counterparty": "EcvM1UuREXzCpg3McoZ6YQ5BmLnbFbHdJZ1xoPndSmzJ",
+      "tx_hash": "3HGFGjMbHRhs2YxCC2bHhbYaysQEnRWLtJHBPMedvT3RtCoCknzadAaz3f4vVTooUpmif5CBG6RJ9duAtkqo1pi3",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477644299_3WYdre4eS4r9c47xVCzELmu8j4NfKSyyA8E5NijzFMQt1bfaotospfw7qNsV89HoDh5WfX5XdnPbAXkXMMdFKnit_2_8_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:35:19Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "98776.569122",
+      "counterparty": "9iQW9T5doB4EYKVudwyYf2PeGzAq1BK5fbBpQhhbuDtP",
+      "tx_hash": "3WYdre4eS4r9c47xVCzELmu8j4NfKSyyA8E5NijzFMQt1bfaotospfw7qNsV89HoDh5WfX5XdnPbAXkXMMdFKnit",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477618072_29jPjPTPy6S6igzFbAdBodjwJ9wrQ8zhcdmJ5574GxLmmwzECyyFyEyE69zpfotwcE8ywWx1uacHxHpqQ9pXLS4c_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T03:01:46Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "17508.0249",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "29jPjPTPy6S6igzFbAdBodjwJ9wrQ8zhcdmJ5574GxLmmwzECyyFyEyE69zpfotwcE8ywWx1uacHxHpqQ9pXLS4c",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477925831_2W64QDUnTb6CXqnquiBpSN1mUUY1X7wp8wtPJBJVAeTPD8M9eXw1dq8EZesxJfww7YQkmitjYSxvZNjC2wKbP9r4_2_7_in",
+      "kind": "receipt",
+      "time": "2026-12-05T21:18:27Z",
+      "mint": "5wSQpQfbdSKs7amvyxa2XTzWXNyionERZWdDWykYm1At",
+      "symbol": "SOUVENIR",
+      "amount": "158756.063697",
+      "counterparty": "BBYgTobo4xWWqP7WnErNDd3je8VjaMnJdMsKE3XhK82i",
+      "tx_hash": "2W64QDUnTb6CXqnquiBpSN1mUUY1X7wp8wtPJBJVAeTPD8M9eXw1dq8EZesxJfww7YQkmitjYSxvZNjC2wKbP9r4",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477664187_xU6QCu3UeXksHEg83b5mfQn9buKxCGTMHL7t5sUDW2mRjZwPfLWfu8xJdJwbiaZVy1pAc4Gj1iHUBJ8NmNrX3e3_2_7_in",
+      "kind": "receipt",
+      "time": "2026-12-05T05:46:12Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "64683.874876",
+      "counterparty": "9iQW9T5doB4EYKVudwyYf2PeGzAq1BK5fbBpQhhbuDtP",
+      "tx_hash": "xU6QCu3UeXksHEg83b5mfQn9buKxCGTMHL7t5sUDW2mRjZwPfLWfu8xJdJwbiaZVy1pAc4Gj1iHUBJ8NmNrX3e3",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477600936_5YbV2L8mRAcByHKPjxA1pdqqn5fq1HDzVgnB6BpkCrcNEcrBA7qpT5agXMHBfPzUh9K1AMRMohLRkDtV56RSZqip_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:00:34Z",
+      "mint": "5wSQpQfbdSKs7amvyxa2XTzWXNyionERZWdDWykYm1At",
+      "symbol": "SOUVENIR",
+      "amount": "132371.479489",
+      "counterparty": "BBYgTobo4xWWqP7WnErNDd3je8VjaMnJdMsKE3XhK82i",
+      "tx_hash": "5YbV2L8mRAcByHKPjxA1pdqqn5fq1HDzVgnB6BpkCrcNEcrBA7qpT5agXMHBfPzUh9K1AMRMohLRkDtV56RSZqip",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477719057_5wYwttmZ6QjWXnv9DZtY24dVv1DA7cinVzq4d8EQRE2Je9US8uXw6VU1Uxg5iGDHknHFkibdQGeRm4xvx8hmeyZb_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T09:01:54Z",
+      "mint": "5wSQpQfbdSKs7amvyxa2XTzWXNyionERZWdDWykYm1At",
+      "symbol": "SOUVENIR",
+      "amount": "123249.796273",
+      "counterparty": "BBYgTobo4xWWqP7WnErNDd3je8VjaMnJdMsKE3XhK82i",
+      "tx_hash": "5wYwttmZ6QjWXnv9DZtY24dVv1DA7cinVzq4d8EQRE2Je9US8uXw6VU1Uxg5iGDHknHFkibdQGeRm4xvx8hmeyZb",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477688521_24Lp4MGKRuGRFPmdeywafzRCNH2EzbRk3fLnF8yWgpmW3H46dSU1aBai5R2oGVNTXCsyR7XX5o2PBm1Mfp89dCvs_2_3_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:13:03Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "12247.042824",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "24Lp4MGKRuGRFPmdeywafzRCNH2EzbRk3fLnF8yWgpmW3H46dSU1aBai5R2oGVNTXCsyR7XX5o2PBm1Mfp89dCvs",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477568615_4Fz9a8b7sux9NdwpSTFHKw1w7pPhbZNRxDkNhNREbBvviAZRVvQGWTUefu2Bw9hwF3Cr3WGpPvss6BCu8mrpsf95_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T00:05:20Z",
+      "mint": "5wSQpQfbdSKs7amvyxa2XTzWXNyionERZWdDWykYm1At",
+      "symbol": "SOUVENIR",
+      "amount": "97262.136522",
+      "counterparty": "BBYgTobo4xWWqP7WnErNDd3je8VjaMnJdMsKE3XhK82i",
+      "tx_hash": "4Fz9a8b7sux9NdwpSTFHKw1w7pPhbZNRxDkNhNREbBvviAZRVvQGWTUefu2Bw9hwF3Cr3WGpPvss6BCu8mrpsf95",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477904551_GXdA67jMpYuf5TeR3mdq5jaKB4A21SreU1mSeeQ2uDFJx8S5iH9sAecHYBVHVsSDKGBr3W8ENV7iw9BUD8mMmvN_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T20:02:41Z",
+      "mint": "5wSQpQfbdSKs7amvyxa2XTzWXNyionERZWdDWykYm1At",
+      "symbol": "SOUVENIR",
+      "amount": "88284.479857",
+      "counterparty": "BBYgTobo4xWWqP7WnErNDd3je8VjaMnJdMsKE3XhK82i",
+      "tx_hash": "GXdA67jMpYuf5TeR3mdq5jaKB4A21SreU1mSeeQ2uDFJx8S5iH9sAecHYBVHVsSDKGBr3W8ENV7iw9BUD8mMmvN",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477677746_3DR2fFK7KQmm4PWfvKfbqdVm9LSCgcuoPXWkn7Sx9UjEqinJKKHQRKZ1eJLb1AwWKwj57PA2sC6xRVgwaWs4zXpP_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T06:34:39Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "34943.703936",
+      "counterparty": "FsDyQ3L9XRJi5qDUncwbm3Cb1XnpDS1C5MWLMtGLwYYx",
+      "tx_hash": "3DR2fFK7KQmm4PWfvKfbqdVm9LSCgcuoPXWkn7Sx9UjEqinJKKHQRKZ1eJLb1AwWKwj57PA2sC6xRVgwaWs4zXpP",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477660281_3CwdvxXV23kY9szjs3VZGno7cP5CqY3tBQafJVwbvmQQvEuFub2tp7zexqkPpJ3QH6Ewv9tJPbbDCeaJNkjjJgMy_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T05:32:12Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "7747.447858",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "3CwdvxXV23kY9szjs3VZGno7cP5CqY3tBQafJVwbvmQQvEuFub2tp7zexqkPpJ3QH6Ewv9tJPbbDCeaJNkjjJgMy",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477634551_5TdhDt3W9aAwX11MStoMxNtYjgnCkt7QSrygpTW4wkiucZuPspwAtKQCkPPp8yCx6RiqYfRehcec64njXcYvF2dQ_2_2_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:00:35Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "6733.380197",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "5TdhDt3W9aAwX11MStoMxNtYjgnCkt7QSrygpTW4wkiucZuPspwAtKQCkPPp8yCx6RiqYfRehcec64njXcYvF2dQ",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477714871_LLxaGRgWFvb26XDaEbLQC85iNSHyyd5B9HZVaHrPzXawsoUVnTqVoF8NKx2vTw657JKPFbrKqHqBnX4gd9b2CCz_2_10_in",
+      "kind": "receipt",
+      "time": "2026-12-05T08:47:01Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "6468.768428",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "LLxaGRgWFvb26XDaEbLQC85iNSHyyd5B9HZVaHrPzXawsoUVnTqVoF8NKx2vTw657JKPFbrKqHqBnX4gd9b2CCz",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477621807_3ofdZ1tqeRH2abshW1VxCCN6jCR2mtb6jn5amDP97CcnFLPEG63uYuKngnjZJSnoZGy2CWAAW6K8UgkHJ1nyzWqB_2_4_in",
+      "kind": "receipt",
+      "time": "2026-12-05T03:15:07Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "5860.902504",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "3ofdZ1tqeRH2abshW1VxCCN6jCR2mtb6jn5amDP97CcnFLPEG63uYuKngnjZJSnoZGy2CWAAW6K8UgkHJ1nyzWqB",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477626420_5PNezYEzgFPiLgNH8Cvt1G49AedhXtD4Qig9UEdv2q6h7Eu51GaTjTYDbhD55phUZErSeWccw2dmvnPiUVwMEwNn_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T03:31:36Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "5655.305042",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "5PNezYEzgFPiLgNH8Cvt1G49AedhXtD4Qig9UEdv2q6h7Eu51GaTjTYDbhD55phUZErSeWccw2dmvnPiUVwMEwNn",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477642917_4tpbTX6bJnxafydZz72kgcsT55r7UGbsJFggW8esdfG4ANydv9dqTC69T1ZtPuDH8bgeVnLDtxBokJjh4ZYiE64p_2_5_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:30:25Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "4620.296277",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "4tpbTX6bJnxafydZz72kgcsT55r7UGbsJFggW8esdfG4ANydv9dqTC69T1ZtPuDH8bgeVnLDtxBokJjh4ZYiE64p",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477740865_3oc56GxeQTy9pArR5Y6EBRLv3uN78VJyDpDqHmG3CXc5zRNFDaRu7j9QaUpDAJbzjHEKQTwDvRJMuyXBPjBPuzpQ_2_6_in",
+      "kind": "receipt",
+      "time": "2026-12-05T10:19:34Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "4514.89852",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "3oc56GxeQTy9pArR5Y6EBRLv3uN78VJyDpDqHmG3CXc5zRNFDaRu7j9QaUpDAJbzjHEKQTwDvRJMuyXBPjBPuzpQ",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477749858_4BTG5vA4MDDAYU3ogKYuoVAgb6bWYFSyEUSmjjVKmb6XLh8id11WyxtcUNyaN7bfaMN7Gk5TwYM26uznnvGKBE2o_2_3_in",
+      "kind": "receipt",
+      "time": "2026-12-05T10:51:29Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "4143.232847",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "4BTG5vA4MDDAYU3ogKYuoVAgb6bWYFSyEUSmjjVKmb6XLh8id11WyxtcUNyaN7bfaMN7Gk5TwYM26uznnvGKBE2o",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477858355_5eCfEh14w6FcbtLKNiSXFjjqdZmsmAkygutfrNCJ4V1GBVgsXwxDAPDd6fX6QBekTXZBhtWUu3kRyJj3FvKVPSbd_2_6_in",
+      "kind": "receipt",
+      "time": "2026-12-05T17:17:58Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "4005.711806",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "5eCfEh14w6FcbtLKNiSXFjjqdZmsmAkygutfrNCJ4V1GBVgsXwxDAPDd6fX6QBekTXZBhtWUu3kRyJj3FvKVPSbd",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477621926_MmYEbManE1DEBFDfi15CTkSxDmrb66HF7VVWbrMpcqmzoWzPm9Njapo5EC1p8Ypo1nfHBZctPZQyNPVtALzbwky_2_17_in",
+      "kind": "receipt",
+      "time": "2026-12-05T03:15:33Z",
+      "mint": "AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz",
+      "symbol": "bro",
+      "amount": "14891.753686",
+      "counterparty": "JEAJtdTxy5sPTLpo2Q4bK9SpiyvL6eyTMiqf6P3i8fNp",
+      "tx_hash": "MmYEbManE1DEBFDfi15CTkSxDmrb66HF7VVWbrMpcqmzoWzPm9Njapo5EC1p8Ypo1nfHBZctPZQyNPVtALzbwky",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477799370_3cBREZMavmHufj4iwWzKvhuqcf9ACsjqLCzMWDBuat3ArDWJu15NiNNR2fp9XKFne5s53Fmqr1fN6oRP2LNK8zG5_2_3_in",
+      "kind": "receipt",
+      "time": "2026-12-05T13:47:54Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "3442.233727",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "3cBREZMavmHufj4iwWzKvhuqcf9ACsjqLCzMWDBuat3ArDWJu15NiNNR2fp9XKFne5s53Fmqr1fN6oRP2LNK8zG5",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477766073_2g4YSRsjxFNk8Rua22VL3dFs67ScfaND1kYFpzxNRQU8oYTyJM5Ax5Spdgi8MAkgYK6RJ5peLwBbLtfJUrDn4UfR_2_3_in",
+      "kind": "receipt",
+      "time": "2026-12-05T11:49:16Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "3408.259233",
+      "counterparty": "3pjD5trPx9i7CTAi1Y8VaFLa1JjsbY9HHyjruNPu6kcb",
+      "tx_hash": "2g4YSRsjxFNk8Rua22VL3dFs67ScfaND1kYFpzxNRQU8oYTyJM5Ax5Spdgi8MAkgYK6RJ5peLwBbLtfJUrDn4UfR",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477900550_4amBsKFTSjK6Jis4k2qQttde18eM6pPfM74rRpg6zTBfyrFJaX3pZ73PpTSGsj49uBRiJYWyYLJZYf3dpqEycPL5_2_0_in",
+      "kind": "receipt",
+      "time": "2026-12-05T19:48:26Z",
+      "mint": "5wSQpQfbdSKs7amvyxa2XTzWXNyionERZWdDWykYm1At",
+      "symbol": "SOUVENIR",
+      "amount": "1422.91311",
+      "counterparty": "BBYgTobo4xWWqP7WnErNDd3je8VjaMnJdMsKE3XhK82i",
+      "tx_hash": "4amBsKFTSjK6Jis4k2qQttde18eM6pPfM74rRpg6zTBfyrFJaX3pZ73PpTSGsj49uBRiJYWyYLJZYf3dpqEycPL5",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477757033_2zN9N3r2ZeD3cCTqS3mptkv2ZnwQ19EYNp5qgy2zErjXWxHgeBcYXV7bnTW7r3FnXzyPiBbRuHPpTJv8tSYoHUpL_2_7_in",
+      "kind": "receipt",
+      "time": "2026-12-05T11:17:06Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "41.305603",
+      "counterparty": "DiRb1CeQkf3ofQKJhnw53YZLehdeaTuTTU1DNUSSpuH",
+      "tx_hash": "2zN9N3r2ZeD3cCTqS3mptkv2ZnwQ19EYNp5qgy2zErjXWxHgeBcYXV7bnTW7r3FnXzyPiBbRuHPpTJv8tSYoHUpL",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477567535_53aeRpT338nxqaH7HJuufwLexTbvY848eTpzEsgqAQ4o6p8UFCH4ihDvRTjkd4rzXqM89X5CVhNtekHrErtLjHLT_2_5_in",
+      "kind": "receipt",
+      "time": "2026-12-05T00:01:31Z",
+      "mint": "D1daGWL56VrjVagTKsGQRJagpDzyXAGZFmGV6XrFpump",
+      "symbol": "Scat",
+      "amount": "395114.074575",
+      "counterparty": "E9FFjBqb76dtNDDk6hUU554VMBUwUFgC5wmfLrmoJoyx",
+      "tx_hash": "53aeRpT338nxqaH7HJuufwLexTbvY848eTpzEsgqAQ4o6p8UFCH4ihDvRTjkd4rzXqM89X5CVhNtekHrErtLjHLT",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477570610_2zBow6EtWh4WfWa7JQntDc6eJ8py7ciCWZ8BtKwpK16wGoobevQhX4BwS1pVV7sRZ7YjQ1dSWZhHUAi4RL8gLpXT_3_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T00:12:26Z",
+      "mint": "BHrbVymRkvhWcCDBc73F29FwayPbyi3zBbkzcscqpump",
+      "symbol": "WORTHLESS",
+      "amount": "10000000.0",
+      "counterparty": "GB5uAPcvS8rKwnLMaBd3P9gVsA5R1adodBKFqLZG3d6D",
+      "tx_hash": "2zBow6EtWh4WfWa7JQntDc6eJ8py7ciCWZ8BtKwpK16wGoobevQhX4BwS1pVV7sRZ7YjQ1dSWZhHUAi4RL8gLpXT",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477577967_FpVpa6ZjTDGh5YK391zM4gKwN35YaRwfoRGrQ5JDSimheBw9J5aSjHC7nTAmUQspcxQgVSbfRs9uzAjFXMof8Au_4_12_in",
+      "kind": "receipt",
+      "time": "2026-12-05T00:38:39Z",
+      "mint": "8GH4L4xibuqk7KAe5CSv9spiwVktPRjKcwAHwCffpump",
+      "symbol": "RETARDMAXXING",
+      "amount": "17009566.683498",
+      "counterparty": "2FJRZmjgBaGMtdLo3az8YqmCbPXK2mGPbKefnf1xqkUM",
+      "tx_hash": "FpVpa6ZjTDGh5YK391zM4gKwN35YaRwfoRGrQ5JDSimheBw9J5aSjHC7nTAmUQspcxQgVSbfRs9uzAjFXMof8Au",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477583494_3aWtAyMwm3tBhmAyMVV8mKZqJrv7stEaMDfxSFDBYMUs3PSgA6gb8mgPCahvcxWuGC3uCoQxccLBUAoRVDRxB48B_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T00:58:22Z",
+      "mint": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+      "symbol": "P=SSY",
+      "amount": "83000000.0",
+      "counterparty": "CoSBdHyBnZA8uAeu3fJn1mByCK3qeX2q6mqUVTsagDDT",
+      "tx_hash": "3aWtAyMwm3tBhmAyMVV8mKZqJrv7stEaMDfxSFDBYMUs3PSgA6gb8mgPCahvcxWuGC3uCoQxccLBUAoRVDRxB48B",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477589196_2v1ZB8TdUmZDWx4qaqqPRaRNa9Rf1UKmeqiWYRwbrus2NvjGyiyEmif4HLMKrXv2vAEyxYndmn38wdD9AoDpFbaa_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:18:40Z",
+      "mint": "8M9MV4V9R14fgJLpnFhoRWLY13BBfzRbsdNtLtE6Sfd7",
+      "symbol": "v=gina",
+      "amount": "30000.0",
+      "counterparty": "8Zwa4kvkyeQeSrdzxhswrU5rhjtu9GEekFZgDJqV4qw1",
+      "tx_hash": "2v1ZB8TdUmZDWx4qaqqPRaRNa9Rf1UKmeqiWYRwbrus2NvjGyiyEmif4HLMKrXv2vAEyxYndmn38wdD9AoDpFbaa",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477590827_3FJXdeJ3sSS8L9Hfx1g7QMQyqFPuqM4kXCT7NjdCjQ79vDQNG3V8njVVFv9JbTQhLgXkcBs7RR7UdFf5vS7P7g4F_3_19_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:24:29Z",
+      "mint": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+      "symbol": "P=SSY",
+      "amount": "1708089.138005",
+      "counterparty": "7Tu69kvjf8zPoSjieCCGPASVfW5LLRRanFW2TrVCVbie",
+      "tx_hash": "3FJXdeJ3sSS8L9Hfx1g7QMQyqFPuqM4kXCT7NjdCjQ79vDQNG3V8njVVFv9JbTQhLgXkcBs7RR7UdFf5vS7P7g4F",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477591112_5K4oiCRx6z6buxRvETw4aB8J8EGyDqnsV49wBJA6jvvL7FM921ERU4txB2bTn4sqphFxHt6D54hJyRgJXmS3YURw_3_11_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:25:30Z",
+      "mint": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+      "symbol": "P=SSY",
+      "amount": "2730674.650145",
+      "counterparty": "7Tu69kvjf8zPoSjieCCGPASVfW5LLRRanFW2TrVCVbie",
+      "tx_hash": "5K4oiCRx6z6buxRvETw4aB8J8EGyDqnsV49wBJA6jvvL7FM921ERU4txB2bTn4sqphFxHt6D54hJyRgJXmS3YURw",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477595369_EJgpPnMYx37WVdjZ6buN4BMRhWYXvv6UyqKBcWt2ibmTY2w6dgAUMrM2tXFjMzWLCTSYPiR3VuU7YxNSGTwA1D2_4_14_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:40:41Z",
+      "mint": "GACmMKjRH8X68hzDhLCb1BBHa8GrVCjNMiKzRVRCfuST",
+      "symbol": "v=agina",
+      "amount": "10850477.964748",
+      "counterparty": "ChDfpK4sraaR2dMvU6JfpiQM92zvX9PyL63RJt4LCdrd",
+      "tx_hash": "EJgpPnMYx37WVdjZ6buN4BMRhWYXvv6UyqKBcWt2ibmTY2w6dgAUMrM2tXFjMzWLCTSYPiR3VuU7YxNSGTwA1D2",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477595466_2PCKJ9m18Pts3awBiKQJ32zCzwpHFL8s1TNLcBB6WsTMXWMYBHPdhnD1gaBTmW3eHPWuTWJacpAThijmNJCe39pA_4_11_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:41:03Z",
+      "mint": "8GhgVKmawp3wkEn1fYmNjJKP8zW97ctK2ZrE1gWYLpK2",
+      "symbol": "FARTCOIN",
+      "amount": "7857707.434054",
+      "counterparty": "EZMXPHootTTSEhwf3SpNvQdRa8XAQFX8FhzsiJ2EVuAW",
+      "tx_hash": "2PCKJ9m18Pts3awBiKQJ32zCzwpHFL8s1TNLcBB6WsTMXWMYBHPdhnD1gaBTmW3eHPWuTWJacpAThijmNJCe39pA",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477597578_4yditYyL8Yj8LVHWkbJFtuVfvbTHYRcW1EbFq9tKzm9nDofm3dYwwdy49rHLBNNWNjQ7qTEDutM3faSwyDfa2yhf_2_15_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:48:37Z",
+      "mint": "D1daGWL56VrjVagTKsGQRJagpDzyXAGZFmGV6XrFpump",
+      "symbol": "Scat",
+      "amount": "3329662.942175",
+      "counterparty": "2phnxb5ZbzRSHv9vvFn5KrWDBJ9e8RFKeemV7fpsGwWf",
+      "tx_hash": "4yditYyL8Yj8LVHWkbJFtuVfvbTHYRcW1EbFq9tKzm9nDofm3dYwwdy49rHLBNNWNjQ7qTEDutM3faSwyDfa2yhf",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477597994_4VVDedCxGUMATqEspMWX3AFEJBtCEVrwgx13BXeFevnN4nBv9PcfMUVYL4TJXgQECZTAK3zTrNdS3S5xL792nk9H_2_15_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:50:06Z",
+      "mint": "D1daGWL56VrjVagTKsGQRJagpDzyXAGZFmGV6XrFpump",
+      "symbol": "Scat",
+      "amount": "8455490.012046",
+      "counterparty": "2phnxb5ZbzRSHv9vvFn5KrWDBJ9e8RFKeemV7fpsGwWf",
+      "tx_hash": "4VVDedCxGUMATqEspMWX3AFEJBtCEVrwgx13BXeFevnN4nBv9PcfMUVYL4TJXgQECZTAK3zTrNdS3S5xL792nk9H",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477598545_5hzMsD2Pw7SSVrBvSAVEShY5uo2pj2UKXnGyY3CEyULkYHy3eEVutEssgkSQJDDcxZeu6F9pKB4TAieumLcgZtft_3_10_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:52:04Z",
+      "mint": "9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump",
+      "symbol": "P=SSY",
+      "amount": "1704913.218181",
+      "counterparty": "727dBpwAmdK3aNNJebem5EcLzD4m6VKrRAsthA5XXd65",
+      "tx_hash": "5hzMsD2Pw7SSVrBvSAVEShY5uo2pj2UKXnGyY3CEyULkYHy3eEVutEssgkSQJDDcxZeu6F9pKB4TAieumLcgZtft",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477599834_52qAFJ4x1JiwavCuv9rC248C7XFEhcjgry3GZanXssmWWJJZMKpqdX1JTggDdzMezugU2TqwgDj7R6sLNbh4gTh3_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T01:56:39Z",
+      "mint": "F6m1LmqxcMr8frYWbD4NWsxP3RbAGgTJvcNowN5Ypump",
+      "symbol": "b=by",
+      "amount": "100000.0",
+      "counterparty": "DVm6PNEwtupTYZQfBRdBaraNoht5zs3y6eCd5pmhBhjx",
+      "tx_hash": "52qAFJ4x1JiwavCuv9rC248C7XFEhcjgry3GZanXssmWWJJZMKpqdX1JTggDdzMezugU2TqwgDj7R6sLNbh4gTh3",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477601159_5tupjGNPuaCXm9oKk2sQVLAYLthsDfRUqeawPBEMuQ378EutT6Kc4vzChdpXcQs9ZoEpPj5GF38vTfAMvXZdT3VU_10_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:01:21Z",
+      "mint": "Fdv9HrERg3WZo2wBCWMJ9ySb2uddfTfkTSNM8GeabKKN",
+      "symbol": "Fdv9HrERg3WZo2wBCWMJ9ySb2uddfTfkTSNM8GeabKKN",
+      "amount": "1000.0",
+      "counterparty": null,
+      "tx_hash": "5tupjGNPuaCXm9oKk2sQVLAYLthsDfRUqeawPBEMuQ378EutT6Kc4vzChdpXcQs9ZoEpPj5GF38vTfAMvXZdT3VU",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477602444_4wipcTKBGWidNEsQQDjxogoP7uECD3BZsDygD1RNQ259Rfa1JeSwMEAdxDapE7oUfjjZ4Fgk8Lgh8t6kZa7C9FrB_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:05:57Z",
+      "mint": "8gdmm7YAPureeN2eQTt5j41uyB93JRpHh7NuoDBBpump",
+      "symbol": "MP=NIS",
+      "amount": "5000000.0",
+      "counterparty": "CoSBdHyBnZA8uAeu3fJn1mByCK3qeX2q6mqUVTsagDDT",
+      "tx_hash": "4wipcTKBGWidNEsQQDjxogoP7uECD3BZsDygD1RNQ259Rfa1JeSwMEAdxDapE7oUfjjZ4Fgk8Lgh8t6kZa7C9FrB",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477602759_5SvHK3x7XPpSLxwaB3Wxtf59SYHNA7izxMNzDL7RrLjGmqCqbsQ9K4EgrWKc3HxbzaoawHBqCxkfMgfMfn7Ugpox_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:07:04Z",
+      "mint": "4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump",
+      "symbol": "B=LLS",
+      "amount": "1000000.0",
+      "counterparty": "8NFh9y6qmMigMvRtT2KhrnCDo4BE2jMYcondAzmXZ26E",
+      "tx_hash": "5SvHK3x7XPpSLxwaB3Wxtf59SYHNA7izxMNzDL7RrLjGmqCqbsQ9K4EgrWKc3HxbzaoawHBqCxkfMgfMfn7Ugpox",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477603472_3w7wQgoTEPBbhS1JxPgih9GeDYpj3oPZyBW4KSZHqruGkVSFtuGGgpiMkSvZ5SzhZ2qEHhnq1Qqf4pW4v5qTukpQ_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:09:38Z",
+      "mint": "4nkt66kA2SyRyVoRc3XjChAkH1kZ9uMEe7esNSaupump",
+      "symbol": "B=LLS",
+      "amount": "100000.0",
+      "counterparty": "FMt9FKmojHqXiNCusZV9VKUcQTrv8PgJVQxdiicpxqBb",
+      "tx_hash": "3w7wQgoTEPBbhS1JxPgih9GeDYpj3oPZyBW4KSZHqruGkVSFtuGGgpiMkSvZ5SzhZ2qEHhnq1Qqf4pW4v5qTukpQ",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477603970_2g5vhEmVbZzUsLBxFvvd5eiYyXhQRAmwBoC78A2vF5ZrCjvxn8fbB91b3wSwJ6Ne363bVcK87jFJMyxNxS41LkiY_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:11:25Z",
+      "mint": "ZtpeWj8DTkrrTkSKRTFycQwqjq1r3NQ5sWHhrYrpump",
+      "symbol": "S=X",
+      "amount": "18000000.0",
+      "counterparty": "EYbh3jhtyM9bbwNcCYnpMheuEZzfMWFsKPnGsERTXGS7",
+      "tx_hash": "2g5vhEmVbZzUsLBxFvvd5eiYyXhQRAmwBoC78A2vF5ZrCjvxn8fbB91b3wSwJ6Ne363bVcK87jFJMyxNxS41LkiY",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477609166_vCHnZsdxw9iJSe4tEiN1XQ1wQoXVj8DTYk1ubyj3NxjtBZvHD7FQNUzrWk7154fZDfpaoyFysa65sFxSd3wqHUG_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:29:57Z",
+      "mint": "F6m1LmqxcMr8frYWbD4NWsxP3RbAGgTJvcNowN5Ypump",
+      "symbol": "b=by",
+      "amount": "1000000.0",
+      "counterparty": "DVm6PNEwtupTYZQfBRdBaraNoht5zs3y6eCd5pmhBhjx",
+      "tx_hash": "vCHnZsdxw9iJSe4tEiN1XQ1wQoXVj8DTYk1ubyj3NxjtBZvHD7FQNUzrWk7154fZDfpaoyFysa65sFxSd3wqHUG",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477613249_2hEwogKczCw6fr96u2mBkMQr2wrx8rGPfB8x6Wv8RSCsDcwNJSY4yGokMwri8NFgAEZTYGPPsJZNN4SuCSNSa5NU_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:44:35Z",
+      "mint": "7KWzvLEcPACr2kRsCGXVBVaFx2o7r7v4ap5PZAtTpump",
+      "symbol": "sis",
+      "amount": "27000000.0",
+      "counterparty": "CoSBdHyBnZA8uAeu3fJn1mByCK3qeX2q6mqUVTsagDDT",
+      "tx_hash": "2hEwogKczCw6fr96u2mBkMQr2wrx8rGPfB8x6Wv8RSCsDcwNJSY4yGokMwri8NFgAEZTYGPPsJZNN4SuCSNSa5NU",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477615000_3m2sGbqCfG2GZyTK5PkXLueMd3pKygEyTURAdkCh4LwNz9uNyJcHySq83ngrjeXmFaUk41ux522EU38DAC9Sgsck_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T02:50:50Z",
+      "mint": "7KWzvLEcPACr2kRsCGXVBVaFx2o7r7v4ap5PZAtTpump",
+      "symbol": "sis",
+      "amount": "8928971.28787",
+      "counterparty": "9kCfiGKYLKVCrNniFopht728izWfnUGHbEueY2toYnRb",
+      "tx_hash": "3m2sGbqCfG2GZyTK5PkXLueMd3pKygEyTURAdkCh4LwNz9uNyJcHySq83ngrjeXmFaUk41ux522EU38DAC9Sgsck",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477620233_4n5nRK1px83GYwDwg5qqHJWD2AXF8bo94N4CuTE4iTL5JKpiGQakW6dum2duTd1f6iNam1qGWeEmpkVfhqDwt4pa_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T03:09:30Z",
+      "mint": "7KWzvLEcPACr2kRsCGXVBVaFx2o7r7v4ap5PZAtTpump",
+      "symbol": "sis",
+      "amount": "18900000.0",
+      "counterparty": "CoSBdHyBnZA8uAeu3fJn1mByCK3qeX2q6mqUVTsagDDT",
+      "tx_hash": "4n5nRK1px83GYwDwg5qqHJWD2AXF8bo94N4CuTE4iTL5JKpiGQakW6dum2duTd1f6iNam1qGWeEmpkVfhqDwt4pa",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477623693_2h5w6SadZBMxDadUzfKDhkGafuh5MuivhdivLLskp3N78FQ3qszLHw616mWyUbsGQyPN6LqWZxPDXb28eAtcVVbw_5_15_in",
+      "kind": "receipt",
+      "time": "2026-12-05T03:21:50Z",
+      "mint": "Cz5SfCrd43ogT93iFtUXGwngwpZDFAGWQBi875GWpump",
+      "symbol": "BIKINSEM",
+      "amount": "15776096.400243",
+      "counterparty": "9L8BKPZcX8a11eivhMuBB1mTjh5zAxikeBxaKHVb7W4D",
+      "tx_hash": "2h5w6SadZBMxDadUzfKDhkGafuh5MuivhdivLLskp3N78FQ3qszLHw616mWyUbsGQyPN6LqWZxPDXb28eAtcVVbw",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477623809_2i56DRSbUcNTsP5Rsq18bcpeNvxoda39epJCWKJNvzTtek14v3m1GbVEPXsoj4M5aLX5TtD7itpdd1jruTxar786_3_12_in",
+      "kind": "receipt",
+      "time": "2026-12-05T03:22:15Z",
+      "mint": "Cz5SfCrd43ogT93iFtUXGwngwpZDFAGWQBi875GWpump",
+      "symbol": "BIKINSEM",
+      "amount": "7918526.897716",
+      "counterparty": "9L8BKPZcX8a11eivhMuBB1mTjh5zAxikeBxaKHVb7W4D",
+      "tx_hash": "2i56DRSbUcNTsP5Rsq18bcpeNvxoda39epJCWKJNvzTtek14v3m1GbVEPXsoj4M5aLX5TtD7itpdd1jruTxar786",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477630165_668KtLdXsxQ3svtXqqNtPDbugzCiNJDCACWA1kbebvbECzGmYZYkrksTpzLUVmXMFeuuSYzYpM9MEhDCP2TJJMcS_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T03:44:58Z",
+      "mint": "BLLq5EPCKiELFibNweXh9AzSUhfuJLhdDpFadzsspump",
+      "symbol": "SQ=IRT",
+      "amount": "20000000.0",
+      "counterparty": "DRiC5MvYcc3v752kaVkDczhwir3xkyLXiSAZ49oph5pA",
+      "tx_hash": "668KtLdXsxQ3svtXqqNtPDbugzCiNJDCACWA1kbebvbECzGmYZYkrksTpzLUVmXMFeuuSYzYpM9MEhDCP2TJJMcS",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477630316_2Xi7dK7EAiMqP6xoDsGTr4pCDrNTbZjRGSMENXjxVJfyigTKdLfdjt9aW1FJmzSBCKQUZeresQwyaRzcWkUac3qw_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T03:45:31Z",
+      "mint": "49kRG18NW7qK6qoy9tW2WRV6TEuZJk9xmP5rJMcNpump",
+      "symbol": "Clit",
+      "amount": "20000000.0",
+      "counterparty": "DRiC5MvYcc3v752kaVkDczhwir3xkyLXiSAZ49oph5pA",
+      "tx_hash": "2Xi7dK7EAiMqP6xoDsGTr4pCDrNTbZjRGSMENXjxVJfyigTKdLfdjt9aW1FJmzSBCKQUZeresQwyaRzcWkUac3qw",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477631944_5pCVKdm2KbrYU9ZFV7aHJhJu3bRkg4tG4YUPc9TjDVzPJjs9Yd4csebekUUupETsCVVduzcDXbfVQ8GZrQtYyU7P_3_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T03:51:18Z",
+      "mint": "8sc1WHsMfCYR2PS3VH8UbANFwoF2bnM23UeQtdm5DFun",
+      "symbol": "QI",
+      "amount": "26097923.535026",
+      "counterparty": "65zTdqu5sjmaHgqRHZuupbF8QUJ3YMyxEB66Pos9mqi5",
+      "tx_hash": "5pCVKdm2KbrYU9ZFV7aHJhJu3bRkg4tG4YUPc9TjDVzPJjs9Yd4csebekUUupETsCVVduzcDXbfVQ8GZrQtYyU7P",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477638791_5i3RrkLmcJwdkunxKsaE3QDZCPEm4NZmZoRCNifgzvuHxuCUS1Y7h9oxFzaFYddu3Sf6aNtJhgUTwXuhYLjNbNNo_3_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:15:42Z",
+      "mint": "HyTRnmxt8tQ6khJCX4t371Wk1SPd2mJ7v5nRKpfBpump",
+      "symbol": "SAFE",
+      "amount": "11667660.092355",
+      "counterparty": "5k3BFkvdSUQsKYekodTwV9JYdoGG2oZembqj2cycQvic",
+      "tx_hash": "5i3RrkLmcJwdkunxKsaE3QDZCPEm4NZmZoRCNifgzvuHxuCUS1Y7h9oxFzaFYddu3Sf6aNtJhgUTwXuhYLjNbNNo",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477638883_DyuqY4HZS4cutzqUFDib8JqVA1sLBhvJxx7scsS2agdwrxTWBbY9Mh5MrkSUpAyBueQ6mKkWuzXCwtCqmFPBqtB_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:16:02Z",
+      "mint": "HyTRnmxt8tQ6khJCX4t371Wk1SPd2mJ7v5nRKpfBpump",
+      "symbol": "SAFE",
+      "amount": "7551922.706662",
+      "counterparty": "5k3BFkvdSUQsKYekodTwV9JYdoGG2oZembqj2cycQvic",
+      "tx_hash": "DyuqY4HZS4cutzqUFDib8JqVA1sLBhvJxx7scsS2agdwrxTWBbY9Mh5MrkSUpAyBueQ6mKkWuzXCwtCqmFPBqtB",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477639171_2dNzXoVvuj5U6VFjBc6rFmGXfgp1DijBhB7UDzAF9KUYzAmeiPzRiPnWhqJ32TTYQ6rWwDfTGefz3eNsjfty9Gfp_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:17:04Z",
+      "mint": "HyTRnmxt8tQ6khJCX4t371Wk1SPd2mJ7v5nRKpfBpump",
+      "symbol": "SAFE",
+      "amount": "23492081.456211",
+      "counterparty": "5k3BFkvdSUQsKYekodTwV9JYdoGG2oZembqj2cycQvic",
+      "tx_hash": "2dNzXoVvuj5U6VFjBc6rFmGXfgp1DijBhB7UDzAF9KUYzAmeiPzRiPnWhqJ32TTYQ6rWwDfTGefz3eNsjfty9Gfp",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477648812_2NJLtcQWYN8pE4CSftuadReLQBriENTGKxcguxvTbcFsaqenKhf3L1ehrgEVYAE2BBzLbvQAG77YLs26UjMKmiyG_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:51:21Z",
+      "mint": "F6m1LmqxcMr8frYWbD4NWsxP3RbAGgTJvcNowN5Ypump",
+      "symbol": "b=by",
+      "amount": "9000000.0",
+      "counterparty": "DVm6PNEwtupTYZQfBRdBaraNoht5zs3y6eCd5pmhBhjx",
+      "tx_hash": "2NJLtcQWYN8pE4CSftuadReLQBriENTGKxcguxvTbcFsaqenKhf3L1ehrgEVYAE2BBzLbvQAG77YLs26UjMKmiyG",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477649793_TatN6dXqNg3i3JLE36Nm9R37zZhyKXjhZZJXUfckVuVFWspkY3hSTbHKCdPPbNtrGiLaJCRyPEa3Hrvcmg2zKWU_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:54:51Z",
+      "mint": "HyTRnmxt8tQ6khJCX4t371Wk1SPd2mJ7v5nRKpfBpump",
+      "symbol": "SAFE",
+      "amount": "65527767.684908",
+      "counterparty": "5k3BFkvdSUQsKYekodTwV9JYdoGG2oZembqj2cycQvic",
+      "tx_hash": "TatN6dXqNg3i3JLE36Nm9R37zZhyKXjhZZJXUfckVuVFWspkY3hSTbHKCdPPbNtrGiLaJCRyPEa3Hrvcmg2zKWU",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477649916_4XARPKT9MQsGt39J9trdNnhCwyeCKE7N2LCj9Uhzhhvy8C3qnvx6mjXrvFU9s8c9q3Huzz1A3WZQdN76hNwGGxP_2_17_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:55:18Z",
+      "mint": "HyTRnmxt8tQ6khJCX4t371Wk1SPd2mJ7v5nRKpfBpump",
+      "symbol": "SAFE",
+      "amount": "54938562.215378",
+      "counterparty": "5k3BFkvdSUQsKYekodTwV9JYdoGG2oZembqj2cycQvic",
+      "tx_hash": "4XARPKT9MQsGt39J9trdNnhCwyeCKE7N2LCj9Uhzhhvy8C3qnvx6mjXrvFU9s8c9q3Huzz1A3WZQdN76hNwGGxP",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477650037_3hYzvYRSDQNAs37C22e8UavCESb4WyUdmWjctWJo9MmzrosRqWJbyhDM7iNGo31vFwLQjqg1Ee739hmMmFpPiLHH_2_13_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:55:43Z",
+      "mint": "HyTRnmxt8tQ6khJCX4t371Wk1SPd2mJ7v5nRKpfBpump",
+      "symbol": "SAFE",
+      "amount": "8045867.369253",
+      "counterparty": "5k3BFkvdSUQsKYekodTwV9JYdoGG2oZembqj2cycQvic",
+      "tx_hash": "3hYzvYRSDQNAs37C22e8UavCESb4WyUdmWjctWJo9MmzrosRqWJbyhDM7iNGo31vFwLQjqg1Ee739hmMmFpPiLHH",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477650536_4EDmS5Jj2MXDLsqZHNsy6ipQWjAnEVktwqRPaVQr3KoUBc9uzUNFsxq6PKZ8J5gyu2ufmfimMtQJvrUGLgeL2DH5_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:57:29Z",
+      "mint": "HyTRnmxt8tQ6khJCX4t371Wk1SPd2mJ7v5nRKpfBpump",
+      "symbol": "SAFE",
+      "amount": "7287778.360893",
+      "counterparty": "5k3BFkvdSUQsKYekodTwV9JYdoGG2oZembqj2cycQvic",
+      "tx_hash": "4EDmS5Jj2MXDLsqZHNsy6ipQWjAnEVktwqRPaVQr3KoUBc9uzUNFsxq6PKZ8J5gyu2ufmfimMtQJvrUGLgeL2DH5",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477650719_bfZ7FmDRjPNxGTF48ZqUb4TNB7zeSXSw2RCMzJb5SDjoy7ohwEFmqg7noLkSgEPrqPsZ6vyzr2xLy2iSt3NAGCt_2_18_in",
+      "kind": "receipt",
+      "time": "2026-12-05T04:58:07Z",
+      "mint": "HyTRnmxt8tQ6khJCX4t371Wk1SPd2mJ7v5nRKpfBpump",
+      "symbol": "SAFE",
+      "amount": "5353923.39371",
+      "counterparty": "5k3BFkvdSUQsKYekodTwV9JYdoGG2oZembqj2cycQvic",
+      "tx_hash": "bfZ7FmDRjPNxGTF48ZqUb4TNB7zeSXSw2RCMzJb5SDjoy7ohwEFmqg7noLkSgEPrqPsZ6vyzr2xLy2iSt3NAGCt",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477656074_5SLAYZbteGvWnD8YGaRKJVX3sfo5nujjKwi9aD42KWgSeodKxZ8p8tVjgPQwd6vqK4X5aQdZ94daYg7RinzR2Lde_3_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T05:17:12Z",
+      "mint": "ASdcfNnGR6HfxgnuvLZpFBs2ciban3NUGoPcyNiNpump",
+      "symbol": "BITCORN",
+      "amount": "24852443.019593",
+      "counterparty": "8sjjRZPSwHKAVZQAsJqojSP3rsRDmALjYfxvNfctp3aR",
+      "tx_hash": "5SLAYZbteGvWnD8YGaRKJVX3sfo5nujjKwi9aD42KWgSeodKxZ8p8tVjgPQwd6vqK4X5aQdZ94daYg7RinzR2Lde",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477658216_2yt8XYFmNf7SAEg7Avk92cczJ9xi3GP1Ny1YqhjnhkHqmpYEfQpzhbzRFS1xkHqfA1GibhUwC16qXGd257qnj2P1_2_18_in",
+      "kind": "receipt",
+      "time": "2026-12-05T05:24:51Z",
+      "mint": "HyTRnmxt8tQ6khJCX4t371Wk1SPd2mJ7v5nRKpfBpump",
+      "symbol": "SAFE",
+      "amount": "7686895.026118",
+      "counterparty": "5k3BFkvdSUQsKYekodTwV9JYdoGG2oZembqj2cycQvic",
+      "tx_hash": "2yt8XYFmNf7SAEg7Avk92cczJ9xi3GP1Ny1YqhjnhkHqmpYEfQpzhbzRFS1xkHqfA1GibhUwC16qXGd257qnj2P1",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477668249_5CkMpC5bxJA2jmDnq2YvbpaTeuvjwZaJC1rJqwHdK3mEEqm4xN83G4XSmXdraf1w2aNTuWtfMCnetAAvPUct6tdP_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T06:00:42Z",
+      "mint": "HyTRnmxt8tQ6khJCX4t371Wk1SPd2mJ7v5nRKpfBpump",
+      "symbol": "SAFE",
+      "amount": "10625216.730579",
+      "counterparty": "5k3BFkvdSUQsKYekodTwV9JYdoGG2oZembqj2cycQvic",
+      "tx_hash": "5CkMpC5bxJA2jmDnq2YvbpaTeuvjwZaJC1rJqwHdK3mEEqm4xN83G4XSmXdraf1w2aNTuWtfMCnetAAvPUct6tdP",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?cursor=eyJzbG90Ijo0Nzc2ODIyMjQsInR4X2luZGV4IjoxMDgsIml4X2luZGV4IjozLCJpbm5lcl9peF9pbmRleCI6LTEsImRpcmVjdGlvbiI6ImluIiwiZnJvbSI6MTc5NjQyODgwMCwidG8iOjE3OTY1MTUyMDB9&direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.990Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477682224_3CCNY68EDT6KgUfbgjfzh89KTvWeG75MxpMFSbUFzXGrZiLs2WBRCWkwtiAkrakMbqLrgPVAaHvUoE1uCgGj5Sp2_3_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T06:50:37Z",
+      "mint": "jD2BVGeiECrF8VvkmQrQtL6iDSWg1YYCoy8y92Jpump",
+      "symbol": "PQB",
+      "amount": "500000.0",
+      "counterparty": "7bKSSQuX5nSjRYPCEtb1VFUjGnXK3BThgZmVXgpfpAv2",
+      "tx_hash": "3CCNY68EDT6KgUfbgjfzh89KTvWeG75MxpMFSbUFzXGrZiLs2WBRCWkwtiAkrakMbqLrgPVAaHvUoE1uCgGj5Sp2",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477682467_BF59qpC3YKXi7YqCkYEd2ZQHS84pVTqVGkGvzJjfxF92KfHKjSn8jzQEhpZibeFaPRzkj2gKkoamjXB6MxUuDp1_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T06:51:30Z",
+      "mint": "jD2BVGeiECrF8VvkmQrQtL6iDSWg1YYCoy8y92Jpump",
+      "symbol": "PQB",
+      "amount": "500000.0",
+      "counterparty": "7bKSSQuX5nSjRYPCEtb1VFUjGnXK3BThgZmVXgpfpAv2",
+      "tx_hash": "BF59qpC3YKXi7YqCkYEd2ZQHS84pVTqVGkGvzJjfxF92KfHKjSn8jzQEhpZibeFaPRzkj2gKkoamjXB6MxUuDp1",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477685293_3zSVBH6X4zkeXj7Xdo1k5beduRfeuu8TGU6ZNDjTgwM3GKTh2cMWo7jnztooPGziqeBMqFjxJjhoUWBj4JKMk671_3_18_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:01:33Z",
+      "mint": "FUzrb9grdCPNoyfzVznccC76aCvs4aaCdLGzEtJqpump",
+      "symbol": "QC",
+      "amount": "77555005.933006",
+      "counterparty": "5nYjx8xgaLcESLctYzxqXmdxKVLpAyRHf1CLjH4G8Xpb",
+      "tx_hash": "3zSVBH6X4zkeXj7Xdo1k5beduRfeuu8TGU6ZNDjTgwM3GKTh2cMWo7jnztooPGziqeBMqFjxJjhoUWBj4JKMk671",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477685475_37t3Q3ACwjHJHN4iEpVkU29CnsxR16PAt7Us8YDgLa9JCMgmphf4WN3nRGLXU6KYauAicnrdJS8B3kT99sEsiKZQ_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:02:13Z",
+      "mint": "FUzrb9grdCPNoyfzVznccC76aCvs4aaCdLGzEtJqpump",
+      "symbol": "QC",
+      "amount": "14525533.582457",
+      "counterparty": "5nYjx8xgaLcESLctYzxqXmdxKVLpAyRHf1CLjH4G8Xpb",
+      "tx_hash": "37t3Q3ACwjHJHN4iEpVkU29CnsxR16PAt7Us8YDgLa9JCMgmphf4WN3nRGLXU6KYauAicnrdJS8B3kT99sEsiKZQ",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477685493_2W7pkMgEw19icoDFziey75sGn1KvEH9NHGxb2jM474s65iwuYCZAGQqQ2NMySEkMwgssZFdf78Ah9CL3gfY7MzhJ_2_18_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:02:17Z",
+      "mint": "FUzrb9grdCPNoyfzVznccC76aCvs4aaCdLGzEtJqpump",
+      "symbol": "QC",
+      "amount": "13388308.445268",
+      "counterparty": "5nYjx8xgaLcESLctYzxqXmdxKVLpAyRHf1CLjH4G8Xpb",
+      "tx_hash": "2W7pkMgEw19icoDFziey75sGn1KvEH9NHGxb2jM474s65iwuYCZAGQqQ2NMySEkMwgssZFdf78Ah9CL3gfY7MzhJ",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477688354_5HkGVPsQLQGeBmhPjpBomXzakMQanFpwy1YeXcKX3JEcC1gaocNLqUFMgZV3ojgzspUQdVf25uKRiMvbSJLwnPbx_2_17_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:12:27Z",
+      "mint": "FUzrb9grdCPNoyfzVznccC76aCvs4aaCdLGzEtJqpump",
+      "symbol": "QC",
+      "amount": "74440438.743187",
+      "counterparty": "5nYjx8xgaLcESLctYzxqXmdxKVLpAyRHf1CLjH4G8Xpb",
+      "tx_hash": "5HkGVPsQLQGeBmhPjpBomXzakMQanFpwy1YeXcKX3JEcC1gaocNLqUFMgZV3ojgzspUQdVf25uKRiMvbSJLwnPbx",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477694856_3vbF5pAh7vpjaFmcGok28MbvnM3g7mMJzzsS2M5CLrBGTs6wSCsHLRcC1PugZvkACCuQneYanCzi5Nqx7znAiWMD_4_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:35:37Z",
+      "mint": "9VHwapSow5EHAZ2q4xJ7yXGBYrDxLKiXbiFdS3NpEMc5",
+      "symbol": "RBTC",
+      "amount": "21404311.831833",
+      "counterparty": "97znDBXdP2M7xBxo2c8H4en9HrnPPtMYHfDw6KHXTVMd",
+      "tx_hash": "3vbF5pAh7vpjaFmcGok28MbvnM3g7mMJzzsS2M5CLrBGTs6wSCsHLRcC1PugZvkACCuQneYanCzi5Nqx7znAiWMD",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477695814_4QZoirTLF4why4KKoVWi3sfF6ytyTXd3215jeSAQme49NzTvvWtyeXEZBiudFuBvcwaJmoqbdsxtjGvA5GpVEufq_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:39:02Z",
+      "mint": "FUzrb9grdCPNoyfzVznccC76aCvs4aaCdLGzEtJqpump",
+      "symbol": "QC",
+      "amount": "69751949.577241",
+      "counterparty": "5nYjx8xgaLcESLctYzxqXmdxKVLpAyRHf1CLjH4G8Xpb",
+      "tx_hash": "4QZoirTLF4why4KKoVWi3sfF6ytyTXd3215jeSAQme49NzTvvWtyeXEZBiudFuBvcwaJmoqbdsxtjGvA5GpVEufq",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477696526_5otXifyqnjmm26QuhEBVPZqYYXooPWRNDMg8d5dX29m4P8kCbnpJeJzwTdYg9eTQ3Xg3eooUdDbCtS8L8iUqMYXZ_3_13_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:41:35Z",
+      "mint": "YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump",
+      "symbol": "NO",
+      "amount": "10576670.124547",
+      "counterparty": "F1vsxqAFUNk22jCcTSMF6FYBgGwpdWDyVXNVtWRLc9uE",
+      "tx_hash": "5otXifyqnjmm26QuhEBVPZqYYXooPWRNDMg8d5dX29m4P8kCbnpJeJzwTdYg9eTQ3Xg3eooUdDbCtS8L8iUqMYXZ",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477697782_57gdDeoo941j7XWincPXC6BvJnxouvTPNgWVukMsxq8bK9JpCHpAKsdMmZ8tv2eAif31mw3JudCQ5L5wjYdeXyuf_2_25_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:46:05Z",
+      "mint": "FUzrb9grdCPNoyfzVznccC76aCvs4aaCdLGzEtJqpump",
+      "symbol": "QC",
+      "amount": "56831469.58526",
+      "counterparty": "5nYjx8xgaLcESLctYzxqXmdxKVLpAyRHf1CLjH4G8Xpb",
+      "tx_hash": "57gdDeoo941j7XWincPXC6BvJnxouvTPNgWVukMsxq8bK9JpCHpAKsdMmZ8tv2eAif31mw3JudCQ5L5wjYdeXyuf",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477698342_4GpXoVSggtjmDvPDKtj6zF57RSmGihKweEAgZJj1JudJduWcAfoQtn7JjJ7rmYNSyiVWXErVByQ6zNUha6HYMoHY_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:48:04Z",
+      "mint": "DHDiKQMfuURZSY96THjXf14qg41vrwUmSLYmPJqMBYEF",
+      "symbol": "Rimba",
+      "amount": "11000000.0",
+      "counterparty": "FozyChx6dHe5ySokvayDA25vr5r7RMNPncSMRmmzDPuv",
+      "tx_hash": "4GpXoVSggtjmDvPDKtj6zF57RSmGihKweEAgZJj1JudJduWcAfoQtn7JjJ7rmYNSyiVWXErVByQ6zNUha6HYMoHY",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477698690_5TMetTvtsBhErMzATj4KWu9kKhxttXSdaLYor7rXhLnuwKnKu5N7yuDHTahu6J3WxD3EQnzoZthgY5HGGSTgUFBY_4_6_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:49:19Z",
+      "mint": "89afgwnnpmqP5xJHuzqNNRJ9Xvjcg8JRVAiUhCqrpump",
+      "symbol": "Erebor",
+      "amount": "14492478.015037",
+      "counterparty": "BZ8N4YVedHyv4ggRNhmnHcmsWfVzxUo51PKixAnVbVFE",
+      "tx_hash": "5TMetTvtsBhErMzATj4KWu9kKhxttXSdaLYor7rXhLnuwKnKu5N7yuDHTahu6J3WxD3EQnzoZthgY5HGGSTgUFBY",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477698950_4e5QWLeT8W1xjosQBhsAYxfM8tHfuyqNDQPJVq3bh9uCpXKg9GVS8dGeNKR6oyWkhxgS6TzYAudsmhCdG1SkDHvP_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T07:50:14Z",
+      "mint": "2GQeTNyaoMi8D723qPMzfezF3YR7fABfu3y3aZD5pump",
+      "symbol": "D33P",
+      "amount": "10000000.0",
+      "counterparty": "DRiC5MvYcc3v752kaVkDczhwir3xkyLXiSAZ49oph5pA",
+      "tx_hash": "4e5QWLeT8W1xjosQBhsAYxfM8tHfuyqNDQPJVq3bh9uCpXKg9GVS8dGeNKR6oyWkhxgS6TzYAudsmhCdG1SkDHvP",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477705213_32e6JnXLB6177YivJyCE11o1LFRexqZ8fJq4R1qVqfNAypvtWnJb1FXG5WCJFoHrHKL4ieug6s7jiU5pcRSksFik_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T08:12:35Z",
+      "mint": "BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump",
+      "symbol": "P=3N15",
+      "amount": "10000.0",
+      "counterparty": "7QATBWdEWFNszto6YdpQwyhPftJQhMb2xjVhWDzFhMTB",
+      "tx_hash": "32e6JnXLB6177YivJyCE11o1LFRexqZ8fJq4R1qVqfNAypvtWnJb1FXG5WCJFoHrHKL4ieug6s7jiU5pcRSksFik",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477711576_3ifBN2KZk8qeAtEgEr5jvSDY23kJ95YQdeSubDjuAkzrbGx3U5n9LTrJsnuYCA1wDgZuq7dD1BTcM2oiJFB1GuKB_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T08:35:17Z",
+      "mint": "DzTcrXB4uiKbxv3x12TKXqPBrDrfhxAdsRpWhyVqpump",
+      "symbol": "BDAY",
+      "amount": "1000000.0",
+      "counterparty": "5SDnrW3wZrAk3ViiGBg5tjjLvQ3rXi37jqeG6swuHRZZ",
+      "tx_hash": "3ifBN2KZk8qeAtEgEr5jvSDY23kJ95YQdeSubDjuAkzrbGx3U5n9LTrJsnuYCA1wDgZuq7dD1BTcM2oiJFB1GuKB",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477715407_9R8BWznLFhQeQ7KS2StpKUuTUeiq1TpGmumPQ6q2UykWeSBMDZXtwhscHrVDGuKXphxCZ3kxrk3YhPF7EecPS7o_2_11_in",
+      "kind": "receipt",
+      "time": "2026-12-05T08:48:54Z",
+      "mint": "YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump",
+      "symbol": "NO",
+      "amount": "1710885.357159",
+      "counterparty": "F1vsxqAFUNk22jCcTSMF6FYBgGwpdWDyVXNVtWRLc9uE",
+      "tx_hash": "9R8BWznLFhQeQ7KS2StpKUuTUeiq1TpGmumPQ6q2UykWeSBMDZXtwhscHrVDGuKXphxCZ3kxrk3YhPF7EecPS7o",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477715835_4CTKg8VWwTBSffzVEAY5LMAXUhbaiEEVTx8CKSTL8CxE8MpBm6oZbBa8Jv7duZkEbhTywGpJc6cCe1RvYPB9YYA7_2_16_in",
+      "kind": "receipt",
+      "time": "2026-12-05T08:50:28Z",
+      "mint": "FUzrb9grdCPNoyfzVznccC76aCvs4aaCdLGzEtJqpump",
+      "symbol": "QC",
+      "amount": "9469595.021347",
+      "counterparty": "5nYjx8xgaLcESLctYzxqXmdxKVLpAyRHf1CLjH4G8Xpb",
+      "tx_hash": "4CTKg8VWwTBSffzVEAY5LMAXUhbaiEEVTx8CKSTL8CxE8MpBm6oZbBa8Jv7duZkEbhTywGpJc6cCe1RvYPB9YYA7",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477716324_64iN7LKjX6LoJdRMn5Kv6ew9FqTJx8JXDoNnfXZhwyqGQZrPxDeqDSZBi1S7kzuqAKCxtLWhYFdAvE4uv561jxTt_2_15_in",
+      "kind": "receipt",
+      "time": "2026-12-05T08:52:11Z",
+      "mint": "D1daGWL56VrjVagTKsGQRJagpDzyXAGZFmGV6XrFpump",
+      "symbol": "Scat",
+      "amount": "2106320.025262",
+      "counterparty": "2phnxb5ZbzRSHv9vvFn5KrWDBJ9e8RFKeemV7fpsGwWf",
+      "tx_hash": "64iN7LKjX6LoJdRMn5Kv6ew9FqTJx8JXDoNnfXZhwyqGQZrPxDeqDSZBi1S7kzuqAKCxtLWhYFdAvE4uv561jxTt",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477716517_52bJuJD7Ca4M2UZBcaVsxCaG12AnPXoN7ermsxDHorg4ohyF9Hi71Z68C5GrNjctuc9K8WGmLPXZvyhzNFUYd36r_2_15_in",
+      "kind": "receipt",
+      "time": "2026-12-05T08:52:52Z",
+      "mint": "D1daGWL56VrjVagTKsGQRJagpDzyXAGZFmGV6XrFpump",
+      "symbol": "Scat",
+      "amount": "3867233.962937",
+      "counterparty": "2phnxb5ZbzRSHv9vvFn5KrWDBJ9e8RFKeemV7fpsGwWf",
+      "tx_hash": "52bJuJD7Ca4M2UZBcaVsxCaG12AnPXoN7ermsxDHorg4ohyF9Hi71Z68C5GrNjctuc9K8WGmLPXZvyhzNFUYd36r",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477746945_nbn3J7ccV5EYs5ZCv3XCSeGtzHxG6G8jZ3eqPTCWJngen8iz3Yf5V5ePpR5pJ1AU9tAsbfBgU91ySTWWFLPdRSS_3_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T10:41:09Z",
+      "mint": "Dx2UMbnZtPx65MxsN2SzTtM1QoAbpaaxYPg61X98iRgM",
+      "symbol": "LMAO!",
+      "amount": "68166.920855",
+      "counterparty": "6k2sFrTE77qrhjpAER4Jd3x9FYDwNsuBfe48s2YPvUgp",
+      "tx_hash": "nbn3J7ccV5EYs5ZCv3XCSeGtzHxG6G8jZ3eqPTCWJngen8iz3Yf5V5ePpR5pJ1AU9tAsbfBgU91ySTWWFLPdRSS",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477792709_zipcWBq2kNQaJCVjfgzCxQoALVxci3VKcmai2Gu29Gqu7vhAyepozjmk2iTmcKNeS28BGvkmAERsKEGbgALcxQJ_2_5_in",
+      "kind": "receipt",
+      "time": "2026-12-05T13:24:10Z",
+      "mint": "D1daGWL56VrjVagTKsGQRJagpDzyXAGZFmGV6XrFpump",
+      "symbol": "Scat",
+      "amount": "393613.67382",
+      "counterparty": "E9FFjBqb76dtNDDk6hUU554VMBUwUFgC5wmfLrmoJoyx",
+      "tx_hash": "zipcWBq2kNQaJCVjfgzCxQoALVxci3VKcmai2Gu29Gqu7vhAyepozjmk2iTmcKNeS28BGvkmAERsKEGbgALcxQJ",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477857486_4vNAMTXVLGPdEDrRrfjt6E1TWxqgt9na47FiQj7gcHNRWSbHP6gH3wm2mfc6wLYaXTUEwcNhM1Hv8TtyFtt79XCJ_3_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T17:14:52Z",
+      "mint": "4HFCDi446CRWFHGbrsZNvsHrSgua1rYVVJvF59mqpump",
+      "symbol": "CORPSE",
+      "amount": "10000.0",
+      "counterparty": "EL5QsXtng4GSJPr7dtfidYdbgaBGWhpRKVAKR1ZtTpKA",
+      "tx_hash": "4vNAMTXVLGPdEDrRrfjt6E1TWxqgt9na47FiQj7gcHNRWSbHP6gH3wm2mfc6wLYaXTUEwcNhM1Hv8TtyFtt79XCJ",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477902867_5aznna3p2BuTDjcAsWMWqUBm2cR7UZjjQWdatM3B3yRZkTzc964ZmQ46ovmgdWQ94oQEcCHc6A58Mxgxg7CqMPgW_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T19:56:40Z",
+      "mint": "4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump",
+      "symbol": "GYATT",
+      "amount": "1000000.0",
+      "counterparty": "9KPMHW2FuTrHBkPa8YQb2PR58V2KQcBXvyM21AFXvhQV",
+      "tx_hash": "5aznna3p2BuTDjcAsWMWqUBm2cR7UZjjQWdatM3B3yRZkTzc964ZmQ46ovmgdWQ94oQEcCHc6A58Mxgxg7CqMPgW",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477920955_5t8cGGdnXPHwGjGCsUoUm97oNzVjEnFUoxFSdWooxYeB5zWBXMU6SrQ52z1gY3So9PJ7Agd4c399H3W71azmy428_2_17_in",
+      "kind": "receipt",
+      "time": "2026-12-05T21:01:09Z",
+      "mint": "D1daGWL56VrjVagTKsGQRJagpDzyXAGZFmGV6XrFpump",
+      "symbol": "Scat",
+      "amount": "4125796.221725",
+      "counterparty": "2phnxb5ZbzRSHv9vvFn5KrWDBJ9e8RFKeemV7fpsGwWf",
+      "tx_hash": "5t8cGGdnXPHwGjGCsUoUm97oNzVjEnFUoxFSdWooxYeB5zWBXMU6SrQ52z1gY3So9PJ7Agd4c399H3W71azmy428",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477922003_2LXBjxtK9X8MBwzKeRAGhF1t78LhTCoF9qQ88FDb1ZBJ6Aiv3ZUiNKeWTmndWJ81SYJGwMEDfbRbWLE6WnuuFEGW_2_15_in",
+      "kind": "receipt",
+      "time": "2026-12-05T21:04:51Z",
+      "mint": "H7tMTPrT4zcsH2nZpWoT5ZPcZhFomnG4L9whrMSBpump",
+      "symbol": "SChar",
+      "amount": "50167554.209134",
+      "counterparty": "3waKNSzwijkTpgM7Azd1eBXfQDsEWfaGYNgppARVioYD",
+      "tx_hash": "2LXBjxtK9X8MBwzKeRAGhF1t78LhTCoF9qQ88FDb1ZBJ6Aiv3ZUiNKeWTmndWJ81SYJGwMEDfbRbWLE6WnuuFEGW",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477940469_dzcCJHvghzWxXGXShcWMEj3X3rh3unY4kwv7C8hntjGE4rCfDuxx69Msu5uNg9xprt2vkcci9Z9819PybGcMsSc_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T22:10:42Z",
+      "mint": "4LhijBps8se5DdpxuCaBmTZei9eEUt1ck7DryGgdpump",
+      "symbol": "GYATT",
+      "amount": "100000.0",
+      "counterparty": "9KPMHW2FuTrHBkPa8YQb2PR58V2KQcBXvyM21AFXvhQV",
+      "tx_hash": "dzcCJHvghzWxXGXShcWMEj3X3rh3unY4kwv7C8hntjGE4rCfDuxx69Msu5uNg9xprt2vkcci9Z9819PybGcMsSc",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  },
+  {
+    "event": {
+      "id": "receipt:solana_477965635_3wQqa3tu6V1unRtNZL4YQA2Esz3uCvmxPsZ39FYk1VffP2nvDP8LQAUBM7ctkXSBuqqhhpS1HZkriM6dyuvpDzEh_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-05T23:40:06Z",
+      "mint": "HUTAQLDaDbbdNmPZWJv5vq5j1XMYaLqGyfGAVxwYpump",
+      "symbol": "FEET",
+      "amount": "10000000.0",
+      "counterparty": "33EKBAWUHwwTaKdUtg8hkkwZuoCvLJELJYJop83EFo6v",
+      "tx_hash": "3wQqa3tu6V1unRtNZL4YQA2Esz3uCvmxPsZ39FYk1VffP2nvDP8LQAUBM7ctkXSBuqqhhpS1HZkriM6dyuvpDzEh",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8/transfers?direction=in&from=2026-12-05T00%3A00&per_page=300&to=2026-12-06T00%3A00",
+      "source_fetched_at": "2026-12-06T04:35:56.047Z"
+    },
+    "reason": "max-events limit; price not investigated"
+  }
+]

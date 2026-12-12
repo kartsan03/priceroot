@@ -1,0 +1,15 @@
+{"at":"2026-12-06T21:06:18.151Z","step":"start","argv":["--universe","universe.json","--out","out","--record","rec","--log","out/drill.jsonl","--cg-429-burst","3","--rpc-slow-once","--stop-after-wallets","1"],"universe_sha256":"5df1be46b67f3effcc927ca43ca5fe0c2b87bbfe3baf210bcf6996fcae238d72"}
+{"at":"2026-12-06T21:06:18.158Z","step":"cg_429","wallet":"49vLmhJ6mtdEFZQfhc9i8v3FNzEP45GTHXp694xBLWzA"}
+{"at":"2026-12-06T21:06:19.184Z","step":"cg_429","wallet":"49vLmhJ6mtdEFZQfhc9i8v3FNzEP45GTHXp694xBLWzA"}
+{"at":"2026-12-06T21:06:21.191Z","step":"cg_429","wallet":"49vLmhJ6mtdEFZQfhc9i8v3FNzEP45GTHXp694xBLWzA"}
+{"at":"2026-12-06T21:06:27.499Z","step":"rpc_slow","wallet":"49vLmhJ6mtdEFZQfhc9i8v3FNzEP45GTHXp694xBLWzA"}
+{"at":"2026-12-06T21:07:09.173Z","step":"retry","wallet":"49vLmhJ6mtdEFZQfhc9i8v3FNzEP45GTHXp694xBLWzA","http_retries":4}
+{"at":"2026-12-06T21:07:09.173Z","step":"wallet_written","wallet":"49vLmhJ6mtdEFZQfhc9i8v3FNzEP45GTHXp694xBLWzA"}
+{"at":"2026-12-06T21:07:09.173Z","step":"stop","wallets_written":1,"exit_code":75}
+{"at":"2026-12-06T21:07:09.371Z","step":"start","argv":["--universe","universe.json","--out","out","--record","rec","--log","out/drill.jsonl","--cg-429-burst","3","--rpc-slow-once"],"universe_sha256":"5df1be46b67f3effcc927ca43ca5fe0c2b87bbfe3baf210bcf6996fcae238d72"}
+{"at":"2026-12-06T21:07:09.372Z","step":"resume","wallets_reused":1,"wallets_to_run":2}
+{"at":"2026-12-06T21:07:44.512Z","step":"retry","wallet":"6PypmbrQ1K4mjFtnuUQA2Hq98FtPr2ipjCfcRPgwzGq5","http_retries":0}
+{"at":"2026-12-06T21:07:44.512Z","step":"wallet_written","wallet":"6PypmbrQ1K4mjFtnuUQA2Hq98FtPr2ipjCfcRPgwzGq5"}
+{"at":"2026-12-06T21:08:05.633Z","step":"retry","wallet":"FQhHMnnWd8EpdLPjRcjCWB4Z2mpMDBH3US4G2xThAFki","http_retries":0}
+{"at":"2026-12-06T21:08:05.633Z","step":"wallet_written","wallet":"FQhHMnnWd8EpdLPjRcjCWB4Z2mpMDBH3US4G2xThAFki"}
+{"at":"2026-12-06T21:08:05.675Z","step":"summary","sha256":"09691ce1d69d2b3b6f85533765c95cd3e9c61aede24dd16e135dff1563055c54","http_retries":4,"duplicate_event_ids":0}

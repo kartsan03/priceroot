@@ -1,0 +1,108 @@
+{
+  "overall": {
+    "steps": 108,
+    "predicted": 108,
+    "missing": 0,
+    "valid_call": 0.9814814814814815,
+    "same_tool": 0.12037037037037036,
+    "same_arguments": 0.09259259259259259,
+    "finish_steps": 26,
+    "finish_cause": 0.11538461538461539,
+    "finish_outcome": 0.07692307692307693,
+    "mean_latency_ms": 1377.644702231482,
+    "p90_latency_ms": 2051.051554999998
+  },
+  "by_kind": {
+    "csv_mint": {
+      "steps": 17,
+      "predicted": 17,
+      "missing": 0,
+      "valid_call": 0.9411764705882353,
+      "same_tool": 0.17647058823529413,
+      "same_arguments": 0.11764705882352941,
+      "finish_steps": 5,
+      "finish_cause": 0.4,
+      "finish_outcome": 0.2,
+      "mean_latency_ms": 1332.0104243529402,
+      "p90_latency_ms": 2218.6872520000034
+    },
+    "csv_ticker": {
+      "steps": 4,
+      "predicted": 4,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 1,
+      "same_arguments": 1,
+      "finish_steps": 0,
+      "finish_cause": null,
+      "finish_outcome": null,
+      "mean_latency_ms": 1316.1757242500025,
+      "p90_latency_ms": 1799.081438000001
+    },
+    "quote_mint_consistent": {
+      "steps": 45,
+      "predicted": 45,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 0.08888888888888889,
+      "same_arguments": 0.06666666666666667,
+      "finish_steps": 11,
+      "finish_cause": 0.09090909090909091,
+      "finish_outcome": 0.09090909090909091,
+      "mean_latency_ms": 1432.7060614444454,
+      "p90_latency_ms": 2237.103480000005
+    },
+    "quote_mint_high": {
+      "steps": 8,
+      "predicted": 8,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 0,
+      "same_arguments": 0,
+      "finish_steps": 2,
+      "finish_cause": 0,
+      "finish_outcome": 0,
+      "mean_latency_ms": 1500.8705863750008,
+      "p90_latency_ms": 2719.0939750000016
+    },
+    "quote_mint_low": {
+      "steps": 25,
+      "predicted": 25,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 0.04,
+      "same_arguments": 0,
+      "finish_steps": 6,
+      "finish_cause": 0,
+      "finish_outcome": 0,
+      "mean_latency_ms": 1261.3341139600004,
+      "p90_latency_ms": 1882.3738599999997
+    },
+    "quote_ticker": {
+      "steps": 2,
+      "predicted": 2,
+      "missing": 0,
+      "valid_call": 0.5,
+      "same_tool": 0,
+      "same_arguments": 0,
+      "finish_steps": 0,
+      "finish_cause": null,
+      "finish_outcome": null,
+      "mean_latency_ms": 2310.5056189999978,
+      "p90_latency_ms": 3430.290520999999
+    },
+    "transaction": {
+      "steps": 7,
+      "predicted": 7,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 0.14285714285714285,
+      "same_arguments": 0.14285714285714285,
+      "finish_steps": 2,
+      "finish_cause": 0,
+      "finish_outcome": 0,
+      "mean_latency_ms": 1177.6637409999987,
+      "p90_latency_ms": 1547.8383529999992
+    }
+  }
+}

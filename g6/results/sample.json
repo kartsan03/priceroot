@@ -1,0 +1,33 @@
+{
+  "train_chats": 600,
+  "train_max_chars": 22000,
+  "train_sub_sha256": "02a7721d092979eac504218180b123c8db237e219f6bf970eed727f592f288f7",
+  "hosted": {
+    "chats": 30,
+    "steps": 108,
+    "sha256": "0e46aa7d994fccca53a0062b5c13dccef52fb1465c8ec385e4ddd89302cd2394",
+    "by_kind": {
+      "quote_mint_consistent": 45,
+      "quote_mint_low": 25,
+      "quote_mint_high": 8,
+      "quote_ticker": 2,
+      "csv_ticker": 4,
+      "transaction": 7,
+      "csv_mint": 17
+    }
+  },
+  "qwen": {
+    "chats": 65,
+    "steps": 232,
+    "sha256": "546d1411429f65cd45bedf52c5c953166583c18c52240601cff539f3115a0833",
+    "by_kind": {
+      "quote_mint_high": 44,
+      "csv_mint": 45,
+      "quote_mint_consistent": 64,
+      "quote_mint_low": 38,
+      "quote_ticker": 8,
+      "transaction": 19,
+      "csv_ticker": 14
+    }
+  }
+}

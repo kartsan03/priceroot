@@ -1,0 +1,1781 @@
+{
+  "source_commit": "47b6cef634ff5a69ec001b79414fa5cc280e1e01",
+  "window": {
+    "from": "2026-11-04",
+    "to": "2026-12-04"
+  },
+  "comparison": "src/compare.ts signature (outcome, context, confidence, category, escalate)",
+  "wallets": {
+    "2dDscGyYPQbpvopF4QiZMpaNGrj9TJBiKH5bFULri828": {
+      "run": [],
+      "eval": [
+        {
+          "event_id": "solana_477103028_2tQwxNz6kcQkoTs6NSncQG6RtPFqo1t48NWhfAMQLKCQxRXrxrNy8r3WXLppi4271nr93M3gURkD399kEHBiYuei_60_1796329263",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        }
+      ]
+    },
+    "55KggoKVUt9QP9AWdQEDKKW7dWqHWrYSKLzTpxyCepSa": {
+      "run": [
+        {
+          "event_id": "receipt:solana_465335287_dvticmtShEga8qCRxpdKsqFZxAyFeaYCRB6NF2HSRNypURuQtH8h4JbACWFnmy2emaJzL3AY4Bt9DxghoDzT6WY_2_6_in",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 0.01630988115400246,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [
+              "pool_not_in_index"
+            ],
+            "confidence": 0.9880659205051705,
+            "category": "unsolicited_receipt",
+            "escalate": false
+          }
+        },
+        {
+          "event_id": "receipt:solana_468360402_3j2JnUfwoDGwHidsffcwxWjLLeGU4RmuNAAEuSP4bzcEn2VBv5QUULa4t2LWpATaTnRAnBvoRY7mR3wxpe8KorHE_10_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_468360402_gRds1hWGaraXkGJAcG57TGYEvUPB8hobqaDHmVMJc6hJjae7oMfEpq9Tp93pydeBJT7ho33a7WS1Yk6THZVMSMb_10_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_468360403_2yECALXqo57CgnHpe6psrdFFYZnGQwR7E5joFcYKfekViDzvG7aaK2LejzV444L3LGR1igiaibwHq6qLdPHxFpB6_10_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_469695388_57YNU6ak8gzW9mdHc2okb7MkeAXMuYPuXMW3fyeeJSdV6fGuTNtdrFdtRvYfE2Gr8gwgBLiAVcjkAM5c8MvsyAdc_52_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_469957887_2F1iBp138fsfPD9z9zV9TEo4i1Dhh3yQMCy2b48KZ3CiwT4JwapqF4ayky9p7RQtQzJ9qRLA4s6dMSjynGcxcaiQ_34_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476936953_2T5F7NUtHegMCWmtsAnPgKRfhDJy7bsk6YXb3vc6TTsDDatTKKWyrpgbxtpx44Y1DHbwYz9sGWcsW8u2KsrQ6Vfk_15_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476936968_3Nx73cpZqJC1pE5ymp8duhHBUFFPFUoMf5vDs1QN5dxt2u6By9FxofUiaJdDsRH4h6N13Gm16Y9CYGGTt3jusp1V_8_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476938044_4vXX69g1z3j7ej4df5mBXn7Gh8fSdetc3FrGR8KaAFYz5NRDLBGp6KgTaWgbDLWRCs5VJ1KC9hfLiLRJ8Bf9oewk_3_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476938580_41t5sDQEjKfnhvxkX8RYQgohfiXPj7rxXoCT31CEKDQHVdhp35S86EaN4pobKxVn7kAbk2XoYcig9TC6wg2pm1yo_1_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476941756_5Twcr1xZUNW1nMaA6eoTf75Nxdgo2i58SkguFn3SFitMBpuQwrPXRTJHBeKLG87hBfzwiC6GasMZJoEMvf9uqx7q_10_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_477163942_4TXDhA2m5i2BcTop1UBhiyBAgL4FmxZQtMMU9oEqdLA2954M3YebpvXPNfFTppbQGKiJpg13oJSPXLP9ji1C7vCw_4_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        }
+      ],
+      "eval": [
+        {
+          "event_id": "solana_469938334_5Pz1xAFDdNfAD492uw6v45rhJV6t2uWMHS7ViXsUCNwK6AcX1S57KLHPvrLK4fAMCfChn1hXRZtvph9Qrjg5m55Q_613_1794790593",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 0.0005919899234896349,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [
+              "pool_not_in_index"
+            ],
+            "confidence": 0.9849001241439723,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_469091899_4zVDbjhosioyEthoQXbMuXEnLyRD94MfdkN5x8khu3K2BFD9ThogyX75SALB4TZRLtZUhLDt7738g2NPhs5GLGA2_112_1794608574",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 0.0002508225208166371,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [
+              "pool_not_in_index"
+            ],
+            "confidence": 0.9882954713349944,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_468676052_4CqHU6kAZAni1KX9TEEX5NHJhrSspk4x6NqL7A6SHyeRBskE82Wdu3GLonw7jipj7iWyAwsadiXmFgTGtviGJ9Nf_413_1794518974",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 0.0008990944927938306,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [
+              "pool_not_in_index"
+            ],
+            "confidence": 0.8164758400461083,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_468391637_4XBHVZDaGaHbQTDWrq8Q9SYNdcBCHk9H81iUF7wPZPTDmnvWeF28GhLfeVQukBhnJ3dJA6Hzm6U6eVd7JSC9ZFuZ_59_1794457784",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 0.00020195365618240902,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9544990156649675,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_468391617_6EfNxv4ujH2AcyNL5jurc7DD3UDosKoyNBKybtFcfQBuCKnS6Sn2Y3vcVkbxkZH2qXPYjisq3p6HbzakCGfEpns_59_1794457781",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 0.00017024073550834447,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9453468617533661,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_468389332_4iqDVFKEjqdBzxwbNEBS17NQE7ZYx2yj65zPo4SMZ7qdDo8Hyqz5w5s6zJadPya3BJxfCwZ8Nat884CpB59Q5awN_30_1794457293",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 0.000166862635202362,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.7647947999253238,
+            "category": null,
+            "escalate": null
+          }
+        }
+      ]
+    },
+    "579zerMkXu979CjqTytivkRxzhVdiN7sovS7AnMxaDic": {
+      "run": [
+        {
+          "event_id": "receipt:solana_474384986_Bk6HTvFWiNiKp3QUB3aJcR1Vsx1qd8QsweiwGmc557AK3LSwseAwJZaxKKZRWCNfzUQKuzTxvZYaKz5TM8mJLCL_2_-1_in",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 0.00022383508290296065,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [
+              "pool_not_in_index"
+            ],
+            "confidence": 0.816111111111111,
+            "category": "unsolicited_receipt",
+            "escalate": false
+          }
+        },
+        {
+          "event_id": "receipt:solana_477162439_4ZkKDGcjFEp7CxBAJ2o4A8QqNweVRZaYspneq59tHavi57SHBs21ZXoAMojQWTux9ZwW42BN42oCh8bwECWAvf7S_8_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        }
+      ],
+      "eval": [
+        {
+          "event_id": "solana_475786297_3Die2A5VUiXog2wVTFa7UDVQf6vxX6YZaLehL8DkEWucMh6mmcjbp6FHvk9hG17WnA6gbJ7ussJgdrTJaWYb5BN1_40_1796046939",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475785287_2uVTvcVFgsXS9T2f218VnkjnKTguEsEVkbjTELcCgrqkmCfXu5YQ49LxXYj5SugJwysFJbwxPXZT27Ed6H2oeTRg_40_1796046686",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 0.0001257240093809881,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9806092323930229,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475784864_2NTcfRajXfVtvbS6GPFdnP1T6cNXRjTF9nn5TnJxAZsDA592VBjZha6jnLFYiatci2yoYoXNYd7Xwumz7gMGFMpr_40_1796046597",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 0.00014954301428397984,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [
+              "pool_not_in_index"
+            ],
+            "confidence": 0.98379568858446,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475292756_4zj2wLr7Bu8vPwghmi64xCz62TJQ9SQFhU9dfXoBPqtPXGvGueccKBSCh3t5mYuTB8nX8DpnmvZ8xsUPc4hBmZHc_40_1795941480",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 3.597459307497551e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9871325778195994,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475292524_cHwMSAFNALauizSiqJTD6rB3VbHdPFbvyHJoZXHksh1sxMsd8ZPahbJLr3UFQYaFgxp2f2oxF3v3y5Fit4rkE2K_40_1795941302",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475292391_5iDbZLxYE6Y5Mg69PvR6iH6mBjsyWPt6M4Q2gQEd5U3uHNUG2qNEnaAtCwfLpmuegLKb4bwSfUQUKU7M9YQArZUJ_40_1795941275",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        }
+      ]
+    },
+    "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58": {
+      "run": [
+        {
+          "event_id": "receipt:solana_475593770_54B9TjwKzVmdTYJ7BMhKFyEWW78MTV2qFLPynJvVL2r8WqdoyWWcp7oMCUyiPyhJZDVy6hTW9bg2pVz7R3SZDGz1_19_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475660644_37KuLyAYPWnMtUs7sH51AqHiKqzhwQADX3GyyWiZopwTqMk1cyyk1MdvJPhB1Bv6mrREvE1KxdXictWNnYdgVMH_28_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475750379_3QXeHt16oZJ5ho54n5UBTiWNsQnb6H83ZikkSpHJRTderW6Kd6cYPy6x6e7EBv3C1NvJh8xQqL24kCftcU93SBs7_10_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475765684_5eS97e7kPP5q63B835mMRT4xTDkTCG3dTmKmpG4dmAUpQQS4PW2u3GRKSPn7HXaPPFr7LhsHkR5mn4r3FPZ8sPn3_16_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475848387_21hnS3yAYfjNCsTsAQ2cJ3vMdkRvmWq38rUv8xCzLxPayYoJFbSKCM6V1gnV53MqxnC9GJXsvzjJmTGoEvkuinBh_3_0_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": "swap",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475988694_2dqy6Lhu6BisaeGAhJhbW8K3F3VVqnFS1wHpGXYBuS1a3ypwqgqraQr4VcJXExBSBj34AHoRAnT7W9xwj8a4HKii_3_0_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": "swap",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475989008_RrqgMyXfU7AuF22swDgAdZPkMLTPW2fsJWPrTCR6Hj9nfNyzsh1ymwjCZFwCXfALdx5vP2WvL7UMALkQdWShiNE_43_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475989458_57vYfMPdqupeNDcFfGU5y4wbNq9pFqsb8YtxJt6s4ePw6Wtp8KkqM1wdAGMyQk9PZ7rUDU8NnSiCiiddeJypfXhf_40_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476056352_3nDUQZsxna1TFGqJDG2Wfi9Y7zyjs2NANR7wkUR7NUoZaU66KLVp5kE9NFFvWyh24u4bFNeY1GK1GPzuJB69o9AN_3_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476092351_2sJEKyVswRkBjQeX5DbYWWUQmLwxtYJQ5tWYDKtsy6kgyRt7dSJ6c634zKvPBwUo41z7o4yTA5tiJgJjr7HNmR2x_3_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476196312_3zmCNagizCherScVrYcHrZEuh3LLLXNQVGJFAqNcBWtwuJHSXwRdi81VADAQ3nsZsJvHFYshtznGRd3FKmwQav6N_4_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476374851_3dFSmCC2VLESrioy93YvG4vKjTJdpqawGQjCLvFDf4kjbcHrSHmhrZckhFR2jS8kwBtCX5tvV7ob4Dze6ZN8amMV_22_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476402869_4NBoRtdZt3En54e7U6n4SVojFxTyGjH2eAJCFzJR2pXebYrE2wF3XNuj5pGbtorjQRVrWPc3p4yZMxwVBBhcFZp7_34_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476437000_4gHhCSkndaJZKXua9Aa2VcQs79QnNwzHh2jopWaXHq7mz6KMwELuWgd8vdSMTGok1aR1hiwsVhPnM9TyMpRU1vmh_7_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476783929_ehLkRzydB91A6tKzGAh72k9MrW4ThTUXvQMXBw7NgPKHvrRXgmTBzzxDjFkfefMLRd2qS3prSmD4HuUTeMeBcVc_10_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476787263_2kvT4gYbKMxyifo76vPsFvQLaHXM6Qk8YnbhiQT7ByA55WaiWcEzp3bAc4zJxhK2EwR5qwBvzCp7unAYZKBoKKJx_22_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476787615_2M4dZWi96izV8vJJGc79YTqqMmfvuFvrim6HWPptjHUAZZZVBBWEgGnrXPGW6toTbo7BZMSxrSLhvFZyemaHTEEN_37_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_476889670_31JASWQNUMdDfy5GXrCaSpoNGX2wSbUxh7qRvD7ToGcp1UundrwhxxJeS1UY5X8giWvC2QzSduKACrxP3Qts8zPk_46_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_477101497_5wawpeJKjSPSGphC6pZr691uJcFcHWP4MSCGSkAbXbDUr4ytQB5EQ27Tme3c9zCdyVhGPn4tCeCmHVj5RUt7hcJ1_31_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        }
+      ],
+      "eval": [
+        {
+          "event_id": "solana_477100687_2LMzBXkeQZLvmszJy5XEy6eESDwGtcKhXHjQvK8EviuMypRu3yUMJnUR8bMTvZG8FGcGsyATAKZLUzHxZ3UPwSL2_30_1796328871",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_477085521_5NWQoR9FAFgBGENJiox1DZJPB3fT2XYV76rssDcEEcet2SyjawaxhzkLhsRiF7YFVR6DADXqc6YhFkxzgWnfN2Fk_30_1796325634",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_477080008_4UhuSR9Fc8rozMVzWc55LWyBPZ7KqSK6qoGbnZr2bsAETdE7ep46Yf6u8pdZi2f7jXGRZgz3qRVwG2noN6Lo2RzN_30_1796324320",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476787006_3Dh9g4ahdJGVWjZ5vRexthquqEdJxNSQLi87ZU7WRLQN8Jm53ntKttQ4csNAP99mBweFB1yXzN75wdZqt9vFms3m_30_1796261423",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476783903_5Lqrxeoc2fDwE2om1KAyQGg24duewnhZhUcQVdZPdUUhCnhred3TgXRuSV6tpkUKTttZsikN3nG8M2odcTfXHUEf_30_1796260734",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476646508_524NjwdSqzjhZAubhVEgwCxXrMDWzEahBtw7iqUgJue73V3wrrvY9Ry2N6oguoVm7uaotZtUkpERhKCoBkj7Tp9r_30_1796231225",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476436140_57KWMPJLX4ovdsFfzZbsqJRvM3xiCsRZZs9oi5Bteatrto9SX82LaNua9816naKPxxAHxPUnSKBWe6ZAkXP4pxPE_30_1796186136",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476433857_2h1Bbixnc6jUkoJtVjL12LDBVFtojbtW4KteVd35YMYiPeoGoW61YdQ8nezkkLUKySfadGEeZMhVUi8vyCSPWrDk_30_1796185639",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476431425_5mBSG52HxFV93CKpXAumKLgXKps9ABr3uaopdRU3859jBfnYKqZ2eTiNmveuP7dadKK97PkPM6c2bAudHQUeTrYZ_30_1796185121",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476386157_2vPnZm7Ccd76pBY4Eaqv4PtbLDdjAJ4sHUmbhoZpPRGoPa9ggGtdJjfjRxcxnNtdeLuj7ZwTLvMzy5Dd2NcjeRMS_30_1796175540",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476360106_2x6EvhYBugiVvitPEYKW6jD1nXuXEUdZE7dWHXXTBbCmGUWF1PwA5DeWQNgzg1gwuKvPAQv6EqB9eNMmXG8Jvnhk_30_1796169837",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476319590_51hnthYTr6G4KbaoAoPEWKtKMG9dEj5d4cmFLmp12ea7ezXsbFSGxFVA4C83LzsCXLgFV92q5nNQDAz4nAsWQRdM_30_1796161125",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476311105_2JkutKKdY873kAFBeDLiFQiAhQ6N4b1iG1WjP7PtctdM9w4srqpLPmaatJMj4edAQpUZX4Q5AdHZkQuYvuTvnkkg_30_1796159366",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475936996_29wF3xEwtPfY2xwZsAdnKVviHdK3VJ2acUoj2tMtgXSGqBSqgJBUco2gdKHhPrybtZUxMBGkXZdndAavJ58MbZJw_30_1796079215",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475931908_5j1PuSjeH8nCtS1UyjKe5Ey6AAeWXUfPkNGuvwuTdUU2iUzx9MqmCtarXEfHpJqymY1PEigFKcf7ULvVABKZZVSk_30_1796078124",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475929910_3AHGuiuXxoQdVzeJxjyN6q6HiCXK4HNerX1hZHqRgs9xmzm7DJJMHyzRcN8aWj5rurhaqXMiHTTEkrYvkjquCheE_30_1796077692",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475912759_4KuN3cRpcLGc3kruokfn8K9Fbtx1iXtPMjRAhbbNom7ivETWn9Rn2dWzfHgMbkdTvzn6MmYF9HzriF5xRUWNQXY9_30_1796074016",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475909366_2F73mU5NwkPjNBvfDQyJPQGKLrjAs33zh3ggWkcicbbqRhBDRJXrHK2EB8SWiTVkKie98WU97kUY6mi8SbyDJ7pb_30_1796073283",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475906671_5Rf8gy5CWe2b6bqtg3QW5gtd8gB16FcKGww7qUyGrG7rXXcPGstowRKDEnWKGxqyR5QcPoJHRQt5BFEqctVbRCNY_30_1796072828",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475894228_4MppR4AQWdC23CNbtdiC5anf5NS3a8gEYoBchthvPRUbk1JM9ZZVMBMfv2S1vfAK4o41DSatS9HBeRAEsd6dD57_30_1796070059",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475878222_2dF7bJsMVxesrBkFDycMMXcc8YSMizJPevNgRUciMevcAYAzdQcfQNdTeN4TxZEghc8udCqFouL8vnpB8Zp3osfr_30_1796066611",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475851024_4X941Z9FG9omWWxr6KKPyPvUsUH7sfBN1f6PJLp9S75LhcxFatnwtdZxVtbZjydYBNExnTcW4AWffcc9xEwABCX9_30_1796060784",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475792637_3aBb1HXS7CdkdUdmWtJEzoUQJtHei3RRfMauBY8zSRauaWf2iHTR72WKbHC8eVmBxcN8dJQHZK2sdu2CZTtEWJqF_30_1796048335",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475757754_9rkjnuqwdZsuZLESCB9xZQtwv44FS1UkojwnTy5xzQeZH7BN87QHb8PvdHV2UVoVg8aMXmEpmsiCMtiGYdUanYL_30_1796040819",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475650663_3ccQwR7rcPwap1WQ2PosGq5DkqXZU6TzBvGXbd3zn4FFGE3oRJ7Qxpz2QfGNho5JszkNj6MaocwsJ8xxNZ5WeQUK_30_1796017872",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475611362_5don8NaonQNP1N2KtvNL2RekNQPDHJW5WoJ73YYv4XqgR4EMndiAJCtCTJ8FJvvDKwDLmGtYCTQsHeTJhSPhni8j_30_1796009498",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475591958_3c83JR5MCmigV5h8r1XnM3eX7DXrxaFE4mJyqRDmzNf7MQTLBDDsKeGcUDKqnGb3fYepWJXDh5btU5KKYkhGUxg8_30_1796005319",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475586817_3QSRrWN5iWVbBhyJngD8sn4t6BbLyV9yPSDYSKawX2idyUcZ2Trr59VWrwvaJxX4AmTidomhMhBzayckcREZmKXz_30_1796004220",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475568687_5YKMX7CkfDTjyP1tsRzf8DUMrhtfazdLuP82NMAP5eXEgu9tfTJcbTJiRFkts9MYm4mWPoj5qVxUTArbBaMsq5zq_30_1796000343",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_475562326_GLL2VWZq3Lufz3Mm1NuzrTgqnxhYgqVgNEqVbiihTAzTHEHRYy9Zxf1oPCK2h1TBANi1VK1rqKfVCcJHLDARqy6_30_1795998984",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        }
+      ]
+    },
+    "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue": {
+      "run": [
+        {
+          "event_id": "swap:solana_476818677_4EbEKsSm2pxvPdKosfXd4Xz829o4Us5eCbX5fUQWqDp8XoMaKp3ZzyF4HXuK58EQP1fwiv83X1oBbBgaeBhZm6oD_610_1796268200:from",
+          "signature": {
+            "tier": "exact_trade",
+            "result_type": "point",
+            "price_usd": 9.062068382873234e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.98,
+            "category": "unknown",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "swap:solana_476818677_4EbEKsSm2pxvPdKosfXd4Xz829o4Us5eCbX5fUQWqDp8XoMaKp3ZzyF4HXuK58EQP1fwiv83X1oBbBgaeBhZm6oD_610_1796268200:to",
+          "signature": {
+            "tier": "exact_trade",
+            "result_type": "point",
+            "price_usd": 4.733322159649955e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.98,
+            "category": "unknown",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_474618254_2uPSF8zGMn9pWLvB2XTDA1enteREdxw2wSb17NAANZHSu6Fkf2REU9h3pepqv6zyXr5ZuEvLeim7LiGDGLAU7Rd7_2_-1_in",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 5.3485412185757836e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.8070186274299246,
+            "category": "unsolicited_receipt",
+            "escalate": false
+          }
+        },
+        {
+          "event_id": "receipt:solana_471764736_2fDCpMeyaAQiFUQScXurAwpayEgVLegPviHYcGXtjToCVwcRdrtx7L4Nnqk6GQ8zB7oHRUyrvruZGyQ1y58iveov_3_-1_in",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 5.3940332202936724e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [
+              "pool_not_in_index"
+            ],
+            "confidence": 0.883054357406079,
+            "category": "unsolicited_receipt",
+            "escalate": false
+          }
+        },
+        {
+          "event_id": "receipt:solana_470718491_3P6NRjmPxYrsrYxcM5cB7HyqrinqzAT6qYXMGGPg1JqWfM6cKzF2PuRbYHUei7mLiWyN3tVTrAci1HKeSWuqyidU_9_15_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "swap",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_471519052_5yumaqsjFCpUvm5iZghZzZNV3MfuAE7aMttK61uFnyrHXnvgmxzgMAXxt6REiGNJu1bAqi9xPAQgMXgf6uZcn2UJ_3_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_472752452_5QeaurQM1DVnw2SvdhSY1NnaizNqhFJabe8MoMtoiYqmsPRPBNojQ69JWB9tCPFYhBfskmDdKuyzQPeFg6ad8yBi_40_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_473381955_2Psf8D9TwjJKyALANrRvzHYPtKnmEUzXyxuHtXpkbjP9aGfk2aFRB7nhDNNuDweJ1KGEFyerGXYL5NFyPCi9s16r_4_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_473575603_Sqo79Gj7Fuz5t9yz6MqzimWXLtacq4dnozdvL2n1xKm98Mk8F2EVLuX2bYAjji35JAxbqX6LGQZjN3yEjZwLLEN_46_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475071264_4ZZj4DVJ254onY766hYarPWopuFxYWanWfLhtRCpBPK6cY4Qefzp5rjbrvvqYRMiPckWGiBL1ZRHW9RyePeXB7MH_1_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475113175_2w5uW9DBPvrtF8wjdehJiMkHR9oQG8LiBh5NgBrR1YVEqcdNu3kTtaNdryYBKwbAQXaMvPrq8ijyERak6eFfFDZA_52_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475115548_3oHFQ4nTX8oNTeUXzcpS8ZZJjFPB8b4Xh8S3vNmVt538Hn3q4m13SDakdXxHptGtj3ZZKzwaauVwi6gVre3The9V_16_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475170034_5EjRMZxmUv1wpuMs4TFiVV3yJpMmhJTBKp1tLD591X49hQT8D5jopboW2qfHTyb5rEoCHkzxpzhHksr5FD9H18EK_52_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "not_indexed",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        },
+        {
+          "event_id": "receipt:solana_475194811_2jT483kJA8GUivxUYMt8gaHE9jpGgDQhW2MSLHRGBY4J3k6ucZukxUYHen8DX5yS8NhfWqdN1WMdsr9m3fYMtF5J_1_-1_in",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "thin_evidence",
+            "context": [],
+            "confidence": 0,
+            "category": "unsolicited_receipt",
+            "escalate": true
+          }
+        }
+      ],
+      "eval": [
+        {
+          "event_id": "solana_477039449_5EM11LEbU3zqmmDmFWP5PJLDJhc4DntRdR9VCZUVfqtGwQUaNv2SZjtwcpY9XVuRM42UQzxnsgqoaF6PBjHNkD96_215_1796315655",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 8.964302087894609e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.7865711808052462,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_477038526_2zmM3SMVxaDXFiET3A178u8oA6d1NCdZxGc12WqjaGzHjiRnQAHDju6AwLLTNX9YBKFENrsJT4JUcnPbEZSr8ryk_66_1796315509",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 5.03265803075605e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.8455959793444132,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476818677_4EbEKsSm2pxvPdKosfXd4Xz829o4Us5eCbX5fUQWqDp8XoMaKp3ZzyF4HXuK58EQP1fwiv83X1oBbBgaeBhZm6oD_66_1796268200",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 9.86804001832235e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9281749082063726,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476357803_47MPCsJJJx2rw8VF1TCSBeXmgn1w1zqMj5VzA8zk8xPspReF412624fFch9NEe5mY48vhj81FDNbjA3Jt2zwz6fK_411_1796169336",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 1.0122909207763566e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.8944227930622676,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476177238_328CauGg2zZZYzkLqb7LmFY8FD1Azc3AKAhodhuMXdg5NmdFp88TajwRdNaJkwcNXTDb47Ldze1nSFyqVqdQ6nzE_36_1796130577",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 6.791246717828795e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.7638206565585912,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476160732_2UoxmCtbnLa6etERerVvAGCBaLtRpZD8BWshmUAekYoGJjRZEyktyzoydruWUEYp3RJYWxrLoWCraD1jcJzeafuD_411_1796127061",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 3.3807284328400266e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.8855899417498221,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_476159676_TM872Lmm8KtKTUhfuvTiPHnyS5M5YuigwDxEcasZbsTCfZjyoTP3J3nScfkqQJW9dPcQLqyoaEcK6odE8WZG1BL_415_1796126835",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "launch_window",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_474913608_48MVau4UTSgdUhWmuHaggszFZnBAjpTyEvV2XFowLKoVJh9mMRu6E28hXQgKM75KPpLV4LMyp9P6ZsnV2ReuXEf1_26_1795860498",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 3.12933727089792e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.7931919989144067,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_474895777_TnZa5QCDPYAzpaFi9mZDycfroSTLtAhPPernGD5JFqv728mtWc6YwfkaPogbrmt5ks52Y5WhUAxtNBho3cRXhJ2_36_1795856676",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 3.7981078727949106e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.8897735668774772,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_474888962_2Jw1cBo8aks6zuGv54cTVZbzdGxbCfvqCHqmHsAbRmCvJqj6u96Gy5LNdKdCZYVi9kRcBSXiHwsjoTCb7m1hSxSu_210_1795855240",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 1.163016393626879e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.8339587267561615,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_474887872_2QUVwAzZ1gMr4kirz5GYgXTkhD4Ui1dmxGn9jHnAPGcVpmfonNtuYc8JToLyXE9Czj9W3Y9u3aCX2S48wWit2c9J_411_1795854980",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 7.68777035955379e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9132369697212099,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_474459148_c8gUx2dMnqp7HH6qb8PgtEkahoxWErsEAq32sMQmiyvSgzhVz88KVi3zBmC9BUTPdb9BKntnGHESRt6U61qtFQa_66_1795762944",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 8.527160065085314e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9520208613841874,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_474435784_jq4wSByKoRmSewYm3epYDdzrGRG4rzEKmVtLY5M6MTuUUW6igfv7Su1R3Jt83vQeFMDw4DQvUcnjMq3HGdio3tq_413_1795757936",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 3.3373754445530065e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.7926130719790035,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_474434663_FGUxJVJssd4BMVm5S9Ywc55614FPynC6wQ2t6pArFZJmwUQtGa3fDuYJyU8GRysGU36Kfzgo1GXAiYER1qcgXRH_26_1795757692",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 2.136111658920508e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.8319035955284301,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_473768515_3sv5WiY2WXVN2qewvn6HJi35nBg9pj3MFjn4HAt2GkXrBZX7f1QkQTiPe14LXip5ZfzYBH2imKWx4WntV9Tq2sxc_211_1795614493",
+          "signature": {
+            "tier": "candle_range",
+            "result_type": "range",
+            "price_usd": null,
+            "band": [
+              9.893979213906182e-06,
+              1.5484641079084915e-05
+            ],
+            "mid_usd": 1.2689310146495549e-05,
+            "cause": null,
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_473427103_4yNNnmrpoFmMZ2unfDHMJBM1tMRiqZmgeA8ZG4VgFLGeMctaGU2fU1K9XKPTUvDDYkQLfRvejkSsgLCPyMVnaxbZ_211_1795541091",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 5.955967864633881e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9450421637983332,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_473274862_3BndgZQZLzuGGuZxHL5xtJx9QopJZ75Mp759DrKAea8gddcqAkX6RfDu4smBpFq17JmHyCSrQz9feJVzrz5HWJgE_411_1795508355",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 6.194242698939439e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9587009298514539,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_473255090_3rhKqHSzFeqa5NXfGsnAd5z3hAe3XHj8PHy4HchFkMWEXGofVBryeE6Un7L1TMm69uP4iM6h7Ats23A4VDYyoYGw_26_1795504106",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 2.5482453965293367e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.8920636714991611,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_473249525_254zajf6wutxyz6nigeMUC1Ctq3tiv7MMkmK4s4KRvFJR7xDLCXiHhjRH878CEo7htPpkE28Lo7F2BjP8SwRwt7M_411_1795502901",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 1.4878131991928179e-05,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9012533316552349,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_473245942_PtR2tqc3DpchM8YyHgyuSGYSqZ4yDm8BfqupswuzjUCeepA81zoJ7fP6GwaW6dY7xhXSNAKytqR6ppZ4ZCmc6HV_26_1795502125",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 3.4572332733436468e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.7535550073009367,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_472744016_2RowXNSzKWR2zz6SkQ4yxZDsbz8BuzZwkC2ABhBV1TCKmGHNMRfWWwEKGB7fUThkde5Y1hjBDvuPP5SfjXQSy5i4_26_1795394195",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 5.306191693975499e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.8140621351634789,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_472698443_2TUUHnxaBv939XZG6cbMZxHyDP491AUtcuZ7y3EDCGSMFjYcqcp4VmRnSr4HF8pPYNX959RHSsUCSwfk557ssrsV_215_1795384440",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "pre_coverage",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_472603124_5GgQcao879VXp4ABVwP4ar19z2JVBxxDSufK9r4HKtQ6s89PumS9Q49F1rcTjDY16yzdYkXQCescSBSjFPqqpLLq_410_1795363896",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 3.6828386258398827e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.9676447084126771,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_472310918_3N3X7PodRG8kxrrzsCF7cc78BNYWB6kVCsM3tYEjap8sV3o5TYWPcrSqGKfDTSQskSQiAeuenWWNVsk7mYLAKUUc_912_1795301071",
+          "signature": {
+            "tier": "could_not_determine",
+            "result_type": "refusal",
+            "price_usd": null,
+            "band": null,
+            "mid_usd": null,
+            "cause": "pre_coverage",
+            "context": [],
+            "confidence": 0,
+            "category": null,
+            "escalate": null
+          }
+        },
+        {
+          "event_id": "solana_472270686_2YcH8CaYJtMrWdtwyq8vYuJaKLcvq93HbQkJTWSndTHSdM2YJq9CBG8ty9nJXbnjkQkk1gyzJCBMitChWrW5QER8_23_1795292421",
+          "signature": {
+            "tier": "nearest_trades",
+            "result_type": "point",
+            "price_usd": 7.635018213412043e-06,
+            "band": null,
+            "mid_usd": null,
+            "cause": null,
+            "context": [],
+            "confidence": 0.7912368361105766,
+            "category": null,
+            "escalate": null
+          }
+        }
+      ]
+    }
+  }
+}

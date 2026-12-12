@@ -1,0 +1,20 @@
+12 recorded events, selected from the 2026-12-04 collection. events.json identifies
+wallet, event, expected result and (for the exact tier) original wallet trade rows.
+index.jsonl retains the original request keys, statuses and fetch times. Response
+bodies are losslessly gzip-compressed; files are named by the SHA-256 of the body.
+The complete coin list is included for lookalike matching.
+
+Two recorded wallets are included in full (summary.json): GhMx… and the smallest,
+2dDs…. They drive the batch, planner-comparison and frozen-v1 regression tests.
+Those tests replay every wallet in summary.json, so pointing UNPRICED_FIXTURES_1204
+at the complete five-wallet recording runs the original 115-row and 47/68-row checks.
+
+One body is reduced: the inactive coin list keeps only the 3,743 entries with a
+Solana address. inactive_coin_lookup can only return such entries, so lookups are
+unchanged. Every other body is byte-for-byte as recorded.
+
+g6_rows.jsonl.gz holds the 1,834 batch rows that g6/data/inputs.jsonl is built from.
+
+The recordings do not contain every boundary case: candle-only ranges, pre-May
+coverage, empty markets, and suspect-pool rejection are tested with explicit
+synthetic overrides of these responses, never presented as recorded observations.

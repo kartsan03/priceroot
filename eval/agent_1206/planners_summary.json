@@ -1,0 +1,168 @@
+{
+ "complete": true,
+ "heldout_comparison": {
+  "call_basis": "CoinGecko tool requests including response-cache hits; extraction and held-out truth excluded",
+  "decision_differences": 0,
+  "fixed": {
+   "agreement_rate": null,
+   "agreements": 0,
+   "coingecko_calls": {
+    "mean": 5.6923076923076925,
+    "p90": 9.8,
+    "total": 74
+   },
+   "completion_tokens": 0,
+   "cost_per_event_usd": 0,
+   "cost_usd": 0,
+   "events": 13,
+   "memo_replacements": 0,
+   "prompt_tokens": 0,
+   "proposed_outcomes": 0,
+   "tokens_per_event": 0,
+   "total_tokens": 0,
+   "validator_added_checks": {
+    "mean": 0,
+    "p90": 0,
+    "total": 0
+   }
+  },
+  "llm": {
+   "agreement_rate": 0,
+   "agreements": 0,
+   "coingecko_calls": {
+    "mean": 5.6923076923076925,
+    "p90": 9.8,
+    "total": 74
+   },
+   "completion_tokens": 420,
+   "cost_per_event_usd": 0.00011561538461538461,
+   "cost_usd": 0.001503,
+   "events": 13,
+   "memo_replacements": 13,
+   "prompt_tokens": 4995,
+   "proposed_outcomes": 1,
+   "tokens_per_event": 416.53846153846155,
+   "total_tokens": 5415,
+   "validator_added_checks": {
+    "mean": 6.230769230769231,
+    "p90": 7,
+    "total": 81
+   }
+  },
+  "rows": 13
+ },
+ "http_retries": 0,
+ "investigated": 12,
+ "investigation_comparison": {
+  "call_basis": "CoinGecko tool requests including response-cache hits; extraction and held-out truth excluded",
+  "decision_differences": 0,
+  "fixed": {
+   "agreement_rate": null,
+   "agreements": 0,
+   "coingecko_calls": {
+    "mean": 5.833333333333333,
+    "p90": 11,
+    "total": 70
+   },
+   "completion_tokens": 0,
+   "cost_per_event_usd": 0,
+   "cost_usd": 0,
+   "events": 12,
+   "memo_replacements": 0,
+   "prompt_tokens": 0,
+   "proposed_outcomes": 0,
+   "tokens_per_event": 0,
+   "total_tokens": 0,
+   "validator_added_checks": {
+    "mean": 0,
+    "p90": 0,
+    "total": 0
+   }
+  },
+  "llm": {
+   "agreement_rate": 0.125,
+   "agreements": 1,
+   "coingecko_calls": {
+    "mean": 6.583333333333333,
+    "p90": 11.9,
+    "total": 79
+   },
+   "completion_tokens": 3725,
+   "cost_per_event_usd": 0.005703816666666668,
+   "cost_usd": 0.06844580000000001,
+   "events": 12,
+   "memo_replacements": 12,
+   "prompt_tokens": 319879,
+   "proposed_outcomes": 8,
+   "tokens_per_event": 26967,
+   "total_tokens": 323604,
+   "validator_added_checks": {
+    "mean": 4,
+    "p90": 6.800000000000001,
+    "total": 48
+   }
+  },
+  "rows": 12
+ },
+ "model": "gpt-5.6-luna, reasoning effort none, USD 0.20 / 1.20 per million input / output tokens, process cost cap USD 0.08",
+ "planner_comparison": {
+  "call_basis": "CoinGecko tool requests including response-cache hits; extraction and held-out truth excluded",
+  "decision_differences": 0,
+  "fixed": {
+   "agreement_rate": null,
+   "agreements": 0,
+   "coingecko_calls": {
+    "mean": 5.76,
+    "p90": 10.600000000000001,
+    "total": 144
+   },
+   "completion_tokens": 0,
+   "cost_per_event_usd": 0,
+   "cost_usd": 0,
+   "events": 25,
+   "memo_replacements": 0,
+   "prompt_tokens": 0,
+   "proposed_outcomes": 0,
+   "tokens_per_event": 0,
+   "total_tokens": 0,
+   "validator_added_checks": {
+    "mean": 0,
+    "p90": 0,
+    "total": 0
+   }
+  },
+  "llm": {
+   "agreement_rate": 0.1111111111111111,
+   "agreements": 1,
+   "coingecko_calls": {
+    "mean": 6.12,
+    "p90": 11,
+    "total": 153
+   },
+   "completion_tokens": 4145,
+   "cost_per_event_usd": 0.0027979520000000007,
+   "cost_usd": 0.06994880000000002,
+   "events": 25,
+   "memo_replacements": 25,
+   "prompt_tokens": 324874,
+   "proposed_outcomes": 9,
+   "tokens_per_event": 13160.76,
+   "total_tokens": 329019,
+   "validator_added_checks": {
+    "mean": 5.16,
+    "p90": 7,
+    "total": 129
+   }
+  },
+  "rows": 25
+ },
+ "run_utc": [
+  "2026-12-06T14:02:26Z",
+  "2026-12-06T14:05:13Z"
+ ],
+ "universe": {
+  "change": "3 of its 7 wallets, caps 8 investigated / 6 held-out rows per wallet, to fit the model budget",
+  "purpose": "fixed vs model planner on the same rows",
+  "universe": "eval/fresh/2026-12-05/universe.json (sealed)"
+ }
+}

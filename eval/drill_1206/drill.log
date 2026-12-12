@@ -1,0 +1,8 @@
+2026-12-06T21:06:16Z start (commit 8a65ac0)
+2026-12-06T21:06:17Z universe seal rc=0
+2026-12-06T21:07:09Z run 1 rc=75 (75 = planned stop)
+2026-12-06T21:08:05Z run 2 rc=0
+2026-12-06T21:08:11Z naive rc=0
+2026-12-06T21:08:12Z run seal rc=0
+2026-12-06T21:08:15Z recovery seal rc=0
+2026-12-06T21:08:15Z done

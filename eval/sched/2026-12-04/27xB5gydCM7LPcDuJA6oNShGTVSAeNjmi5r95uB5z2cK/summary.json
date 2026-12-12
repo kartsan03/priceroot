@@ -1,0 +1,12 @@
+{
+  "wallet": "27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK",
+  "from": "2026-12-04",
+  "to": "2026-12-05",
+  "extraction_complete": true,
+  "method": "v2",
+  "discovered": 2,
+  "investigated": 2,
+  "coingecko_calls": 23,
+  "warnings": [],
+  "remaining": []
+}

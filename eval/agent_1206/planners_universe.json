@@ -1,0 +1,117 @@
+{
+ "created_at": "2026-12-06T08:46:38Z",
+ "derived_from": {
+  "change": "3 of its 7 wallets, caps 8 investigated / 6 held-out rows per wallet, to fit the model budget",
+  "purpose": "fixed vs model planner on the same rows",
+  "universe": "eval/fresh/2026-12-05/universe.json (sealed)"
+ },
+ "excluded_dev_wallets": [
+  "2NA3p8Dvo8qWzYyJ7rwTaVZD66EH2eq2NSyFCScsbhHW",
+  "2dDscGyYPQbpvopF4QiZMpaNGrj9TJBiKH5bFULri828",
+  "55KggoKVUt9QP9AWdQEDKKW7dWqHWrYSKLzTpxyCepSa",
+  "579zerMkXu979CjqTytivkRxzhVdiN7sovS7AnMxaDic",
+  "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+  "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue"
+ ],
+ "excluded_universes": [
+  "universe.json",
+  "universe_v1.json",
+  "universe_v2.json"
+ ],
+ "kill_criterion": {
+  "heldout_market_p50_max_pct_non_launch": 10.0,
+  "heldout_n_min": 0,
+  "material_exceptions_min": 0,
+  "priced_tier_1_2_share_min": 0
+ },
+ "material_threshold_usd": 1.0,
+ "method": {
+  "events_per_wallet_cap": 8,
+  "heldout_rows_per_wallet_cap": 6,
+  "repo_commit": "aa1a07f"
+ },
+ "name": "Fresh wallets 2026-12-05",
+ "pools_seen": [
+  {
+   "created": "2026-12-05T00:35:16Z",
+   "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+   "name": "P=NIS / SOL",
+   "pool": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+   "reserve_usd": "42736.3226"
+  },
+  {
+   "created": "2026-12-04T17:17:35Z",
+   "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+   "name": "FEPE / SOL",
+   "pool": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+   "reserve_usd": "31898.1882"
+  },
+  {
+   "created": "2026-12-05T16:51:03Z",
+   "mint": "5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump",
+   "name": "Blep / SOL",
+   "pool": "AnrsZsvGXjzjGthi9H7bWy9Xr4RELdnwHKMS5cTfqVeR",
+   "reserve_usd": "26601.5612"
+  },
+  {
+   "created": "2026-12-05T02:40:38Z",
+   "mint": "DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump",
+   "name": "QAURA / SOL",
+   "pool": "4p7B29rZvjvCVbzjUSZDJJiMdWe6ywu8JhoduXgygn7m",
+   "reserve_usd": "32858.9553"
+  },
+  {
+   "created": "2026-12-04T05:32:38Z",
+   "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "name": "Jesus / SOL",
+   "pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+   "reserve_usd": "40491.6824"
+  },
+  {
+   "created": "2026-12-04T02:33:37Z",
+   "mint": "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump",
+   "name": "QI / SOL",
+   "pool": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
+   "reserve_usd": "102089.1436"
+  },
+  {
+   "created": "2026-12-05T21:00:00Z",
+   "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+   "name": "MEMESTONK / SOL",
+   "pool": "3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM",
+   "reserve_usd": "113836.25"
+  }
+ ],
+ "report": "all picked wallets reported, including wallets with no rows; no wallet dropped after collection",
+ "rule": "fresh-r2",
+ "selection_rules": [
+  "trending_pools (solana, duration=24h, pages 1-2, include=base_token) at run time; keep pools created after 2026-12-03T08:46:29Z (72 h before the run) with reserve >= $20k; one per base mint, CoinGecko order",
+  "for each kept pool in order, the first top_traders wallet (traders=50, CoinGecko order) with 4-60 total trades in that token, not in an excluded universe or the development list; stop at 8",
+  "window: the three UTC days ending with the previous day; method: the default method at the pinned commit, fixed planner"
+ ],
+ "wallets": [
+  {
+   "source": "trader",
+   "via_mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
+   "via_pool": "2kL8RRToQjbs1n4oWzELA7G359Fmq4ADiMBrnzA8v8vj",
+   "wallet": "49vLmhJ6mtdEFZQfhc9i8v3FNzEP45GTHXp694xBLWzA"
+  },
+  {
+   "source": "trader",
+   "via_mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "via_pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+   "wallet": "6PypmbrQ1K4mjFtnuUQA2Hq98FtPr2ipjCfcRPgwzGq5"
+  },
+  {
+   "source": "trader",
+   "via_mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+   "via_pool": "3QEjh8vMM5ohiKvoZ4zTuk3XXxxGT6dGYRwznktzENuM",
+   "wallet": "FQhHMnnWd8EpdLPjRcjCWB4Z2mpMDBH3US4G2xThAFki"
+  }
+ ],
+ "window": {
+  "from": "2026-12-03",
+  "note": "UTC; the three days ending with the run's previous day, closed before collection starts",
+  "to": "2026-12-06"
+ }
+}

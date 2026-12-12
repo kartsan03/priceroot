@@ -1,0 +1,15 @@
+{
+  "name": "priceroot",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test --experimental-test-isolation=none \"test/*.test.ts\"",
+    "agent": "node src/cli.ts",
+    "web": "node --env-file-if-exists=.env src/server.ts",
+    "demo": "node src/cli.ts --demo --out out/demo",
+    "eval": "node src/eval.ts"
+  }
+}

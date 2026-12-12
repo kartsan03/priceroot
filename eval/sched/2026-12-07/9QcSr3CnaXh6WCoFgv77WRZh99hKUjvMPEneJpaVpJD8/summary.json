@@ -1,0 +1,15 @@
+{
+  "wallet": "9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8",
+  "from": "2026-12-07",
+  "to": "2026-12-08",
+  "extraction_complete": true,
+  "method": "v2",
+  "discovered": 1,
+  "investigated": 1,
+  "coingecko_calls": 3,
+  "warnings": [
+    "Some stakes are unknown. Selection uses observed wallet prices where available."
+  ],
+  "remaining": [],
+  "http_retries": 0
+}

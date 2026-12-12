@@ -1,0 +1,37 @@
+{
+ "arms": {
+  "fixed": "fixed planner, prior-only: trades strictly before the trade time minus 2 s, window widening 60 / 300 / 1800 s, no candle fallback",
+  "hourly": "close of the last full hour that ended at or before the trade (the hour containing the trade is not used)",
+  "model": "model planner (gpt-5.6-luna) with the unchanged validator and memo guard, every tool prior-only as above; model cost cap USD 0.12 for the arm, rows not reached are reported as not run"
+ },
+ "name": "matched holdout 2026-12-06",
+ "note": "Written and sealed before the 2026-12-06 fresh day exists. rows.csv is written by this rule after the 2026-12-07 07:10Z fresh job, sealed, and only then are the arms run.",
+ "report": {
+  "cost": "model cost, latency and CoinGecko calls per arm",
+  "error": "median, p90, max and share above 20% of |price / truth - 1|, on (a) each arm's own priced rows and (b) the rows priced by all three arms, each with its n",
+  "per_arm": [
+   "N",
+   "priced",
+   "range",
+   "refusals by cause",
+   "errors",
+   "not run",
+   "coverage = priced / N"
+  ]
+ },
+ "rows_from": [
+  "eval/fresh/2026-12-05 (sealed fresh day, rule fresh-r2)",
+  "eval/fresh/2026-12-06 (the fresh day the 07:10Z job runs on 2026-12-07)"
+ ],
+ "selection": {
+  "exclude_cause_classes": [
+   "launch_window"
+  ],
+  "max_per_mint": 3,
+  "order": "event_time, then event_id",
+  "require_market_truth": true,
+  "source": "held-out results of each fresh day"
+ },
+ "truth": "market truth = median of the other trades in the 2 s around the trade, the trade and every trade within 2 s of it hidden (as in eval/pack_1205)",
+ "written_utc": "2026-12-06T20:52:47Z"
+}

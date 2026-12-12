@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "basis": "Held-out rows from every sealed run where PriceRoot and the hourly close both gave a point price and the market price at that second is known (median of other wallets’ trades within ±2 s, the wallet’s own transaction left out). Launch-second rows are excluded. Medians are computed over the pooled rows, never averaged across runs.",
+  "pooled": {
+    "n": 1184,
+    "display_n": "1,184",
+    "transactions": 1101,
+    "wallets": 108,
+    "agent": {
+      "n": 1184,
+      "median": 1.1380917998931008,
+      "p90": 8.104641138939979,
+      "p95": 12.18996108874585,
+      "max": 202.4532178223894,
+      "share_gt_20": 0.016891891891891893,
+      "over_20": 20,
+      "bootstrap_median_95": {
+        "mint": {
+          "clusters": 307,
+          "low": 0.7609812755701147,
+          "high": 1.623462131033779
+        }
+      },
+      "display": {
+        "median": "1.14%",
+        "share_gt_20": "1.69%",
+        "interval": "0.76% to 1.62%"
+      }
+    },
+    "naive": {
+      "n": 1184,
+      "median": 11.944142160837153,
+      "p90": 69.98731621712491,
+      "p95": 93.78012972466391,
+      "max": 8599.645378132855,
+      "share_gt_20": 0.37246621621621623,
+      "over_20": 441,
+      "bootstrap_median_95": {
+        "mint": {
+          "clusters": 307,
+          "low": 8.58689476250456,
+          "high": 15.848939467390634
+        }
+      },
+      "display": {
+        "median": "11.9%",
+        "share_gt_20": "37.2%",
+        "interval": "8.59% to 15.85%"
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "sealed/v1",
+      "label": "Sealed batch v1 · traders and lps",
+      "kind": "batch",
+      "run_seal": "4P1jDgZJGiJjBDCT9FJuN8oDDUxoznRmSQZgF68526JAKtfFyKpHky1ev56tZ8a8ZNbAywgGeNuLs6rpEPEi6s3D",
+      "n": 106,
+      "agent_median": 1.5136606037672524,
+      "naive_median": 11.713947077461661,
+      "agent_over_20": 1,
+      "naive_over_20": 36,
+      "display": {
+        "n": "106",
+        "agent_median": "1.51%",
+        "naive_median": "11.71%"
+      }
+    },
+    {
+      "id": "sealed/v2",
+      "label": "Sealed batch v2 · airdrop recipients",
+      "kind": "batch",
+      "run_seal": "HuAf5BE5FfjYCPz1xFcEzPNuajXF4SkLogCaQFBLuig57bgnwxmXNN6tLXxmAFHFhxjoDKrwLhco8Q9eRuKvCPK",
+      "n": 75,
+      "agent_median": 2.0252896341302713,
+      "naive_median": 21.42817277691236,
+      "agent_over_20": 1,
+      "naive_over_20": 40,
+      "display": {
+        "n": "75",
+        "agent_median": "2.03%",
+        "naive_median": "21.43%"
+      }
+    },
+    {
+      "id": "fresh/2026-12-05",
+      "label": "Fresh wallets 2026-12-05 · rule r2",
+      "kind": "fresh",
+      "day": "2026-12-05",
+      "run_seal": "4NSrhcHdVJTKu9tL69guogzU6cSugjvWvn7PfMbJHApnNzb4SBwx5iyE6pELZCmQ6Ep5rXhM6tYtsniq7DTX4gNr",
+      "summary_sha256": "56f66fb8de278d5465be3a31820f695f7f8884db453150f5eca811bb7db06290",
+      "n": 18,
+      "agent_median": 1.1227760170901995,
+      "naive_median": 6.245463454348865,
+      "agent_over_20": 0,
+      "naive_over_20": 1,
+      "display": {
+        "n": "18",
+        "agent_median": "1.12%",
+        "naive_median": "6.25%"
+      }
+    },
+    {
+      "id": "fresh/2026-12-05-r1",
+      "label": "Fresh wallets 2026-12-05 · rule r1",
+      "kind": "fresh",
+      "day": "2026-12-05",
+      "run_seal": "5dWaAshcVirGMVjggPtZ1saHSM13r253NNu5t2QeuAEomVfDioSk1FcsmwgimFeyfvhALJJi34XXkpodx2k8mD2u",
+      "summary_sha256": "3405096fc3b483ed303a480a2dc64c83a861fec5f1305857fc5c7cd1a3c552af",
+      "n": 2,
+      "agent_median": 2.467740405209335,
+      "naive_median": 4.3897115272517215,
+      "agent_over_20": 0,
+      "naive_over_20": 0,
+      "display": {
+        "n": "2",
+        "agent_median": "2.47%",
+        "naive_median": "4.39%"
+      }
+    },
+    {
+      "id": "fresh/2026-12-06",
+      "label": "Fresh wallets 2026-12-06 · rule r2",
+      "kind": "fresh",
+      "day": "2026-12-06",
+      "run_seal": "4HfNyXDhoAxTevC4k1JA9h3joaehxxsyWYDXcSFhCvWxvkhuCyn9ycD69zcdX2pfj7hRq2DvbPTTWJeCwf4FnXj8",
+      "summary_sha256": "2bcb5e586923f743116fa52601020e8e200616b407c2f75aab9411292360e1b6",
+      "n": 41,
+      "agent_median": 1.8044083041953916,
+      "naive_median": 18.948181734585646,
+      "agent_over_20": 0,
+      "naive_over_20": 18,
+      "display": {
+        "n": "41",
+        "agent_median": "1.80%",
+        "naive_median": "18.95%"
+      }
+    },
+    {
+      "id": "fresh/2026-12-07",
+      "label": "Fresh wallets 2026-12-07 · rule r2",
+      "kind": "fresh",
+      "day": "2026-12-07",
+      "run_seal": "wtcxrzwuHdxNHQRAaGnCmBBYFKhXuTbcbaDRPASpBXvK4Zr5zeCmmof5oEP4JHwG8PZbCXYw589T989xMFM2TMv",
+      "summary_sha256": "71ad7c190eaad3338314c3f8d8daa77db5d4a8ff556aa2ab947eb2b50e8fc028",
+      "n": 83,
+      "agent_median": 1.004005022826126,
+      "naive_median": 12.151383150852823,
+      "agent_over_20": 0,
+      "naive_over_20": 28,
+      "display": {
+        "n": "83",
+        "agent_median": "1.00%",
+        "naive_median": "12.15%"
+      }
+    },
+    {
+      "id": "fresh/2026-12-08",
+      "label": "Fresh wallets 2026-12-08 · rule r2",
+      "kind": "fresh",
+      "day": "2026-12-08",
+      "run_seal": "2ywHmAtnCxXcvQLW9xpAek83DE1mBvjkPS3gJPf6NYZPMrv2xQRfBc8VrX9qASJvzdyBecy6JUYQ8noo6Fw1dwgs",
+      "summary_sha256": "e95f2322849599322c40817ab25a035f4ba019d5767d7aafba24f9299d11a1a7",
+      "n": 16,
+      "agent_median": 2.5971828327941373,
+      "naive_median": 27.739458481944446,
+      "agent_over_20": 0,
+      "naive_over_20": 10,
+      "display": {
+        "n": "16",
+        "agent_median": "2.60%",
+        "naive_median": "27.74%"
+      }
+    },
+    {
+      "id": "fresh/2026-12-08-r3",
+      "label": "Fresh wallets 2026-12-08-r3 · rule r3",
+      "kind": "fresh",
+      "day": "2026-12-08-r3",
+      "run_seal": "5bwYEpbn7uv5SmbM28sVetY9PbhhpRxf4Vxii38Z4HLi7f419rpkmua53QEAdPZrvN3rVgfeNxWtyGzFZnJGndKJ",
+      "summary_sha256": "1c9bcb1166d5ae229f7c3585e7887da65c3fcb3bad026ea60ca8e7157de72ddc",
+      "n": 165,
+      "agent_median": 2.7664939962096335,
+      "naive_median": 13.089375841335116,
+      "agent_over_20": 7,
+      "naive_over_20": 67,
+      "display": {
+        "n": "165",
+        "agent_median": "2.77%",
+        "naive_median": "13.09%"
+      }
+    },
+    {
+      "id": "fresh/2026-12-09",
+      "label": "Fresh wallets 2026-12-09 · rule r3",
+      "kind": "fresh",
+      "day": "2026-12-09",
+      "run_seal": "663j7LdCsfw6V7PPHfSmuP3XHtjEi3b3QL2WpB779ET7zZtynhNaoQTdWVZtcRDmHDjyVcTiERyryKBm32QAyQSw",
+      "summary_sha256": "9945bd4d9e8af1c7038254a4e0892a3501aec0f8e5e562b2cf9255bf4864a5bb",
+      "n": 235,
+      "agent_median": 2.321233229832497,
+      "naive_median": 19.70687510434026,
+      "agent_over_20": 9,
+      "naive_over_20": 113,
+      "display": {
+        "n": "235",
+        "agent_median": "2.32%",
+        "naive_median": "19.71%"
+      }
+    },
+    {
+      "id": "fresh/2026-12-10",
+      "label": "Fresh wallets 2026-12-10 · rule r4",
+      "kind": "fresh",
+      "day": "2026-12-10",
+      "run_seal": "4VrT6df8uvotfTbupw2Rbp7LWEJAnmTQUzzeuMz3sd9PwKdBpCXZitx1xCx9K94spkSecUQGZnLcNMiHRiY4R1eP",
+      "summary_sha256": "374abc217537219dc7a13f015efc99dfa15f146bd046533d0fb541dfa1e175bd",
+      "n": 443,
+      "agent_median": 0.29355326262285536,
+      "naive_median": 5.983445401005727,
+      "agent_over_20": 2,
+      "naive_over_20": 128,
+      "display": {
+        "n": "443",
+        "agent_median": "0.29%",
+        "naive_median": "5.98%"
+      }
+    }
+  ]
+}

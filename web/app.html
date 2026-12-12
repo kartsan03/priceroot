@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Price Checker · PriceRoot</title>
+  <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.classList.add('dark');}catch{}</script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="studio-bar app-bar">
+    <div id="header" class="app-bar-main"></div>
+    <button id="theme" class="theme-toggle" type="button" title="Toggle theme (t)" aria-label="Toggle dark theme" aria-pressed="false">dark</button>
+  </header>
+  <section id="case-ask" class="ask-bar" aria-label="Check a price">
+    <p class="ask-lede">Paste a Solana swap signature to recover its exact-second USD price, or pick a live example below.</p>
+    <form id="ask-form" class="ask-form">
+      <div class="ask-field"><label class="sr-only" for="ask-text">Solana swap signature, token mint, CSV row or quote</label>
+        <span class="ask-icon px" data-px="lens" aria-hidden="true"></span>
+        <input id="ask-text" name="text" type="text" placeholder="Paste swap signature…" autocomplete="off" spellcheck="false" required>
+        <button id="ask-submit" type="submit">Check<span class="ask-submit-more">price</span></button>
+      </div>
+    </form>
+    <nav class="chips" aria-label="Sample cases">
+      <a class="chip" id="chip-swap" href="#/row/2026-12-07/HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum/0" aria-current="page"><span class="px" data-px="tag" aria-hidden="true"></span>Fix a $0 swap</a>
+      <a class="chip" id="chip-refusal" href="#/row/2026-12-07/8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6/2"><span class="px" data-px="stop" aria-hidden="true"></span>Refuse a thin market</a>
+      <a class="chip" id="chip-seal" href="#/seal"><span class="px" data-px="seal" aria-hidden="true"></span><span id="chip-seal-text">Verify daily proof (38 wallets)</span></a>
+    </nav>
+    <div class="own" id="own">
+      <button type="button" class="own-toggle" id="own-toggle" aria-expanded="false" aria-controls="own-panel"><span class="own-toggle-key" aria-hidden="true"></span><span class="own-toggle-text">Bring your own AI key <span class="own-toggle-note" id="own-toggle-note">(optional — free tier uses our hosted planner)</span></span><span class="own-toggle-sign" aria-hidden="true"></span></button>
+      <div class="own-panel" id="own-panel" data-open="false">
+      <div class="own-inner" id="own-inner" inert>
+        <div class="own-card">
+          <div class="own-providers" role="radiogroup" aria-label="Model provider">
+            <span class="own-providers-ind" aria-hidden="true"></span>
+            <button type="button" role="radio" aria-checked="true" data-provider="openai">OpenAI</button>
+            <button type="button" role="radio" aria-checked="false" data-provider="anthropic" tabindex="-1">Anthropic</button>
+            <button type="button" role="radio" aria-checked="false" data-provider="gemini" tabindex="-1">Gemini</button>
+            <button type="button" role="radio" aria-checked="false" data-provider="local" tabindex="-1">Local</button>
+          </div>
+          <input type="hidden" id="ask-provider" value="openai">
+          <div class="own-grid">
+            <div class="own-field">
+              <label for="ask-model-pick">Model</label>
+              <span class="own-select"><select id="ask-model-pick" aria-describedby="own-model-help"></select></span>
+              <input id="ask-model" type="text" autocomplete="off" spellcheck="false" placeholder="Model name" aria-label="Custom model name" hidden>
+              <small id="own-model-help" class="sr-only">Pick a preset or choose Custom model to type one.</small>
+            </div>
+            <div class="own-field">
+              <label for="ask-key" id="ask-key-label">API key</label>
+              <input id="ask-key" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…" aria-describedby="own-privacy">
+            </div>
+            <div class="own-field own-url" id="own-url" hidden>
+              <label for="ask-base">Base URL</label>
+              <input id="ask-base" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="http://localhost:11434/v1">
+            </div>
+          </div>
+          <p class="own-privacy" id="own-privacy"><span class="own-lock" aria-hidden="true"></span>Sent only for this request · never saved</p>
+          <p class="own-local" id="own-local" hidden></p>
+        </div>
+      </div>
+    </div>
+    </div>
+    <p id="ask-status" class="ask-status" role="status" aria-live="polite" hidden></p>
+  </section>
+  <div class="toolbar" aria-label="Run controls" hidden>
+    <div class="toolbar-context" id="toolbar-context"></div>
+    <details class="picker" id="run-menu"><summary>Saved runs</summary><div class="run-options">
+      <label>Saved run <select id="run-picker" aria-label="Saved run"></select></label>
+      <div id="daily-picker"></div>
+    </div></details>
+  </div>
+  <main id="screen" tabindex="-1"><p class="empty loading">Loading recorded cases.</p></main>
+  <section id="run-ledgers" aria-label="Fresh days and later seals" hidden></section>
+  <section id="case-controls" class="more-cases" aria-label="More cases" hidden>
+    <h2 class="more-title">More recorded cases</h2>
+    <div id="case-picker"></div>
+  </section>
+  <section class="wallet-input" id="investigate-card" aria-labelledby="investigate-title" hidden>
+    <div class="wi-head">
+      <span class="wi-mark" aria-hidden="true"><span class="px" data-px="lens"></span></span>
+      <div><h2 class="wi-title" id="investigate-title">Investigate a wallet</h2>
+      <p class="wi-lede">Find the $0 rows in a date window and investigate up to 50, largest first, each priced or refused with its cause. Dates are UTC; the end date is not included.</p></div>
+    </div>
+    <form id="wallet-form">
+      <label class="wi-field wi-address"><span>Wallet</span><input id="wallet" name="wallet" type="text" spellcheck="false" autocomplete="off" required pattern="[1-9A-HJ-NP-Za-km-z]{32,44}" placeholder="Solana wallet address" aria-label="Solana wallet address"></label>
+      <label class="wi-field"><span>From</span><input id="from" name="from" type="date" required aria-label="Window from UTC"></label>
+      <label class="wi-field"><span>To</span><input id="to" name="to" type="date" required aria-label="Window to UTC, exclusive"></label>
+      <div class="wi-actions"><button id="connect" type="button" class="wi-secondary">Connect wallet</button><button id="investigate" type="submit">Investigate</button></div>
+    </form>
+    <div class="own-slot" id="own-run-slot"></div>
+    <p id="status" role="status" aria-live="polite" hidden></p>
+  </section>
+  <footer class="ascii-footer"></footer>
+  <div id="copy-status" class="sr-only" role="status"></div>
+  <dialog id="drawer" aria-labelledby="drawer-title"></dialog>
+</body>
+</html>

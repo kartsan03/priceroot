@@ -1,0 +1,927 @@
+{
+  "name": "Fresh wallets 2026-12-09",
+  "universe_sha256": "8b73e6c3b6330463872f00aa1b65c83a5458ebb1cfb1a5f83f6152d6c16d93b5",
+  "method_commit": "fea907e",
+  "mode": "live",
+  "window": {
+    "from": "2026-12-07",
+    "note": "UTC; the three days ending with the run's previous day, closed before collection starts",
+    "to": "2026-12-10"
+  },
+  "material_threshold_usd": 1,
+  "complete": true,
+  "http_retries": 9,
+  "wallets": [
+    {
+      "wallet": "4UfuApziVPhzsSfFB3PC8NJsHcnqKJ6ymc1gaVxM8E9S",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 61,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 40,
+        "candle_range": 0,
+        "could_not_determine": 0
+      },
+      "refusals_by_cause": {},
+      "material_count": 40,
+      "material_priced_tier_1_2": 40,
+      "material_indicative_usd": 11496.341822983597,
+      "heldout_n": 0,
+      "errors": []
+    },
+    {
+      "wallet": "92HedMSGyfSjxMitZw4K5KDwHTadPbpTjVzjyEFfxLj3",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 67,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 8,
+        "counter_leg": 4,
+        "nearest_trades": 28,
+        "candle_range": 0,
+        "could_not_determine": 0
+      },
+      "refusals_by_cause": {},
+      "material_count": 40,
+      "material_priced_tier_1_2": 40,
+      "material_indicative_usd": 8098.669470043358,
+      "heldout_n": 7,
+      "errors": []
+    },
+    {
+      "wallet": "D4o5C9RoXaJNmAoe7cYQKwNW6Z7WSDVTY7wazLjnVk4n",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 29,
+      "investigated": 29,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 29
+      },
+      "refusals_by_cause": {
+        "no_market": 8,
+        "not_indexed": 1,
+        "thin_evidence": 20
+      },
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "24atZ9mr7A4HFoxJ5sqEyGrhKftg6MNe7yuKk5TBo3pc",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 12,
+      "investigated": 12,
+      "by_tier": {
+        "exact_trade": 10,
+        "counter_leg": 0,
+        "nearest_trades": 1,
+        "candle_range": 0,
+        "could_not_determine": 1
+      },
+      "refusals_by_cause": {
+        "not_indexed": 1
+      },
+      "material_count": 11,
+      "material_priced_tier_1_2": 11,
+      "material_indicative_usd": 1025.7007792253548,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "HqAfZ313R1D4joBwa9PfiC5curs9Ej4AmtiREJdyZGtG",
+      "status": "no_exceptions",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 0,
+      "investigated": 0,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 0
+      },
+      "refusals_by_cause": {},
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 0,
+      "errors": []
+    },
+    {
+      "wallet": "BvApEL9H3nnn2mezyUQQsSxvnwwBpkVFF3Yh61MZSruZ",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 151,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 16,
+        "counter_leg": 5,
+        "nearest_trades": 13,
+        "candle_range": 0,
+        "could_not_determine": 6
+      },
+      "refusals_by_cause": {
+        "launch_window": 6
+      },
+      "material_count": 39,
+      "material_priced_tier_1_2": 34,
+      "material_indicative_usd": 22257.623483931024,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "CA59n4oZNMEdzRPJWjjVEN5SL2kvhkasRMP73SNYh6x4",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 2,
+      "exceptions_discovered": 1783,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 1,
+        "counter_leg": 0,
+        "nearest_trades": 36,
+        "candle_range": 0,
+        "could_not_determine": 3
+      },
+      "refusals_by_cause": {
+        "thin_evidence": 3
+      },
+      "material_count": 40,
+      "material_priced_tier_1_2": 37,
+      "material_indicative_usd": 47847373.042094365,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "4BQ88S4bexD5NnembiLZe5LHdvopgdjCWMypfCRrfQ3Q",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 51,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 18,
+        "counter_leg": 0,
+        "nearest_trades": 9,
+        "candle_range": 0,
+        "could_not_determine": 13
+      },
+      "refusals_by_cause": {
+        "no_market": 6,
+        "not_indexed": 3,
+        "thin_evidence": 4
+      },
+      "material_count": 18,
+      "material_priced_tier_1_2": 18,
+      "material_indicative_usd": 434.6406991640131,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "7ncGa8Y9pBeMzCcMSPdw7KGVTnSb3SCmngArpuPkuf6M",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 3,
+      "exceptions_discovered": 60,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 40
+      },
+      "refusals_by_cause": {
+        "not_indexed": 40
+      },
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 16,
+      "errors": []
+    },
+    {
+      "wallet": "36gx1iXT4Y4KxWaEDzn7QqCaz9wX4bFQBF1KHTFJDgsf",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 1,
+      "investigated": 1,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 1
+      },
+      "refusals_by_cause": {
+        "not_indexed": 1
+      },
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 5,
+      "errors": []
+    },
+    {
+      "wallet": "4iBbavcJ5jV3Z6BE6zfxzNQaT7fwZMpFwz21nxjtQAKH",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 263,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 40,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 0
+      },
+      "refusals_by_cause": {},
+      "material_count": 40,
+      "material_priced_tier_1_2": 40,
+      "material_indicative_usd": 10598.191228449079,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "GfhYK5H4PV5KDw1nDXbbFkjsRhHVyf93394Rw7ND9yUu",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 24,
+      "investigated": 24,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 10,
+        "nearest_trades": 14,
+        "candle_range": 0,
+        "could_not_determine": 0
+      },
+      "refusals_by_cause": {},
+      "material_count": 15,
+      "material_priced_tier_1_2": 15,
+      "material_indicative_usd": 1413.1812677403282,
+      "heldout_n": 8,
+      "errors": []
+    },
+    {
+      "wallet": "ChAVXMZN1hf8sGHLLSGhRen9s1SFJ67C1nhTktz22US7",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 1,
+      "investigated": 1,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 1
+      },
+      "refusals_by_cause": {
+        "not_indexed": 1
+      },
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 3,
+      "errors": []
+    },
+    {
+      "wallet": "GMcMphP7Zi81f9364bfqdZSU2vyZwHfxvFtrDDhpaNAy",
+      "status": "no_exceptions",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 0,
+      "investigated": 0,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 0
+      },
+      "refusals_by_cause": {},
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 0,
+      "errors": []
+    },
+    {
+      "wallet": "4xbeoxDPTUeiaAvt5afxNtLHPYqUW7Xb3X4sK8sMvCqQ",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 90,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 25,
+        "counter_leg": 0,
+        "nearest_trades": 8,
+        "candle_range": 0,
+        "could_not_determine": 7
+      },
+      "refusals_by_cause": {
+        "launch_window": 7
+      },
+      "material_count": 40,
+      "material_priced_tier_1_2": 33,
+      "material_indicative_usd": 8236.112633085966,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "8Ltv5royXzxVG3tAhVhRnfXrzapS5Dwqt1ocxprgu6YP",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 52,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 26,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 14
+      },
+      "refusals_by_cause": {
+        "launch_window": 14
+      },
+      "material_count": 40,
+      "material_priced_tier_1_2": 26,
+      "material_indicative_usd": 5720.89765395254,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "EiNTxAB4aTv22ZYxJrwNpAPZj7DGes1fCk21EsBGcWLc",
+      "status": "no_exceptions",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 0,
+      "investigated": 0,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 0
+      },
+      "refusals_by_cause": {},
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 12,
+      "errors": []
+    },
+    {
+      "wallet": "satoshid33F5UWoeCy6itHuWUodVUT1pPwbdHM3yti6",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 49,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 3,
+        "counter_leg": 1,
+        "nearest_trades": 1,
+        "candle_range": 0,
+        "could_not_determine": 35
+      },
+      "refusals_by_cause": {
+        "launch_window": 1,
+        "not_indexed": 2,
+        "thin_evidence": 32
+      },
+      "material_count": 6,
+      "material_priced_tier_1_2": 5,
+      "material_indicative_usd": 1038.858758080905,
+      "heldout_n": 6,
+      "errors": []
+    },
+    {
+      "wallet": "G8CwQWHPQDr5xY5oDeU3Lnuon87DdmLSTxAZR6ZdbBDT",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 51,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 4,
+        "counter_leg": 0,
+        "nearest_trades": 3,
+        "candle_range": 0,
+        "could_not_determine": 33
+      },
+      "refusals_by_cause": {
+        "not_indexed": 6,
+        "thin_evidence": 27
+      },
+      "material_count": 6,
+      "material_priced_tier_1_2": 6,
+      "material_indicative_usd": 3208.136826494708,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "E7gozEiAPNhpJsdS52amhhN2XCAqLZa7WPrhyR6C8o4S",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 7,
+      "investigated": 7,
+      "by_tier": {
+        "exact_trade": 4,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 3
+      },
+      "refusals_by_cause": {
+        "not_indexed": 3
+      },
+      "material_count": 4,
+      "material_priced_tier_1_2": 4,
+      "material_indicative_usd": 2068.1817850851644,
+      "heldout_n": 6,
+      "errors": []
+    },
+    {
+      "wallet": "5B79fMkcFeRTiwm7ehsZsFiKsC7m7n1Bgv9yLxPp9q2X",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 151,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 32,
+        "counter_leg": 0,
+        "nearest_trades": 5,
+        "candle_range": 0,
+        "could_not_determine": 3
+      },
+      "refusals_by_cause": {
+        "launch_window": 3
+      },
+      "material_count": 40,
+      "material_priced_tier_1_2": 37,
+      "material_indicative_usd": 7960.188617047467,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "8rvQoCUkGXDpfWYshNNcXpk4LrYmxocqyh4vSxeAeHkh",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 3,
+      "investigated": 3,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 1,
+        "candle_range": 0,
+        "could_not_determine": 2
+      },
+      "refusals_by_cause": {
+        "not_indexed": 2
+      },
+      "material_count": 1,
+      "material_priced_tier_1_2": 1,
+      "material_indicative_usd": 1.123064168816135,
+      "heldout_n": 0,
+      "errors": []
+    },
+    {
+      "wallet": "8RfJi7aNY8hVhP9Sr6iujfGQ8g58QHA5p6aGJBiaqK1s",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 45,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 20,
+        "counter_leg": 1,
+        "nearest_trades": 2,
+        "candle_range": 0,
+        "could_not_determine": 17
+      },
+      "refusals_by_cause": {
+        "launch_window": 17
+      },
+      "material_count": 40,
+      "material_priced_tier_1_2": 23,
+      "material_indicative_usd": 4434.867121114639,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "HQtokAxaRi1YECpnpCP19UiZFPvHv3rQgTmPXJmnmXZt",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 4,
+      "exceptions_discovered": 33,
+      "investigated": 33,
+      "by_tier": {
+        "exact_trade": 20,
+        "counter_leg": 1,
+        "nearest_trades": 1,
+        "candle_range": 0,
+        "could_not_determine": 11
+      },
+      "refusals_by_cause": {
+        "launch_window": 11
+      },
+      "material_count": 33,
+      "material_priced_tier_1_2": 22,
+      "material_indicative_usd": 2449.806067609399,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "5Whsm3tmroNJofxzEEAxXi4fR1P8vYodzVT3iXjWnVn8",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 1,
+      "investigated": 1,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 1
+      },
+      "refusals_by_cause": {
+        "not_indexed": 1
+      },
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "64Y4Sy8y2TqcoToxDHhtbwoEDeyiBGs29nKVUD4p2UPf",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 2,
+      "investigated": 2,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 2
+      },
+      "refusals_by_cause": {
+        "not_indexed": 2
+      },
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "GQ7os7QBBFMnMi9JRQeqrLehAGLKrqzWnPHLTByo3t6s",
+      "status": "no_exceptions",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 0,
+      "investigated": 0,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 0
+      },
+      "refusals_by_cause": {},
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 0,
+      "errors": []
+    },
+    {
+      "wallet": "G4SCFt8L4xXVyf8PnfXarURWLiKLVWdqvw7JMfwCVPUk",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 38,
+      "investigated": 38,
+      "by_tier": {
+        "exact_trade": 14,
+        "counter_leg": 0,
+        "nearest_trades": 4,
+        "candle_range": 0,
+        "could_not_determine": 20
+      },
+      "refusals_by_cause": {
+        "thin_evidence": 20
+      },
+      "material_count": 18,
+      "material_priced_tier_1_2": 18,
+      "material_indicative_usd": 1694.9351052423203,
+      "heldout_n": 18,
+      "errors": []
+    },
+    {
+      "wallet": "ADyP8b7ErrMN9DBjko9uMG1EYxQoR3pJVxPpt5T6Qe2f",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 2,
+      "investigated": 2,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 2
+      },
+      "refusals_by_cause": {
+        "not_indexed": 2
+      },
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 2,
+      "errors": []
+    },
+    {
+      "wallet": "GL1NNcZNNyvoDfUdtBpwGfAU4oAMCK1voNmDJe3jEGhi",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 142,
+      "investigated": 40,
+      "by_tier": {
+        "exact_trade": 40,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 0
+      },
+      "refusals_by_cause": {},
+      "material_count": 40,
+      "material_priced_tier_1_2": 40,
+      "material_indicative_usd": 1238.8405714588305,
+      "heldout_n": 30,
+      "errors": []
+    },
+    {
+      "wallet": "HtqdcHxiQKTip1xJmr2qec7y5UBnbXXKoDntE8WtfMPf",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 1,
+      "investigated": 1,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 1
+      },
+      "refusals_by_cause": {
+        "not_indexed": 1
+      },
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 2,
+      "errors": []
+    },
+    {
+      "wallet": "DSz9nszGM2QwTngqhyTbEnTf6XY7SYgdtsvkp367moHS",
+      "status": "complete",
+      "collection_scope": "full",
+      "extraction_complete": true,
+      "http_retries": 0,
+      "exceptions_discovered": 1,
+      "investigated": 1,
+      "by_tier": {
+        "exact_trade": 0,
+        "counter_leg": 0,
+        "nearest_trades": 0,
+        "candle_range": 0,
+        "could_not_determine": 1
+      },
+      "refusals_by_cause": {
+        "not_indexed": 1
+      },
+      "material_count": 0,
+      "material_priced_tier_1_2": 0,
+      "material_indicative_usd": 0,
+      "heldout_n": 1,
+      "errors": []
+    }
+  ],
+  "exceptions_discovered": 3171,
+  "wallets_with_unknown_discovery": 0,
+  "investigated": 715,
+  "by_tier": {
+    "exact_trade": 281,
+    "counter_leg": 22,
+    "nearest_trades": 166,
+    "candle_range": 0,
+    "could_not_determine": 246
+  },
+  "refusals_by_cause": {
+    "launch_window": 59,
+    "no_market": 14,
+    "not_indexed": 67,
+    "thin_evidence": 106
+  },
+  "material_count": 511,
+  "material_priced_tier_1_2": 450,
+  "material_indicative_usd": 47940749.33904928,
+  "heldout": {
+    "overall": {
+      "n": 536,
+      "priced": 300,
+      "refused": 235,
+      "range_only": 1,
+      "own_fill": {
+        "n": 171,
+        "p50": 3.6882000589028294,
+        "p90": 17.575764366651157
+      },
+      "market": {
+        "n": 240,
+        "p50": 2.28290392583835,
+        "p90": 9.87610700190963
+      }
+    },
+    "per_cause": {
+      "launch_window": {
+        "n": 218,
+        "priced": 0,
+        "refused": 218,
+        "range_only": 0,
+        "own_fill": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        },
+        "market": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      },
+      "normal": {
+        "n": 300,
+        "priced": 299,
+        "refused": 0,
+        "range_only": 1,
+        "own_fill": {
+          "n": 171,
+          "p50": 3.6882000589028294,
+          "p90": 17.575764366651157
+        },
+        "market": {
+          "n": 240,
+          "p50": 2.28290392583835,
+          "p90": 9.87610700190963
+        }
+      },
+      "pool_not_in_index": {
+        "n": 1,
+        "priced": 1,
+        "refused": 0,
+        "range_only": 0,
+        "own_fill": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        },
+        "market": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      },
+      "pre_coverage": {
+        "n": 17,
+        "priced": 0,
+        "refused": 17,
+        "range_only": 0,
+        "own_fill": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        },
+        "market": {
+          "n": 0,
+          "p50": null,
+          "p90": null
+        }
+      }
+    },
+    "non_launch": {
+      "n": 318,
+      "priced": 300,
+      "refused": 17,
+      "range_only": 1,
+      "own_fill": {
+        "n": 171,
+        "p50": 3.6882000589028294,
+        "p90": 17.575764366651157
+      },
+      "market": {
+        "n": 240,
+        "p50": 2.28290392583835,
+        "p90": 9.87610700190963
+      }
+    }
+  },
+  "kill_criterion": {
+    "sample_basis": "market-comparable non-launch point rows",
+    "priced_share_basis": "material investigated rows",
+    "checks": [
+      {
+        "criterion": "heldout_market_p50_max_pct_non_launch",
+        "actual": 2.28290392583835,
+        "operator": "<=",
+        "threshold": 10,
+        "pass": true
+      },
+      {
+        "criterion": "heldout_n_min",
+        "actual": 240,
+        "operator": ">=",
+        "threshold": 0,
+        "pass": true
+      },
+      {
+        "criterion": "material_exceptions_min",
+        "actual": 511,
+        "operator": ">=",
+        "threshold": 0,
+        "pass": true
+      },
+      {
+        "criterion": "priced_tier_1_2_share_min",
+        "actual": 0.8806262230919765,
+        "operator": ">=",
+        "threshold": 0,
+        "pass": true
+      }
+    ],
+    "pass": true
+  }
+}

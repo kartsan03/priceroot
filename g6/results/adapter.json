@@ -1,0 +1,108 @@
+{
+  "overall": {
+    "steps": 232,
+    "predicted": 232,
+    "missing": 0,
+    "valid_call": 1,
+    "same_tool": 0.9224137931034483,
+    "same_arguments": 0.9094827586206896,
+    "finish_steps": 52,
+    "finish_cause": 0.9807692307692307,
+    "finish_outcome": 0.9807692307692307,
+    "mean_latency_ms": 18920.038453948284,
+    "p90_latency_ms": 43737.10393500005
+  },
+  "by_kind": {
+    "csv_mint": {
+      "steps": 45,
+      "predicted": 45,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 0.9333333333333333,
+      "same_arguments": 0.9333333333333333,
+      "finish_steps": 12,
+      "finish_cause": 0.9166666666666666,
+      "finish_outcome": 0.9166666666666666,
+      "mean_latency_ms": 19698.844574911185,
+      "p90_latency_ms": 43676.513800000066
+    },
+    "csv_ticker": {
+      "steps": 14,
+      "predicted": 14,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 0.5714285714285714,
+      "same_arguments": 0.35714285714285715,
+      "finish_steps": 0,
+      "finish_cause": null,
+      "finish_outcome": null,
+      "mean_latency_ms": 10759.50763721442,
+      "p90_latency_ms": 31374.4053800001
+    },
+    "quote_mint_consistent": {
+      "steps": 64,
+      "predicted": 64,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 0.921875,
+      "same_arguments": 0.921875,
+      "finish_steps": 15,
+      "finish_cause": 1,
+      "finish_outcome": 1,
+      "mean_latency_ms": 20325.96417042188,
+      "p90_latency_ms": 43836.20081200002
+    },
+    "quote_mint_high": {
+      "steps": 44,
+      "predicted": 44,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 0.9545454545454546,
+      "same_arguments": 0.9545454545454546,
+      "finish_steps": 11,
+      "finish_cause": 1,
+      "finish_outcome": 1,
+      "mean_latency_ms": 24242.154479113604,
+      "p90_latency_ms": 43804.52248799975
+    },
+    "quote_mint_low": {
+      "steps": 38,
+      "predicted": 38,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 0.9473684210526315,
+      "same_arguments": 0.9473684210526315,
+      "finish_steps": 9,
+      "finish_cause": 1,
+      "finish_outcome": 1,
+      "mean_latency_ms": 19303.972349394673,
+      "p90_latency_ms": 44200.01755300018
+    },
+    "quote_ticker": {
+      "steps": 8,
+      "predicted": 8,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 1,
+      "same_arguments": 1,
+      "finish_steps": 0,
+      "finish_cause": null,
+      "finish_outcome": null,
+      "mean_latency_ms": 5069.9632222501805,
+      "p90_latency_ms": 5625.978792000751
+    },
+    "transaction": {
+      "steps": 19,
+      "predicted": 19,
+      "missing": 0,
+      "valid_call": 1,
+      "same_tool": 1,
+      "same_arguments": 1,
+      "finish_steps": 5,
+      "finish_cause": 1,
+      "finish_outcome": 1,
+      "mean_latency_ms": 11091.613130578864,
+      "p90_latency_ms": 25239.658620000228
+    }
+  }
+}

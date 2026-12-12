@@ -1,0 +1,30 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "call_Fzc9GPcMx4Mu7A3Z4brdHNNF",
+        "type": "function",
+        "function": {
+          "name": "parse_input",
+          "arguments": "{\"reason\":\"Parse the supplied timestamp, ticker, and numeric event field before resolving identity.\",\"text\":\"2026-11-20 14:06:38,RNLD,111\"}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "call_extE4F4ohVcsHP7188dqOK9B",
+        "type": "function",
+        "function": {
+          "name": "resolve_ticker",
+          "arguments": "{\"reason\":\"Input is ambiguous but includes ticker RNLD; check for a unique exact-symbol identity.\",\"query\":\"RNLD\"}"
+        }
+      }
+    ]
+  }
+]

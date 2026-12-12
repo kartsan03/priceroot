@@ -1,0 +1,65 @@
+{
+  "receipt_version": "priceroot.check_quote.receipt.v1",
+  "method_version": "v2",
+  "issued_at": "2026-12-06T22:54:00.000Z",
+  "question": {
+    "mint": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+    "time": "2026-12-04T17:00:00.000Z",
+    "quoted_price_usd": 829,
+    "declared_unit": "ui"
+  },
+  "decision": {
+    "verdict": "inconsistent",
+    "result_type": "point",
+    "tier": "nearest_trades",
+    "price_usd": 103.65797778251907,
+    "band": null,
+    "ratio": 7.997454877417095,
+    "tolerance": 0.03,
+    "explanation": "scaled_unit"
+  },
+  "unit": {
+    "price_unit": "UI",
+    "multiplier": 8.000000551067803,
+    "multiplier_source": "https://solscan.io/token/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+    "multiplier_effective_time": null,
+    "multiplier_effective_time_status": "not_set"
+  },
+  "source": {
+    "kind": "scaled_unit",
+    "pools": [
+      "4vRC6Qne8HPUN98mJr88vRkRD9N4cadyrGtPwVU3CV86",
+      "GtkaFi36z97QBsPRV8956u5XT8K65XwWEqLKcZxhuGrC"
+    ],
+    "trades": [
+      "2YAkPBFH4885iULDGz9Rd1Ca9um32sMqmLsRkRuvRZUG2SBaiev1C2noZ9beYTNxxjQtQ1tY6pQ18YxzbYFdaHNa",
+      "2w6mnXhG4BoFwNsmH34Du2GkAr3PVtwSSWCQJF5NxAnqmnUC9ajjbVqptMs38Vy1sjhvNLrj1EXwbzKWE6TPMCgn",
+      "3f24bQFqmoJ6XKVT28kskPKUBuyY6Xzdtxk9QvzE9p2dSjmV9w2LzUr2utLkQjfbjyCCwdDkuvraH6jj1LdHLzuC",
+      "4AnSeLanjjryyU1jGVeQNZzg1L2FA5BSgwzpmgB4gmbxCjXTWX25UXygk1toE4E9YaVYkUbzuZFnbim7bvoqocJP",
+      "4qUALSdxZMWFGCEpLqknpzrpXvnJ8MtXyt4vFzp6QZthTJ7BphCi2u9spJoQS76XF8inUEkbYjBANazDFZo7FV4P"
+    ],
+    "evidence_urls": [
+      "https://pro-api.coingecko.com/api/v3/coins/sandisk-backpack-securities/market_chart/range?from=1796400000&to=1796407200&vs_currency=usd",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/info",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=1",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=10",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=2",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=3",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=4",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=5",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=6",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=7",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=8",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=9",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/trades/range?from=2026-12-04T16%3A59&per_page=300&to=2026-12-04T17%3A02",
+      "https://solscan.io/token/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH"
+    ]
+  },
+  "evidence_cutoff": "2026-12-04T17:14:59.000Z",
+  "evidence_window": {
+    "from": "2026-12-04T16:59:00.000Z",
+    "to": "2026-12-04T17:01:00.000Z"
+  },
+  "refusal": null,
+  "sha256": "0256e1125dbfd0a3299332aeb7434fa6f6ae922b2eedfcd0b801a52254211d94"
+}

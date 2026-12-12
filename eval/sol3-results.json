@@ -1,0 +1,381 @@
+{
+  "v1_identity": {
+    "source_commit": "47b6cef634ff5a69ec001b79414fa5cc280e1e01",
+    "window": {
+      "from": "2026-11-04",
+      "to": "2026-12-04"
+    },
+    "comparison": "src/compare.ts signature: outcome, context, confidence, category, escalate",
+    "rows": 115,
+    "differences": 0
+  },
+  "v2_vs_v1": {
+    "v1": {
+      "rows": 47,
+      "by_tier": {
+        "exact_trade": 2,
+        "nearest_trades": 4,
+        "could_not_determine": 41
+      },
+      "refusals_by_cause": {
+        "thin_evidence": 13,
+        "not_indexed": 25,
+        "launch_window": 3
+      },
+      "context": {
+        "pool_not_in_index": 3
+      }
+    },
+    "v2": {
+      "rows": 47,
+      "by_tier": {
+        "counter_leg": 3,
+        "exact_trade": 2,
+        "nearest_trades": 4,
+        "could_not_determine": 38
+      },
+      "refusals_by_cause": {
+        "thin_evidence": 12,
+        "not_indexed": 25,
+        "launch_window": 1
+      },
+      "context": {
+        "pool_list_incomplete": 1,
+        "pool_not_in_index": 1
+      }
+    },
+    "changed_decisions": 5,
+    "changes": [
+      {
+        "wallet": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+        "event_id": "receipt:solana_470718491_3P6NRjmPxYrsrYxcM5cB7HyqrinqzAT6qYXMGGPg1JqWfM6cKzF2PuRbYHUei7mLiWyN3tVTrAci1HKeSWuqyidU_9_15_in",
+        "mint": "EEhcChtkWwi5RRwdYT4AR7aKPxM9rie3hVuipZ5KVQLC",
+        "symbol": "CJ",
+        "before": {
+          "tier": "could_not_determine",
+          "cause": "thin_evidence",
+          "context": []
+        },
+        "after": {
+          "tier": "counter_leg",
+          "cause": null,
+          "context": []
+        }
+      },
+      {
+        "wallet": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+        "event_id": "receipt:solana_471764736_2fDCpMeyaAQiFUQScXurAwpayEgVLegPviHYcGXtjToCVwcRdrtx7L4Nnqk6GQ8zB7oHRUyrvruZGyQ1y58iveov_3_-1_in",
+        "mint": "6VoGmoGsCP7eraJoXiQ6n3fTeJW4g6tap7cNRBEsXbD1",
+        "symbol": "RNLD",
+        "before": {
+          "tier": "nearest_trades",
+          "cause": null,
+          "context": [
+            "pool_not_in_index"
+          ]
+        },
+        "after": {
+          "tier": "nearest_trades",
+          "cause": null,
+          "context": []
+        }
+      },
+      {
+        "wallet": "55KggoKVUt9QP9AWdQEDKKW7dWqHWrYSKLzTpxyCepSa",
+        "event_id": "receipt:solana_465335287_dvticmtShEga8qCRxpdKsqFZxAyFeaYCRB6NF2HSRNypURuQtH8h4JbACWFnmy2emaJzL3AY4Bt9DxghoDzT6WY_2_6_in",
+        "mint": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
+        "symbol": "BTC",
+        "before": {
+          "tier": "nearest_trades",
+          "cause": null,
+          "context": [
+            "pool_not_in_index"
+          ]
+        },
+        "after": {
+          "tier": "nearest_trades",
+          "cause": null,
+          "context": [
+            "pool_list_incomplete"
+          ]
+        }
+      },
+      {
+        "wallet": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+        "event_id": "receipt:solana_475988694_2dqy6Lhu6BisaeGAhJhbW8K3F3VVqnFS1wHpGXYBuS1a3ypwqgqraQr4VcJXExBSBj34AHoRAnT7W9xwj8a4HKii_3_0_in",
+        "mint": "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
+        "symbol": "PEGE",
+        "before": {
+          "tier": "could_not_determine",
+          "cause": "launch_window",
+          "context": []
+        },
+        "after": {
+          "tier": "counter_leg",
+          "cause": null,
+          "context": []
+        }
+      },
+      {
+        "wallet": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+        "event_id": "receipt:solana_475848387_21hnS3yAYfjNCsTsAQ2cJ3vMdkRvmWq38rUv8xCzLxPayYoJFbSKCM6V1gnV53MqxnC9GJXsvzjJmTGoEvkuinBh_3_0_in",
+        "mint": "BYxnQR7ZwNo1iFWmTcQyR4BZvDS8m28TfBVBXENspump",
+        "symbol": "INF",
+        "before": {
+          "tier": "could_not_determine",
+          "cause": "launch_window",
+          "context": []
+        },
+        "after": {
+          "tier": "counter_leg",
+          "cause": null,
+          "context": []
+        }
+      }
+    ],
+    "per_wallet": [
+      {
+        "wallet": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+        "rows": 14,
+        "changed": 2
+      },
+      {
+        "wallet": "55KggoKVUt9QP9AWdQEDKKW7dWqHWrYSKLzTpxyCepSa",
+        "rows": 12,
+        "changed": 1
+      },
+      {
+        "wallet": "579zerMkXu979CjqTytivkRxzhVdiN7sovS7AnMxaDic",
+        "rows": 2,
+        "changed": 0
+      },
+      {
+        "wallet": "2dDscGyYPQbpvopF4QiZMpaNGrj9TJBiKH5bFULri828",
+        "rows": 0,
+        "changed": 0
+      },
+      {
+        "wallet": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+        "rows": 19,
+        "changed": 2
+      }
+    ]
+  },
+  "heldout": {
+    "v1": {
+      "rows": 68,
+      "by_tier": {
+        "nearest_trades": 30,
+        "could_not_determine": 37,
+        "candle_range": 1
+      },
+      "refusals_by_cause": {
+        "launch_window": 35,
+        "pre_coverage": 2
+      },
+      "context": {
+        "pool_not_in_index": 4
+      }
+    },
+    "v2": {
+      "rows": 68,
+      "by_tier": {
+        "could_not_determine": 67,
+        "nearest_trades": 1
+      },
+      "refusals_by_cause": {
+        "evidence_unavailable": 67
+      },
+      "context": {}
+    },
+    "estimate_excludes": [
+      "exact_trade",
+      "counter_leg",
+      "trades within \u00b12 seconds"
+    ],
+    "own_fill_truth_source": "counter_leg",
+    "available_counter_truth_rows": 0,
+    "scale_unverified_rows": 67
+  },
+  "fixture_misses": {
+    "unique_keys": 129,
+    "by_method": {
+      "rpc getAccountInfo": 62,
+      "rpc getTransaction": 67
+    },
+    "keys": [
+      "rpc getAccountInfo 2MgBrmnVooswWRRZwGPBibK1NPKVZPnSkfd4oVPapump",
+      "rpc getAccountInfo 2T56GBrvcyeWWyhUAzsTFW4AcFag1nr7xyzrtZn7pump",
+      "rpc getAccountInfo 2urku8XYBmiSKgX8wd9uJfLYVLbcS8ZyexDEYrbgpump",
+      "rpc getAccountInfo 3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump",
+      "rpc getAccountInfo 3jjdc6n1RJzdbG7X69e58SEhMzBLdpP7uD6uAgodB8nQ",
+      "rpc getAccountInfo 4B8CdHPZ8ng1CtMP2Jk2W8wGAwJ5nJnap1deVsz2pump",
+      "rpc getAccountInfo 4TaSSqCoQraYLZYHuvdJdFsXFbMz6asDvTLzhGbgpump",
+      "rpc getAccountInfo 4nTd5yajwEZxmQ9KBWBBScpcEoo6r4SX6gymRWnipump",
+      "rpc getAccountInfo 4utqcSwnwq4WgSb5yHLcKPMLqWeNd34XHm3BKNzgpump",
+      "rpc getAccountInfo 55htpU7uyrWXurgqehH988Yq4phFZxxYbygJb5ULpump",
+      "rpc getAccountInfo 5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump",
+      "rpc getAccountInfo 5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump",
+      "rpc getAccountInfo 5zyzQDBwGE65hMnHqPurcpDHzekegRX5mNXjoetPpump",
+      "rpc getAccountInfo 62dBdXhX3PZD6H3Pm9u4zCCrFVYbKBtFmUjcJDjGpump",
+      "rpc getAccountInfo 6EHTywfoXpDNhL4JGkeYUhiL6mumpmD7j8ByjQaXpump",
+      "rpc getAccountInfo 6QWhy5N3BJdBmC2osYsx98UjMBz1W5JqmA6kERjnpump",
+      "rpc getAccountInfo 6nMNMsuUrbBLkVquDHD83U8pPAuGHYz4zQVAbn5pump",
+      "rpc getAccountInfo 6sGWqFgumnWw6CsSNpfqyTdEm5UKPSj8FXSj23tSpump",
+      "rpc getAccountInfo 7BRFucbJE5umD4sex7srBfQ9YaZQTGxF7Js6BKvapump",
+      "rpc getAccountInfo 7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump",
+      "rpc getAccountInfo 7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+      "rpc getAccountInfo 7XSYaJygcuNe6Q3kPvwsJpg4ZrFL1AEUFb8kCuzppump",
+      "rpc getAccountInfo 7g3TZ21a3SEpnAwaK9f2WaGP82tb6S19EsiqnibEpump",
+      "rpc getAccountInfo 7sqZGJXH1mRsBWqHxpem2KGUrM8fAdD8vHhkTxgapump",
+      "rpc getAccountInfo 83zvAR4A2rqH2oJ99wvTb7ChZrM4ftgH8XtF1aXGpump",
+      "rpc getAccountInfo 8PiG7rKmYeNDWayMHLNeuzyy5bs9QUoVX2wsmcBpump",
+      "rpc getAccountInfo 8jNKkx9a3z1VpwvpFq8gG81EC9d4X9Fb3xvB539npump",
+      "rpc getAccountInfo 9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+      "rpc getAccountInfo 9PY2x8zdYDhbVtBEdT35duYY6EzwFXhyov9R5Uazpump",
+      "rpc getAccountInfo 9j7ZczFusC8fCcQovf7fEL653qkAYVskEejPF4jkT3Xt",
+      "rpc getAccountInfo 9rrvHRGgvzAx2MjNpcpSWk6cLED25sNXfmykyq7tpump",
+      "rpc getAccountInfo A2NdTEG2se5t6r3KexcuF5uXNwysjffBQpwRvDJNpump",
+      "rpc getAccountInfo AN9TxnaF5LBbABxXzERQtd6dCsYZKJJouRsPQLRs5ZkT",
+      "rpc getAccountInfo Ae6JrYrF6urAJbTEKpDaQTY9jqrfhmdVtvNAyMhWpump",
+      "rpc getAccountInfo AkY2Z8F6NfvamwSMBJgVrKJKLhKxFfm5hAqzqHPCpump",
+      "rpc getAccountInfo B5CAEE1zt4LahWSdBiixZBVPWoMVHbC2AwyC5ZDnpump",
+      "rpc getAccountInfo BTNQjBbQPcHVa5tFQsSt7PdgKJjBBMnsm7H6jwzZpump",
+      "rpc getAccountInfo BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump",
+      "rpc getAccountInfo BhSogDXiyPJBh2T3QX6drLY1WJjZ2FReaSMnAP1Upump",
+      "rpc getAccountInfo BzJNtYn1xuGE4FBuZvvDJnYL4ks8X77X6pByHC3Tpump",
+      "rpc getAccountInfo C1yB5GxzztCgBsyPSwLnuqvKA4cq2uosJBgocJAzpump",
+      "rpc getAccountInfo C4NFMSBFcTy5ZtFNvqf3xJ35yX7oT8J4RHnDz1rrpump",
+      "rpc getAccountInfo CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump",
+      "rpc getAccountInfo CVpLHT4H9zht6HT82FfBuR1JZGPzeLqmVe8mof4bpump",
+      "rpc getAccountInfo CsP9vKCte674BVU9RQkGEvTR7BKfMqrU4pRhLYr3pump",
+      "rpc getAccountInfo DF7SpmTYrr44c2H3XobdcD3G2NyTyGMhxT2R6T7hpump",
+      "rpc getAccountInfo DZYyPXuMdL74d7opqqLgFh2JYFGFz3LkeFZFAMjwUjUf",
+      "rpc getAccountInfo DuTixhgFbpjcR2yUDWGVqKsSVzkwu8BjWrDYTCUypump",
+      "rpc getAccountInfo F16CnKKddMPjVuJiG5yZhHQD4JH9jk5Cn4BthAsgpump",
+      "rpc getAccountInfo FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
+      "rpc getAccountInfo FWrPH2QxU2o1X5VZv19zamQsyUVKUb3h1Bx5qtqopump",
+      "rpc getAccountInfo FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump",
+      "rpc getAccountInfo FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
+      "rpc getAccountInfo G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump",
+      "rpc getAccountInfo GbVn39ztDkfznhPHBKzmnBmHvo73V31Qit5WnVoJpump",
+      "rpc getAccountInfo GdPu5KPUeka8RJje6wjZ3o45wNDpHaSivoe6ydYhpump",
+      "rpc getAccountInfo Gf2LX1qaysAos5Ny9Tmkaj88hcmzrZi3yWBBcMw4pump",
+      "rpc getAccountInfo Gs6dMPyvhqWLuPYaAAJYTvogPKP1hiWNKxeBExHSpump",
+      "rpc getAccountInfo HFzG1RQysCUJWun91JHvAub4HeWPQJiwv2UAjdQ6pump",
+      "rpc getAccountInfo HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+      "rpc getAccountInfo HyLnt315TPdhXL3BSdBqWXXxfwzNMa9Q2FkxcLpApump",
+      "rpc getAccountInfo M2v3GivPToamL6B7pgdAjvkxuGncGZswx6GjNvJpump",
+      "rpc getTransaction 254zajf6wutxyz6nigeMUC1Ctq3tiv7MMkmK4s4KRvFJR7xDLCXiHhjRH878CEo7htPpkE28Lo7F2BjP8SwRwt7M",
+      "rpc getTransaction 29wF3xEwtPfY2xwZsAdnKVviHdK3VJ2acUoj2tMtgXSGqBSqgJBUco2gdKHhPrybtZUxMBGkXZdndAavJ58MbZJw",
+      "rpc getTransaction 2F73mU5NwkPjNBvfDQyJPQGKLrjAs33zh3ggWkcicbbqRhBDRJXrHK2EB8SWiTVkKie98WU97kUY6mi8SbyDJ7pb",
+      "rpc getTransaction 2JkutKKdY873kAFBeDLiFQiAhQ6N4b1iG1WjP7PtctdM9w4srqpLPmaatJMj4edAQpUZX4Q5AdHZkQuYvuTvnkkg",
+      "rpc getTransaction 2Jw1cBo8aks6zuGv54cTVZbzdGxbCfvqCHqmHsAbRmCvJqj6u96Gy5LNdKdCZYVi9kRcBSXiHwsjoTCb7m1hSxSu",
+      "rpc getTransaction 2LMzBXkeQZLvmszJy5XEy6eESDwGtcKhXHjQvK8EviuMypRu3yUMJnUR8bMTvZG8FGcGsyATAKZLUzHxZ3UPwSL2",
+      "rpc getTransaction 2NTcfRajXfVtvbS6GPFdnP1T6cNXRjTF9nn5TnJxAZsDA592VBjZha6jnLFYiatci2yoYoXNYd7Xwumz7gMGFMpr",
+      "rpc getTransaction 2QUVwAzZ1gMr4kirz5GYgXTkhD4Ui1dmxGn9jHnAPGcVpmfonNtuYc8JToLyXE9Czj9W3Y9u3aCX2S48wWit2c9J",
+      "rpc getTransaction 2RowXNSzKWR2zz6SkQ4yxZDsbz8BuzZwkC2ABhBV1TCKmGHNMRfWWwEKGB7fUThkde5Y1hjBDvuPP5SfjXQSy5i4",
+      "rpc getTransaction 2TUUHnxaBv939XZG6cbMZxHyDP491AUtcuZ7y3EDCGSMFjYcqcp4VmRnSr4HF8pPYNX959RHSsUCSwfk557ssrsV",
+      "rpc getTransaction 2UoxmCtbnLa6etERerVvAGCBaLtRpZD8BWshmUAekYoGJjRZEyktyzoydruWUEYp3RJYWxrLoWCraD1jcJzeafuD",
+      "rpc getTransaction 2YcH8CaYJtMrWdtwyq8vYuJaKLcvq93HbQkJTWSndTHSdM2YJq9CBG8ty9nJXbnjkQkk1gyzJCBMitChWrW5QER8",
+      "rpc getTransaction 2dF7bJsMVxesrBkFDycMMXcc8YSMizJPevNgRUciMevcAYAzdQcfQNdTeN4TxZEghc8udCqFouL8vnpB8Zp3osfr",
+      "rpc getTransaction 2h1Bbixnc6jUkoJtVjL12LDBVFtojbtW4KteVd35YMYiPeoGoW61YdQ8nezkkLUKySfadGEeZMhVUi8vyCSPWrDk",
+      "rpc getTransaction 2tQwxNz6kcQkoTs6NSncQG6RtPFqo1t48NWhfAMQLKCQxRXrxrNy8r3WXLppi4271nr93M3gURkD399kEHBiYuei",
+      "rpc getTransaction 2uVTvcVFgsXS9T2f218VnkjnKTguEsEVkbjTELcCgrqkmCfXu5YQ49LxXYj5SugJwysFJbwxPXZT27Ed6H2oeTRg",
+      "rpc getTransaction 2vPnZm7Ccd76pBY4Eaqv4PtbLDdjAJ4sHUmbhoZpPRGoPa9ggGtdJjfjRxcxnNtdeLuj7ZwTLvMzy5Dd2NcjeRMS",
+      "rpc getTransaction 2x6EvhYBugiVvitPEYKW6jD1nXuXEUdZE7dWHXXTBbCmGUWF1PwA5DeWQNgzg1gwuKvPAQv6EqB9eNMmXG8Jvnhk",
+      "rpc getTransaction 2zmM3SMVxaDXFiET3A178u8oA6d1NCdZxGc12WqjaGzHjiRnQAHDju6AwLLTNX9YBKFENrsJT4JUcnPbEZSr8ryk",
+      "rpc getTransaction 328CauGg2zZZYzkLqb7LmFY8FD1Azc3AKAhodhuMXdg5NmdFp88TajwRdNaJkwcNXTDb47Ldze1nSFyqVqdQ6nzE",
+      "rpc getTransaction 3AHGuiuXxoQdVzeJxjyN6q6HiCXK4HNerX1hZHqRgs9xmzm7DJJMHyzRcN8aWj5rurhaqXMiHTTEkrYvkjquCheE",
+      "rpc getTransaction 3BndgZQZLzuGGuZxHL5xtJx9QopJZ75Mp759DrKAea8gddcqAkX6RfDu4smBpFq17JmHyCSrQz9feJVzrz5HWJgE",
+      "rpc getTransaction 3Dh9g4ahdJGVWjZ5vRexthquqEdJxNSQLi87ZU7WRLQN8Jm53ntKttQ4csNAP99mBweFB1yXzN75wdZqt9vFms3m",
+      "rpc getTransaction 3Die2A5VUiXog2wVTFa7UDVQf6vxX6YZaLehL8DkEWucMh6mmcjbp6FHvk9hG17WnA6gbJ7ussJgdrTJaWYb5BN1",
+      "rpc getTransaction 3N3X7PodRG8kxrrzsCF7cc78BNYWB6kVCsM3tYEjap8sV3o5TYWPcrSqGKfDTSQskSQiAeuenWWNVsk7mYLAKUUc",
+      "rpc getTransaction 3QSRrWN5iWVbBhyJngD8sn4t6BbLyV9yPSDYSKawX2idyUcZ2Trr59VWrwvaJxX4AmTidomhMhBzayckcREZmKXz",
+      "rpc getTransaction 3aBb1HXS7CdkdUdmWtJEzoUQJtHei3RRfMauBY8zSRauaWf2iHTR72WKbHC8eVmBxcN8dJQHZK2sdu2CZTtEWJqF",
+      "rpc getTransaction 3c83JR5MCmigV5h8r1XnM3eX7DXrxaFE4mJyqRDmzNf7MQTLBDDsKeGcUDKqnGb3fYepWJXDh5btU5KKYkhGUxg8",
+      "rpc getTransaction 3ccQwR7rcPwap1WQ2PosGq5DkqXZU6TzBvGXbd3zn4FFGE3oRJ7Qxpz2QfGNho5JszkNj6MaocwsJ8xxNZ5WeQUK",
+      "rpc getTransaction 3rhKqHSzFeqa5NXfGsnAd5z3hAe3XHj8PHy4HchFkMWEXGofVBryeE6Un7L1TMm69uP4iM6h7Ats23A4VDYyoYGw",
+      "rpc getTransaction 3sv5WiY2WXVN2qewvn6HJi35nBg9pj3MFjn4HAt2GkXrBZX7f1QkQTiPe14LXip5ZfzYBH2imKWx4WntV9Tq2sxc",
+      "rpc getTransaction 47MPCsJJJx2rw8VF1TCSBeXmgn1w1zqMj5VzA8zk8xPspReF412624fFch9NEe5mY48vhj81FDNbjA3Jt2zwz6fK",
+      "rpc getTransaction 48MVau4UTSgdUhWmuHaggszFZnBAjpTyEvV2XFowLKoVJh9mMRu6E28hXQgKM75KPpLV4LMyp9P6ZsnV2ReuXEf1",
+      "rpc getTransaction 4CqHU6kAZAni1KX9TEEX5NHJhrSspk4x6NqL7A6SHyeRBskE82Wdu3GLonw7jipj7iWyAwsadiXmFgTGtviGJ9Nf",
+      "rpc getTransaction 4KuN3cRpcLGc3kruokfn8K9Fbtx1iXtPMjRAhbbNom7ivETWn9Rn2dWzfHgMbkdTvzn6MmYF9HzriF5xRUWNQXY9",
+      "rpc getTransaction 4MppR4AQWdC23CNbtdiC5anf5NS3a8gEYoBchthvPRUbk1JM9ZZVMBMfv2S1vfAK4o41DSatS9HBeRAEsd6dD57",
+      "rpc getTransaction 4UhuSR9Fc8rozMVzWc55LWyBPZ7KqSK6qoGbnZr2bsAETdE7ep46Yf6u8pdZi2f7jXGRZgz3qRVwG2noN6Lo2RzN",
+      "rpc getTransaction 4X941Z9FG9omWWxr6KKPyPvUsUH7sfBN1f6PJLp9S75LhcxFatnwtdZxVtbZjydYBNExnTcW4AWffcc9xEwABCX9",
+      "rpc getTransaction 4XBHVZDaGaHbQTDWrq8Q9SYNdcBCHk9H81iUF7wPZPTDmnvWeF28GhLfeVQukBhnJ3dJA6Hzm6U6eVd7JSC9ZFuZ",
+      "rpc getTransaction 4iqDVFKEjqdBzxwbNEBS17NQE7ZYx2yj65zPo4SMZ7qdDo8Hyqz5w5s6zJadPya3BJxfCwZ8Nat884CpB59Q5awN",
+      "rpc getTransaction 4yNNnmrpoFmMZ2unfDHMJBM1tMRiqZmgeA8ZG4VgFLGeMctaGU2fU1K9XKPTUvDDYkQLfRvejkSsgLCPyMVnaxbZ",
+      "rpc getTransaction 4zVDbjhosioyEthoQXbMuXEnLyRD94MfdkN5x8khu3K2BFD9ThogyX75SALB4TZRLtZUhLDt7738g2NPhs5GLGA2",
+      "rpc getTransaction 4zj2wLr7Bu8vPwghmi64xCz62TJQ9SQFhU9dfXoBPqtPXGvGueccKBSCh3t5mYuTB8nX8DpnmvZ8xsUPc4hBmZHc",
+      "rpc getTransaction 51hnthYTr6G4KbaoAoPEWKtKMG9dEj5d4cmFLmp12ea7ezXsbFSGxFVA4C83LzsCXLgFV92q5nNQDAz4nAsWQRdM",
+      "rpc getTransaction 524NjwdSqzjhZAubhVEgwCxXrMDWzEahBtw7iqUgJue73V3wrrvY9Ry2N6oguoVm7uaotZtUkpERhKCoBkj7Tp9r",
+      "rpc getTransaction 57KWMPJLX4ovdsFfzZbsqJRvM3xiCsRZZs9oi5Bteatrto9SX82LaNua9816naKPxxAHxPUnSKBWe6ZAkXP4pxPE",
+      "rpc getTransaction 5EM11LEbU3zqmmDmFWP5PJLDJhc4DntRdR9VCZUVfqtGwQUaNv2SZjtwcpY9XVuRM42UQzxnsgqoaF6PBjHNkD96",
+      "rpc getTransaction 5GgQcao879VXp4ABVwP4ar19z2JVBxxDSufK9r4HKtQ6s89PumS9Q49F1rcTjDY16yzdYkXQCescSBSjFPqqpLLq",
+      "rpc getTransaction 5Lqrxeoc2fDwE2om1KAyQGg24duewnhZhUcQVdZPdUUhCnhred3TgXRuSV6tpkUKTttZsikN3nG8M2odcTfXHUEf",
+      "rpc getTransaction 5NWQoR9FAFgBGENJiox1DZJPB3fT2XYV76rssDcEEcet2SyjawaxhzkLhsRiF7YFVR6DADXqc6YhFkxzgWnfN2Fk",
+      "rpc getTransaction 5Pz1xAFDdNfAD492uw6v45rhJV6t2uWMHS7ViXsUCNwK6AcX1S57KLHPvrLK4fAMCfChn1hXRZtvph9Qrjg5m55Q",
+      "rpc getTransaction 5Rf8gy5CWe2b6bqtg3QW5gtd8gB16FcKGww7qUyGrG7rXXcPGstowRKDEnWKGxqyR5QcPoJHRQt5BFEqctVbRCNY",
+      "rpc getTransaction 5YKMX7CkfDTjyP1tsRzf8DUMrhtfazdLuP82NMAP5eXEgu9tfTJcbTJiRFkts9MYm4mWPoj5qVxUTArbBaMsq5zq",
+      "rpc getTransaction 5don8NaonQNP1N2KtvNL2RekNQPDHJW5WoJ73YYv4XqgR4EMndiAJCtCTJ8FJvvDKwDLmGtYCTQsHeTJhSPhni8j",
+      "rpc getTransaction 5iDbZLxYE6Y5Mg69PvR6iH6mBjsyWPt6M4Q2gQEd5U3uHNUG2qNEnaAtCwfLpmuegLKb4bwSfUQUKU7M9YQArZUJ",
+      "rpc getTransaction 5j1PuSjeH8nCtS1UyjKe5Ey6AAeWXUfPkNGuvwuTdUU2iUzx9MqmCtarXEfHpJqymY1PEigFKcf7ULvVABKZZVSk",
+      "rpc getTransaction 5mBSG52HxFV93CKpXAumKLgXKps9ABr3uaopdRU3859jBfnYKqZ2eTiNmveuP7dadKK97PkPM6c2bAudHQUeTrYZ",
+      "rpc getTransaction 6EfNxv4ujH2AcyNL5jurc7DD3UDosKoyNBKybtFcfQBuCKnS6Sn2Y3vcVkbxkZH2qXPYjisq3p6HbzakCGfEpns",
+      "rpc getTransaction 9rkjnuqwdZsuZLESCB9xZQtwv44FS1UkojwnTy5xzQeZH7BN87QHb8PvdHV2UVoVg8aMXmEpmsiCMtiGYdUanYL",
+      "rpc getTransaction FGUxJVJssd4BMVm5S9Ywc55614FPynC6wQ2t6pArFZJmwUQtGa3fDuYJyU8GRysGU36Kfzgo1GXAiYER1qcgXRH",
+      "rpc getTransaction GLL2VWZq3Lufz3Mm1NuzrTgqnxhYgqVgNEqVbiihTAzTHEHRYy9Zxf1oPCK2h1TBANi1VK1rqKfVCcJHLDARqy6",
+      "rpc getTransaction PtR2tqc3DpchM8YyHgyuSGYSqZ4yDm8BfqupswuzjUCeepA81zoJ7fP6GwaW6dY7xhXSNAKytqR6ppZ4ZCmc6HV",
+      "rpc getTransaction TM872Lmm8KtKTUhfuvTiPHnyS5M5YuigwDxEcasZbsTCfZjyoTP3J3nScfkqQJW9dPcQLqyoaEcK6odE8WZG1BL",
+      "rpc getTransaction TnZa5QCDPYAzpaFi9mZDycfroSTLtAhPPernGD5JFqv728mtWc6YwfkaPogbrmt5ks52Y5WhUAxtNBho3cRXhJ2",
+      "rpc getTransaction c8gUx2dMnqp7HH6qb8PgtEkahoxWErsEAq32sMQmiyvSgzhVz88KVi3zBmC9BUTPdb9BKntnGHESRt6U61qtFQa",
+      "rpc getTransaction cHwMSAFNALauizSiqJTD6rB3VbHdPFbvyHJoZXHksh1sxMsd8ZPahbJLr3UFQYaFgxp2f2oxF3v3y5Fit4rkE2K",
+      "rpc getTransaction jq4wSByKoRmSewYm3epYDdzrGRG4rzEKmVtLY5M6MTuUUW6igfv7Su1R3Jt83vQeFMDw4DQvUcnjMq3HGdio3tq"
+    ]
+  },
+  "teacher_trace_fixture_export": {
+    "investigations": 115,
+    "wallets": 5
+  },
+  "tests": {
+    "original": 107,
+    "new": 29,
+    "total": 136,
+    "command": "node --test test/",
+    "status": "passed",
+    "detailed_count_command": "node test/index.js",
+    "passed": 136,
+    "failed": 0
+  },
+  "needs_coordinator_decision": [
+    "SNDK evidence conflict: verified scaled.json has raw onchain 798.8667056895845 vs coin 98.98 (multiplier 8.000000551067803); the raw response fixture instead has onchain 102.967609123654 vs coin 102.19, already approximately equal before scaling. Conversion follows the requested raw-unit rule; do not generalize that rule to the conflicting snapshot without resolving upstream units.",
+    "Conservative counter-leg policy requires a signed successful transaction and exactly two opposing economic changes; ambiguous native/wSOL residuals and extra legs are refused. Historical points must lie within the requested \u00b13600-second window. Confidence 0.9, or 0.8 for fixture-only stablecoin assumptions.",
+    "Quote consistency tolerance is \u00b13% for point evidence; ranges must contain the quote; refusals remain could_not_determine. CSV timestamps without timezone are UTC; CSV transaction time must be within 60 seconds of blockTime. A transaction-only request uses its unique signer as wallet.",
+    "Held-out recordings lack usable counter-leg truth and most mint account reads. V2 refuses 67/68 estimates with unverified scaling; acquire the 129 missing keys before interpreting v2 accuracy or coverage."
+  ],
+  "scaled_verified_snapshots": [
+    {
+      "symbol": "NFLXx",
+      "multiplier": 10.0,
+      "ui_price_usd": 59.041282020253405,
+      "coin_price_usd": 59.53,
+      "error_percent": 0.820960826048367
+    },
+    {
+      "symbol": "SNDK",
+      "multiplier": 8.000000551067803,
+      "ui_price_usd": 99.85833133260915,
+      "coin_price_usd": 98.98,
+      "error_percent": 0.8873826354911518
+    },
+    {
+      "symbol": "TQQQx",
+      "multiplier": 2.0116905979372675,
+      "ui_price_usd": 49.92218115101908,
+      "coin_price_usd": 49.03,
+      "error_percent": 1.8196637793576942
+    }
+  ]
+}

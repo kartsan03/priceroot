@@ -1,0 +1,41 @@
+{
+  "input": "16 ticker-only CSV rows (date, ticker, amount), recorded 2026-12-04",
+  "arms": [
+    {
+      "arm": "first search hit",
+      "rows": 16,
+      "right": 8,
+      "wrong": 8,
+      "refused": 0,
+      "coingecko_urls_per_row": null,
+      "model_cost_usd": null
+    },
+    {
+      "arm": "model, before the row match",
+      "rows": 16,
+      "right": 0,
+      "wrong": 2,
+      "refused": 14,
+      "coingecko_urls_per_row": null,
+      "model_cost_usd": 0.03126
+    },
+    {
+      "arm": "rules",
+      "rows": 16,
+      "right": 11,
+      "wrong": 0,
+      "refused": 5,
+      "coingecko_urls_per_row": 10.6,
+      "model_cost_usd": null
+    },
+    {
+      "arm": "model",
+      "rows": 16,
+      "right": 11,
+      "wrong": 0,
+      "refused": 5,
+      "coingecko_urls_per_row": 11.1,
+      "model_cost_usd": 0.06823
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "mint": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+  "time": "2026-12-04T17:00:00.000Z",
+  "verdict": "inconsistent",
+  "quoted_price_usd": 829,
+  "ratio": 7.997454877417095,
+  "quote_source": {
+    "kind": "scaled_unit",
+    "multiplier": 8.000000551067803,
+    "per_ui_price_usd": 103.65797778251907,
+    "ratio": 7.997454877417095
+  },
+  "explanation": "scaled_unit",
+  "tier": {
+    "mint": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+    "time": "2026-12-04T17:00:00.000Z",
+    "confidence": 0.9898870637108633,
+    "tier": "nearest_trades",
+    "result_type": "point",
+    "price_usd": 103.65797778251907,
+    "reason": "Priced at $103.65797778251907: median of 5 trades within 3 s (pools 4vRC6Qne8HPUN98mJr88vRkRD9N4cadyrGtPwVU3CV86, GtkaFi36z97QBsPRV8956u5XT8K65XwWEqLKcZxhuGrC, CoinGecko trades/range), own transaction excluded. Scaled_amount multiplier 8.000000551067803; price per UI unit. 4vRC6Qne8HPUN98mJr88vRkRD9N4cadyrGtPwVU3CV86: per raw unit, divided by multiplier; GtkaFi36z97QBsPRV8956u5XT8K65XwWEqLKcZxhuGrC: per raw unit, divided by multiplier; HsE6AfxKJQgWMdK1Z23u1xgZhstxXjMVnm5gVaGJ2J7: per UI unit, kept; F78pCVjotVxmMECeubikwFrH3myUjw4zyW59h7dTLQDv: per raw unit, divided by multiplier.",
+    "details": {
+      "count": 5,
+      "max_offset_seconds": 3,
+      "spread": 1.0005646814456828,
+      "half_width_seconds": 60,
+      "pools": [
+        "4vRC6Qne8HPUN98mJr88vRkRD9N4cadyrGtPwVU3CV86",
+        "GtkaFi36z97QBsPRV8956u5XT8K65XwWEqLKcZxhuGrC"
+      ],
+      "dropped_pools": [],
+      "sampled": false,
+      "checks": [
+        {
+          "half_width_seconds": 60,
+          "failed_checks": [],
+          "count": 5
+        }
+      ],
+      "multiplier": 8.000000551067803,
+      "price_unit": "UI",
+      "pool_units": [
+        {
+          "pool": "4vRC6Qne8HPUN98mJr88vRkRD9N4cadyrGtPwVU3CV86",
+          "median_usd": 829.3798501719697,
+          "unit": "raw",
+          "divisor": 8.000000551067803
+        },
+        {
+          "pool": "GtkaFi36z97QBsPRV8956u5XT8K65XwWEqLKcZxhuGrC",
+          "median_usd": 828.412610455907,
+          "unit": "raw",
+          "divisor": 8.000000551067803
+        },
+        {
+          "pool": "HsE6AfxKJQgWMdK1Z23u1xgZhstxXjMVnm5gVaGJ2J7",
+          "median_usd": 103.9462111397535,
+          "unit": "UI",
+          "divisor": 1
+        },
+        {
+          "pool": "F78pCVjotVxmMECeubikwFrH3myUjw4zyW59h7dTLQDv",
+          "median_usd": 829.6889715057421,
+          "unit": "raw",
+          "divisor": 8.000000551067803
+        }
+      ],
+      "anchor": {
+        "coin_id": "sandisk-backpack-securities",
+        "price_usd": 103.51491712917566,
+        "point_time": 1796403600
+      }
+    },
+    "context": [
+      "scaled_amount",
+      "pool_list_incomplete"
+    ],
+    "evidence": [
+      {
+        "url": "https://solscan.io/token/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+        "fetched_at": "2026-12-04T17:05:27.293Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/info",
+        "fetched_at": "2026-12-04T17:05:27.775Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=1",
+        "fetched_at": "2026-12-04T17:05:28.153Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=2",
+        "fetched_at": "2026-12-04T17:05:28.500Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=3",
+        "fetched_at": "2026-12-04T17:05:29.035Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=4",
+        "fetched_at": "2026-12-04T17:05:29.371Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=5",
+        "fetched_at": "2026-12-04T17:05:29.790Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=6",
+        "fetched_at": "2026-12-04T17:05:30.291Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=7",
+        "fetched_at": "2026-12-04T17:05:30.659Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=8",
+        "fetched_at": "2026-12-04T17:05:31.059Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=9",
+        "fetched_at": "2026-12-04T17:05:31.533Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=10",
+        "fetched_at": "2026-12-04T17:05:31.868Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/trades/range?from=2026-12-04T16%3A59&per_page=300&to=2026-12-04T17%3A02",
+        "fetched_at": "2026-12-04T17:05:33.349Z"
+      },
+      {
+        "url": "https://pro-api.coingecko.com/api/v3/coins/sandisk-backpack-securities/market_chart/range?from=1796400000&to=1796407200&vs_currency=usd",
+        "fetched_at": "2026-12-04T17:14:59Z"
+      }
+    ],
+    "evidence_urls": [
+      "https://solscan.io/token/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/info",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=1",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=2",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=3",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=4",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=5",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=6",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=7",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=8",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=9",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/pools?page=10",
+      "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH/trades/range?from=2026-12-04T16%3A59&per_page=300&to=2026-12-04T17%3A02",
+      "https://pro-api.coingecko.com/api/v3/coins/sandisk-backpack-securities/market_chart/range?from=1796400000&to=1796407200&vs_currency=usd"
+    ],
+    "narration": "Priced at $103.65797778251907: median of 5 trades within 3 s (pools 4vRC6Qne8HPUN98mJr88vRkRD9N4cadyrGtPwVU3CV86, GtkaFi36z97QBsPRV8956u5XT8K65XwWEqLKcZxhuGrC, CoinGecko trades/range), own transaction excluded. Scaled_amount multiplier 8.000000551067803; price per UI unit. 4vRC6Qne8HPUN98mJr88vRkRD9N4cadyrGtPwVU3CV86: per raw unit, divided by multiplier; GtkaFi36z97QBsPRV8956u5XT8K65XwWEqLKcZxhuGrC: per raw unit, divided by multiplier; HsE6AfxKJQgWMdK1Z23u1xgZhstxXjMVnm5gVaGJ2J7: per UI unit, kept; F78pCVjotVxmMECeubikwFrH3myUjw4zyW59h7dTLQDv: per raw unit, divided by multiplier."
+  }
+}

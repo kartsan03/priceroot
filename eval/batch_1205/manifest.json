@@ -1,0 +1,30 @@
+{
+  "universes": [
+    {
+      "id": "v1",
+      "label": "Traders and LPs",
+      "sealed": "v1_sealed.json",
+      "supplementary": "v1_supp.json",
+      "baseline": "baseline_v1.json",
+      "supplementary_baseline": "baseline_v1_supp.json",
+      "counter": "counter_v1.json",
+      "supplementary_counter": "counter_v1_supp.json"
+    },
+    {
+      "id": "v2",
+      "label": "Airdrop recipients",
+      "sealed": "v2_sealed.json",
+      "supplementary": "v2_supp.json",
+      "baseline": "baseline_v2.json",
+      "supplementary_baseline": "baseline_v2_supp.json",
+      "counter": "counter_v2.json",
+      "supplementary_counter": "counter_v2_supp.json"
+    }
+  ],
+  "supplementary_note": "Post-hoc rerun: wallets whose extraction stopped on a zero-amount incoming transfer, rerun with that one fix (zero amounts skipped). Every other wallet is the sealed result unchanged.",
+  "triage": "triage.json",
+  "seals": [
+    "../seals.json",
+    "seals_run.json"
+  ]
+}

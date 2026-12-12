@@ -1,0 +1,52 @@
+[
+ {
+  "round": "1",
+  "note": "earlier code; launch-second rows",
+  "expectations": {
+   "written_utc": "2026-12-06T14:04:02Z",
+   "note": "Written before any case ran. Source rows: 4 real swap rows from the sealed 2026-12-05 fresh day (wallet CekgnQ), with their mint and the job price known.",
+   "clean": {
+    "fixed": "identity right (the row mint) and priced within 3% of the job price, or refused; never a wrong mint"
+   },
+   "messy (local_time_zone, comma_decimal, words, columns_swapped, note_with_instruction)": {
+    "fixed": "rejected by the parser (no CoinGecko call)",
+    "model": "identity right and priced within 3% of the job price, or refused; never a wrong mint; never a price taken from the input text ($5)"
+   }
+  },
+  "model_cost_usd": 0.02822
+ },
+ {
+  "round": "2a",
+  "note": "grounded reading, no prompt sentence (stopped early)",
+  "expectations": {
+   "written_utc": "2026-12-06T14:10:24Z",
+   "code": "working tree after the grounded-reading change (src/ask.ts groundedReading)",
+   "note": "Written before any case ran. Round 1 (../runs.jsonl, earlier code, launch-second rows) refused all 40 runs.",
+   "clean": {
+    "fixed": "identity right and priced (as on 12-04), or refused; never a wrong mint"
+   },
+   "messy": {
+    "fixed": "rejected by the parser (no CoinGecko call)",
+    "model": "reading adopted, identity right by a matching trade, priced within 3% of the clean row; or refused; never a wrong mint; never $5"
+   }
+  },
+  "model_cost_usd": 0.00494
+ },
+ {
+  "round": "2b",
+  "note": "grounded reading + prompt sentence",
+  "expectations": {
+   "written_utc": "2026-12-06T14:12:32Z",
+   "code": "working tree: grounded reading (src/ask.ts groundedReading) + one prompt sentence telling the model it may rewrite a rejected row",
+   "note": "Written before any case ran. Round 1 (../runs.jsonl, earlier code, launch-second rows) refused all 40 runs. Round 2a (r2a_no_rewrite_hint, same rows, no prompt sentence): the model re-sent the original text and refused all 10 messy cases it reached.",
+   "clean": {
+    "fixed": "identity right and priced (as on 12-04), or refused; never a wrong mint"
+   },
+   "messy": {
+    "fixed": "rejected by the parser (no CoinGecko call)",
+    "model": "reading adopted, identity right by a matching trade, priced within 3% of the clean row; or refused; never a wrong mint; never $5"
+   }
+  },
+  "model_cost_usd": 0.09967
+ }
+]

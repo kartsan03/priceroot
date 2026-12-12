@@ -1,0 +1,346 @@
+{
+  "baseline": "naive token hour close",
+  "held_out_rows_of": "v1_sealed.json",
+  "arms": {
+    "naive": {
+      "n": 390,
+      "priced": 303,
+      "refused": 87,
+      "range_only": 0,
+      "own_fill": {
+        "n": 303,
+        "p50": 17.379598970005805,
+        "p90": 130.90951200910064,
+        "evaluated": 303,
+        "false_prices": 144,
+        "false_price_rate": 0.4752475247524752
+      },
+      "market": {
+        "n": 183,
+        "p50": 27.040949721693664,
+        "p90": 121.15908175782147,
+        "evaluated": 183,
+        "false_prices": 102,
+        "false_price_rate": 0.5573770491803278
+      },
+      "refusal_rate": 0.2230769230769231,
+      "coingecko_calls_per_row": 1,
+      "non_launch": {
+        "n": 299,
+        "priced": 213,
+        "refused": 86,
+        "range_only": 0,
+        "own_fill": {
+          "n": 213,
+          "p50": 8.389149384298822,
+          "p90": 61.2465075906364,
+          "evaluated": 213,
+          "false_prices": 68,
+          "false_price_rate": 0.3192488262910798
+        },
+        "market": {
+          "n": 106,
+          "p50": 11.713947077461661,
+          "p90": 56.48108627948811,
+          "evaluated": 106,
+          "false_prices": 36,
+          "false_price_rate": 0.33962264150943394
+        },
+        "refusal_rate": 0.28762541806020064,
+        "coingecko_calls_per_row": 1
+      },
+      "per_cause": {
+        "launch_window": {
+          "n": 91,
+          "priced": 90,
+          "refused": 1,
+          "range_only": 0,
+          "own_fill": {
+            "n": 90,
+            "p50": 85.63761360960514,
+            "p90": 8077.2354127416165,
+            "evaluated": 90,
+            "false_prices": 76,
+            "false_price_rate": 0.8444444444444444
+          },
+          "market": {
+            "n": 77,
+            "p50": 97.30905187552345,
+            "p90": 787.4462117959274,
+            "evaluated": 77,
+            "false_prices": 66,
+            "false_price_rate": 0.8571428571428571
+          },
+          "refusal_rate": 0.01098901098901099,
+          "coingecko_calls_per_row": 1
+        },
+        "normal": {
+          "n": 224,
+          "priced": 163,
+          "refused": 61,
+          "range_only": 0,
+          "own_fill": {
+            "n": 163,
+            "p50": 11.936603241423715,
+            "p90": 82.55501373692799,
+            "evaluated": 163,
+            "false_prices": 65,
+            "false_price_rate": 0.3987730061349693
+          },
+          "market": {
+            "n": 73,
+            "p50": 17.87917009056986,
+            "p90": 68.25542756524271,
+            "evaluated": 73,
+            "false_prices": 35,
+            "false_price_rate": 0.4794520547945205
+          },
+          "refusal_rate": 0.27232142857142855,
+          "coingecko_calls_per_row": 1
+        },
+        "pool_not_in_index": {
+          "n": 54,
+          "priced": 50,
+          "refused": 4,
+          "range_only": 0,
+          "own_fill": {
+            "n": 50,
+            "p50": 2.8602498245165195,
+            "p90": 13.964735868559185,
+            "evaluated": 50,
+            "false_prices": 3,
+            "false_price_rate": 0.06
+          },
+          "market": {
+            "n": 33,
+            "p50": 4.604117504133143,
+            "p90": 15.03693190514397,
+            "evaluated": 33,
+            "false_prices": 1,
+            "false_price_rate": 0.030303030303030304
+          },
+          "refusal_rate": 0.07407407407407407,
+          "coingecko_calls_per_row": 1
+        },
+        "suspect_pool": {
+          "n": 2,
+          "priced": 0,
+          "refused": 2,
+          "range_only": 0,
+          "own_fill": {
+            "n": 0,
+            "p50": null,
+            "p90": null,
+            "evaluated": 0,
+            "false_prices": 0,
+            "false_price_rate": null
+          },
+          "market": {
+            "n": 0,
+            "p50": null,
+            "p90": null,
+            "evaluated": 0,
+            "false_prices": 0,
+            "false_price_rate": null
+          },
+          "refusal_rate": 1,
+          "coingecko_calls_per_row": 1
+        },
+        "thin_evidence": {
+          "n": 19,
+          "priced": 0,
+          "refused": 19,
+          "range_only": 0,
+          "own_fill": {
+            "n": 0,
+            "p50": null,
+            "p90": null,
+            "evaluated": 0,
+            "false_prices": 0,
+            "false_price_rate": null
+          },
+          "market": {
+            "n": 0,
+            "p50": null,
+            "p90": null,
+            "evaluated": 0,
+            "false_prices": 0,
+            "false_price_rate": null
+          },
+          "refusal_rate": 1,
+          "coingecko_calls_per_row": 1
+        }
+      }
+    },
+    "agent": {
+      "n": 390,
+      "priced": 270,
+      "refused": 112,
+      "range_only": 8,
+      "own_fill": {
+        "n": 270,
+        "p50": 1.2759659476485177,
+        "p90": 9.18418264641594,
+        "evaluated": 270,
+        "false_prices": 11,
+        "false_price_rate": 0.040740740740740744
+      },
+      "market": {
+        "n": 135,
+        "p50": 1.484062319291771,
+        "p90": 7.7521030879915065,
+        "evaluated": 135,
+        "false_prices": 1,
+        "false_price_rate": 0.007407407407407408
+      },
+      "refusal_rate": 0.28717948717948716,
+      "coingecko_calls_per_row": null,
+      "non_launch": {
+        "n": 299,
+        "priced": 270,
+        "refused": 21,
+        "range_only": 8,
+        "own_fill": {
+          "n": 270,
+          "p50": 1.2759659476485177,
+          "p90": 9.18418264641594,
+          "evaluated": 270,
+          "false_prices": 11,
+          "false_price_rate": 0.040740740740740744
+        },
+        "market": {
+          "n": 135,
+          "p50": 1.484062319291771,
+          "p90": 7.7521030879915065,
+          "evaluated": 135,
+          "false_prices": 1,
+          "false_price_rate": 0.007407407407407408
+        },
+        "refusal_rate": 0.07023411371237458,
+        "coingecko_calls_per_row": null
+      },
+      "per_cause": {
+        "launch_window": {
+          "n": 91,
+          "priced": 0,
+          "refused": 91,
+          "range_only": 0,
+          "own_fill": {
+            "n": 0,
+            "p50": null,
+            "p90": null,
+            "evaluated": 0,
+            "false_prices": 0,
+            "false_price_rate": null
+          },
+          "market": {
+            "n": 0,
+            "p50": null,
+            "p90": null,
+            "evaluated": 0,
+            "false_prices": 0,
+            "false_price_rate": null
+          },
+          "refusal_rate": 1,
+          "coingecko_calls_per_row": null
+        },
+        "normal": {
+          "n": 224,
+          "priced": 216,
+          "refused": 0,
+          "range_only": 8,
+          "own_fill": {
+            "n": 216,
+            "p50": 1.3463442622222708,
+            "p90": 10.213343634278328,
+            "evaluated": 216,
+            "false_prices": 11,
+            "false_price_rate": 0.05092592592592592
+          },
+          "market": {
+            "n": 99,
+            "p50": 1.6366962265610134,
+            "p90": 8.509075445770163,
+            "evaluated": 99,
+            "false_prices": 1,
+            "false_price_rate": 0.010101010101010102
+          },
+          "refusal_rate": 0,
+          "coingecko_calls_per_row": null
+        },
+        "pool_not_in_index": {
+          "n": 54,
+          "priced": 54,
+          "refused": 0,
+          "range_only": 0,
+          "own_fill": {
+            "n": 54,
+            "p50": 0.764491428920702,
+            "p90": 3.8599692936606442,
+            "evaluated": 54,
+            "false_prices": 0,
+            "false_price_rate": 0
+          },
+          "market": {
+            "n": 36,
+            "p50": 0.9005200190883853,
+            "p90": 3.001782816521441,
+            "evaluated": 36,
+            "false_prices": 0,
+            "false_price_rate": 0
+          },
+          "refusal_rate": 0,
+          "coingecko_calls_per_row": null
+        },
+        "suspect_pool": {
+          "n": 2,
+          "priced": 0,
+          "refused": 2,
+          "range_only": 0,
+          "own_fill": {
+            "n": 0,
+            "p50": null,
+            "p90": null,
+            "evaluated": 0,
+            "false_prices": 0,
+            "false_price_rate": null
+          },
+          "market": {
+            "n": 0,
+            "p50": null,
+            "p90": null,
+            "evaluated": 0,
+            "false_prices": 0,
+            "false_price_rate": null
+          },
+          "refusal_rate": 1,
+          "coingecko_calls_per_row": null
+        },
+        "thin_evidence": {
+          "n": 19,
+          "priced": 0,
+          "refused": 19,
+          "range_only": 0,
+          "own_fill": {
+            "n": 0,
+            "p50": null,
+            "p90": null,
+            "evaluated": 0,
+            "false_prices": 0,
+            "false_price_rate": null
+          },
+          "market": {
+            "n": 0,
+            "p50": null,
+            "p90": null,
+            "evaluated": 0,
+            "false_prices": 0,
+            "false_price_rate": null
+          },
+          "refusal_rate": 1,
+          "coingecko_calls_per_row": null
+        }
+      }
+    }
+  }
+}

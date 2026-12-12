@@ -1,0 +1,60 @@
+{
+  "truth": "own fill from onchain balance changes (RPC), counter asset priced by CoinGecko coin history at block time",
+  "held_out_rows_of": "v2_sealed.json",
+  "rows": 206,
+  "rows_with_truth": 182,
+  "arms": {
+    "naive": {
+      "all": {
+        "rows": 206,
+        "n": 139,
+        "p50": 14.057353312065569,
+        "p90": 56.497421077146036,
+        "false_prices": 65,
+        "false_price_rate": 0.4676258992805755
+      },
+      "non_launch": {
+        "rows": 186,
+        "n": 125,
+        "p50": 11.843495561219875,
+        "p90": 50.600365556994745,
+        "false_prices": 52,
+        "false_price_rate": 0.416
+      },
+      "normal": {
+        "rows": 149,
+        "n": 101,
+        "p50": 14.063949517401774,
+        "p90": 52.922078040835395,
+        "false_prices": 47,
+        "false_price_rate": 0.46534653465346537
+      }
+    },
+    "agent": {
+      "all": {
+        "rows": 206,
+        "n": 165,
+        "p50": 3.7995938062665213,
+        "p90": 9.192586627933265,
+        "false_prices": 8,
+        "false_price_rate": 0.048484848484848485
+      },
+      "non_launch": {
+        "rows": 186,
+        "n": 165,
+        "p50": 3.7995938062665213,
+        "p90": 9.192586627933265,
+        "false_prices": 8,
+        "false_price_rate": 0.048484848484848485
+      },
+      "normal": {
+        "rows": 149,
+        "n": 141,
+        "p50": 3.7526942466334146,
+        "p90": 10.2509500240356,
+        "false_prices": 8,
+        "false_price_rate": 0.05673758865248227
+      }
+    }
+  }
+}

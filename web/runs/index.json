@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ghmx",
+    "label": "GhMx · live LLM",
+    "wallet": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+    "window": {
+      "from": "2026-11-20",
+      "to": "2026-12-04"
+    },
+    "planner": "llm",
+    "counts": {
+      "priced": 3,
+      "exact_trade": 2,
+      "nearest_trades": 1,
+      "candle_range": 0,
+      "could_not_determine": 2,
+      "review": 4
+    },
+    "discovered": 15,
+    "investigated": 5
+  }
+]

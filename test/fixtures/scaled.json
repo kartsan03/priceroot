@@ -1,0 +1,44 @@
+[
+ {
+  "symbol": "NFLXx",
+  "mint": "XsEH7wWfJJu2ZT3UCFeVfALnVA6CP5ur7Ee11KmzVpL",
+  "multiplier": "1",
+  "new_multiplier": "10",
+  "onchain_token_price_usd": 590.412820202534,
+  "coin_price_usd": 59.53,
+  "coin_id": "netflix-xstock",
+  "coin_over_onchain": 0.10082775638167706,
+  "status": [
+   200,
+   200
+  ]
+ },
+ {
+  "symbol": "SNDK",
+  "mint": "SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH",
+  "multiplier": "8.000000551067803",
+  "new_multiplier": "8.000000551067803",
+  "onchain_token_price_usd": 798.8667056895845,
+  "coin_price_usd": 98.98,
+  "coin_id": "sandisk-backpack-securities",
+  "coin_over_onchain": 0.12390051969253134,
+  "status": [
+   200,
+   200
+  ]
+ },
+ {
+  "symbol": "TQQQx",
+  "mint": "XsjQP3iMAaQ3kQScQKthQpx9ALRbjKAjQtHg6TFomoc",
+  "multiplier": "2.008976295242212",
+  "new_multiplier": "2.0116905979372675",
+  "onchain_token_price_usd": 100.42798245002616,
+  "coin_price_usd": 49.03,
+  "coin_id": "tqqq-xstock",
+  "coin_over_onchain": 0.48821054455014823,
+  "status": [
+   200,
+   200
+  ]
+ }
+]

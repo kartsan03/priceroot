@@ -1,0 +1,19 @@
+{
+  "day": "2026-12-10",
+  "original_paired_n": 0,
+  "heldout_n": 940,
+  "unique_recorded_requests": 845,
+  "paired_n": 443,
+  "paired_wallets": 31,
+  "paired_mints": 75,
+  "paired_transactions": 403,
+  "largest_wallet": 30,
+  "paired_sha256": "9ac667ecce5efd71c1cbd19ded51138f019810934cfaf3f75e7711c9b1fd3d52",
+  "summary_sha256": "374abc217537219dc7a13f015efc99dfa15f146bd046533d0fb541dfa1e175bd",
+  "recording_index_sha256": "98b47c42e52cb03384cf22906b875900a5794a185aeb2121e242700333d0bbe9",
+  "paired_agent_p50": 0.29355326262285536,
+  "agent_over20": 2,
+  "paired_naive_p50": 5.983445401005727,
+  "naive_over20": 128,
+  "method": "Replayed 940 saved hourly-close responses after the original report exceeded the JSON string size limit. No new prices or wallet runs. The sealed summary covers the agent results only."
+}

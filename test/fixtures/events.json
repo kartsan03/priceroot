@@ -1,0 +1,285 @@
+[
+  {
+    "name": "event_1",
+    "wallet": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+    "event": {
+      "id": "swap:solana_476818677_4EbEKsSm2pxvPdKosfXd4Xz829o4Us5eCbX5fUQWqDp8XoMaKp3ZzyF4HXuK58EQP1fwiv83X1oBbBgaeBhZm6oD_610_1796268200:from",
+      "kind": "swap",
+      "time": "2026-12-03T03:23:18Z",
+      "mint": "8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump",
+      "symbol": "8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump",
+      "amount": "1948045.513358",
+      "counterparty": "2SSwo5q9VG6d22AqSzWKrinifF62BfQQmUYoFGzLHm9Q",
+      "tx_hash": "4EbEKsSm2pxvPdKosfXd4Xz829o4Us5eCbX5fUQWqDp8XoMaKp3ZzyF4HXuK58EQP1fwiv83X1oBbBgaeBhZm6oD"
+    },
+    "wallet_trades": [
+      {
+        "id": "solana_476818677_4EbEKsSm2pxvPdKosfXd4Xz829o4Us5eCbX5fUQWqDp8XoMaKp3ZzyF4HXuK58EQP1fwiv83X1oBbBgaeBhZm6oD_610_1796268200",
+        "type": "trade",
+        "attributes": {
+          "pool_address": "2SSwo5q9VG6d22AqSzWKrinifF62BfQQmUYoFGzLHm9Q",
+          "pool_dex": "pump-fun",
+          "block_number": 476818677,
+          "block_timestamp": "2026-12-03T03:23:18Z",
+          "tx_hash": "4EbEKsSm2pxvPdKosfXd4Xz829o4Us5eCbX5fUQWqDp8XoMaKp3ZzyF4HXuK58EQP1fwiv83X1oBbBgaeBhZm6oD",
+          "tx_from_address": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+          "kind": "buy",
+          "from_token_address": "8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump",
+          "to_token_address": "7A1mFLK8Xz4Q7kYLPEPwEUbzFApRSf8fS997H9Fjpump",
+          "from_token_amount": "1948045.513358",
+          "to_token_amount": "36989754.181212",
+          "price_from_in_usd": "0.00008987696742471302431663949350363103706856262100491816709964954",
+          "price_to_in_usd": "0.00000473332215964995519248642336806170850329150217697695152229214424",
+          "price_from_in_currency_token": "0.00000126339726894343",
+          "price_to_in_currency_token": "0.0000000665361377990471",
+          "volume_in_usd": "175.08442314593532667073671926369802964324999847869580467041721409118855532",
+          "is_anomalous": false
+        },
+        "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue/trades?from=2026-11-04T00%3A00&per_page=300&to=2026-12-04T00%3A00",
+        "source_fetched_at": "2026-12-04T13:46:32Z"
+      },
+      {
+        "id": "solana_476818677_4EbEKsSm2pxvPdKosfXd4Xz829o4Us5eCbX5fUQWqDp8XoMaKp3ZzyF4HXuK58EQP1fwiv83X1oBbBgaeBhZm6oD_66_1796268200",
+        "type": "trade",
+        "attributes": {
+          "pool_address": "58RSWhvep69XtBnz52P3f4xTpAE8Ev5qn6cLUusfLbQD",
+          "pool_dex": "pumpswap",
+          "block_number": 476818677,
+          "block_timestamp": "2026-12-03T03:23:18Z",
+          "tx_hash": "4EbEKsSm2pxvPdKosfXd4Xz829o4Us5eCbX5fUQWqDp8XoMaKp3ZzyF4HXuK58EQP1fwiv83X1oBbBgaeBhZm6oD",
+          "tx_from_address": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+          "kind": "buy",
+          "from_token_address": "So11111111111111111111111111111111111111112",
+          "to_token_address": "8g7BgshVGoSQzrXRkX83K4WBYr22FhPUttETF6RJpump",
+          "from_token_amount": "2.509331217",
+          "to_token_amount": "1953889.649899",
+          "price_from_in_usd": "71.139118022533389078565601461503153797968083478",
+          "price_to_in_usd": "0.00009136217575696657849034873522734809934043773667925623504465306",
+          "price_from_in_currency_token": "1.0",
+          "price_to_in_currency_token": "0.00000128427478856327",
+          "volume_in_usd": "178.511609603790342639651529329730687569193423041007332726",
+          "is_anomalous": false
+        },
+        "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue/trades?from=2026-11-04T00%3A00&per_page=300&to=2026-12-04T00%3A00",
+        "source_fetched_at": "2026-12-04T13:46:32Z"
+      }
+    ],
+    "expected_tier": "exact_trade",
+    "expected_cause": null,
+    "expected_context": [],
+    "expected_category": "unknown"
+  },
+  {
+    "name": "event_2",
+    "wallet": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+    "event": {
+      "id": "receipt:solana_474618254_2uPSF8zGMn9pWLvB2XTDA1enteREdxw2wSb17NAANZHSu6Fkf2REU9h3pepqv6zyXr5ZuEvLeim7LiGDGLAU7Rd7_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-11-27T16:32:06Z",
+      "mint": "CLn6y4vGYQeGXWuwf3QUdq77vytto5dwwpnDZZajpump",
+      "symbol": "$CRUSTY",
+      "amount": "17766.18347",
+      "counterparty": "8oaEYZuLSwqKHsi6oLfCaYask4B4kPWYBK2Zmvx6mu1V",
+      "tx_hash": "2uPSF8zGMn9pWLvB2XTDA1enteREdxw2wSb17NAANZHSu6Fkf2REU9h3pepqv6zyXr5ZuEvLeim7LiGDGLAU7Rd7"
+    },
+    "wallet_trades": [],
+    "expected_tier": "nearest_trades",
+    "expected_cause": null,
+    "expected_context": [],
+    "expected_category": "unsolicited_receipt"
+  },
+  {
+    "name": "event_3",
+    "wallet": "55KggoKVUt9QP9AWdQEDKKW7dWqHWrYSKLzTpxyCepSa",
+    "event": {
+      "id": "receipt:solana_465335287_dvticmtShEga8qCRxpdKsqFZxAyFeaYCRB6NF2HSRNypURuQtH8h4JbACWFnmy2emaJzL3AY4Bt9DxghoDzT6WY_2_6_in",
+      "kind": "receipt",
+      "time": "2026-11-04T14:27:35Z",
+      "mint": "C5xph2yL6gMdxmuLGxJBkGpmuDFfyi5fqkBNhvL6pump",
+      "symbol": "BTC",
+      "amount": "1.373998",
+      "counterparty": "7NwjFRHL9Jbf8DDhDRWUGNZFGr9drSzmEDnH7ikRWUKF",
+      "tx_hash": "dvticmtShEga8qCRxpdKsqFZxAyFeaYCRB6NF2HSRNypURuQtH8h4JbACWFnmy2emaJzL3AY4Bt9DxghoDzT6WY"
+    },
+    "wallet_trades": [],
+    "expected_tier": "nearest_trades",
+    "expected_cause": null,
+    "expected_context": [
+      "pool_not_in_index"
+    ],
+    "expected_category": "unsolicited_receipt"
+  },
+  {
+    "name": "event_4",
+    "wallet": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+    "event": {
+      "id": "receipt:solana_471764736_2fDCpMeyaAQiFUQScXurAwpayEgVLegPviHYcGXtjToCVwcRdrtx7L4Nnqk6GQ8zB7oHRUyrvruZGyQ1y58iveov_3_-1_in",
+      "kind": "receipt",
+      "time": "2026-11-20T14:06:38Z",
+      "mint": "6VoGmoGsCP7eraJoXiQ6n3fTeJW4g6tap7cNRBEsXbD1",
+      "symbol": "RNLD",
+      "amount": "111.0",
+      "counterparty": "AxF5dX2UaXjeQ99YzpXSf5cK8YGcRByrjzThoJQLcfXB",
+      "tx_hash": "2fDCpMeyaAQiFUQScXurAwpayEgVLegPviHYcGXtjToCVwcRdrtx7L4Nnqk6GQ8zB7oHRUyrvruZGyQ1y58iveov"
+    },
+    "wallet_trades": [],
+    "expected_tier": "nearest_trades",
+    "expected_cause": null,
+    "expected_context": [
+      "pool_not_in_index"
+    ],
+    "expected_category": "unsolicited_receipt"
+  },
+  {
+    "name": "event_5",
+    "wallet": "55KggoKVUt9QP9AWdQEDKKW7dWqHWrYSKLzTpxyCepSa",
+    "event": {
+      "id": "receipt:solana_468360402_3j2JnUfwoDGwHidsffcwxWjLLeGU4RmuNAAEuSP4bzcEn2VBv5QUULa4t2LWpATaTnRAnBvoRY7mR3wxpe8KorHE_10_-1_in",
+      "kind": "receipt",
+      "time": "2026-11-12T02:37:49Z",
+      "mint": "2NJxgJEM3qmHkx6oh6uk3yoj2fZLwEfgE2go7CBPJUBZ",
+      "symbol": "2NJxgJEM3qmHkx6oh6uk3yoj2fZLwEfgE2go7CBPJUBZ",
+      "amount": "1000.0",
+      "counterparty": null,
+      "tx_hash": "3j2JnUfwoDGwHidsffcwxWjLLeGU4RmuNAAEuSP4bzcEn2VBv5QUULa4t2LWpATaTnRAnBvoRY7mR3wxpe8KorHE"
+    },
+    "wallet_trades": [],
+    "expected_tier": "could_not_determine",
+    "expected_cause": "not_indexed",
+    "expected_context": [],
+    "expected_category": "mint"
+  },
+  {
+    "name": "event_6",
+    "wallet": "55KggoKVUt9QP9AWdQEDKKW7dWqHWrYSKLzTpxyCepSa",
+    "event": {
+      "id": "receipt:solana_476938044_4vXX69g1z3j7ej4df5mBXn7Gh8fSdetc3FrGR8KaAFYz5NRDLBGp6KgTaWgbDLWRCs5VJ1KC9hfLiLRJ8Bf9oewk_3_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-03T10:30:26Z",
+      "mint": "EKMrF1ag2ahvLiMzBLfSk2ehh5ddBGppz6ht8vPWJ5pL",
+      "symbol": "SPCXx",
+      "amount": "1.25725",
+      "counterparty": "CQZtbdAs1uRv6LqMUGvr9CwasEDpaWR96fVnFbDAEyJA",
+      "tx_hash": "4vXX69g1z3j7ej4df5mBXn7Gh8fSdetc3FrGR8KaAFYz5NRDLBGp6KgTaWgbDLWRCs5VJ1KC9hfLiLRJ8Bf9oewk"
+    },
+    "wallet_trades": [],
+    "expected_tier": "could_not_determine",
+    "expected_cause": "thin_evidence",
+    "expected_context": [],
+    "expected_category": "unsolicited_receipt"
+  },
+  {
+    "name": "event_7",
+    "wallet": "55KggoKVUt9QP9AWdQEDKKW7dWqHWrYSKLzTpxyCepSa",
+    "event": {
+      "id": "receipt:solana_477163942_4TXDhA2m5i2BcTop1UBhiyBAgL4FmxZQtMMU9oEqdLA2954M3YebpvXPNfFTppbQGKiJpg13oJSPXLP9ji1C7vCw_4_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-03T23:58:43Z",
+      "mint": "Cw1uy2ggovgDZC4FGmmRCP1iAZ3NcKHeyxfFaWeuqZNd",
+      "symbol": "SharkTank",
+      "amount": "268576.291325",
+      "counterparty": "CPgPrxLxuZnRKfccwWLQcPd1fQYFqvy58CsuBb5Zx6PZ",
+      "tx_hash": "4TXDhA2m5i2BcTop1UBhiyBAgL4FmxZQtMMU9oEqdLA2954M3YebpvXPNfFTppbQGKiJpg13oJSPXLP9ji1C7vCw"
+    },
+    "wallet_trades": [],
+    "expected_tier": "could_not_determine",
+    "expected_cause": "thin_evidence",
+    "expected_context": [],
+    "expected_category": "unsolicited_receipt"
+  },
+  {
+    "name": "event_8",
+    "wallet": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+    "event": {
+      "id": "receipt:solana_470718491_3P6NRjmPxYrsrYxcM5cB7HyqrinqzAT6qYXMGGPg1JqWfM6cKzF2PuRbYHUei7mLiWyN3tVTrAci1HKeSWuqyidU_9_15_in",
+      "kind": "receipt",
+      "time": "2026-11-17T23:31:11Z",
+      "mint": "EEhcChtkWwi5RRwdYT4AR7aKPxM9rie3hVuipZ5KVQLC",
+      "symbol": "CJ",
+      "amount": "35898523.008148572",
+      "counterparty": "ARu4n5mFdZogZAravu7CcizaojWnS6oqka37gdLT5SZn",
+      "tx_hash": "3P6NRjmPxYrsrYxcM5cB7HyqrinqzAT6qYXMGGPg1JqWfM6cKzF2PuRbYHUei7mLiWyN3tVTrAci1HKeSWuqyidU"
+    },
+    "wallet_trades": [],
+    "expected_tier": "could_not_determine",
+    "expected_cause": "thin_evidence",
+    "expected_context": [],
+    "expected_category": "swap"
+  },
+  {
+    "name": "event_9",
+    "wallet": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+    "event": {
+      "id": "receipt:solana_475848387_21hnS3yAYfjNCsTsAQ2cJ3vMdkRvmWq38rUv8xCzLxPayYoJFbSKCM6V1gnV53MqxnC9GJXsvzjJmTGoEvkuinBh_3_0_in",
+      "kind": "receipt",
+      "time": "2026-11-30T17:36:54Z",
+      "mint": "BYxnQR7ZwNo1iFWmTcQyR4BZvDS8m28TfBVBXENspump",
+      "symbol": "INF",
+      "amount": "793100000.0",
+      "counterparty": "GdThafWYqhygEe8PBiRVUA228G1mBYmr6XMdgxJwxJBL",
+      "tx_hash": "21hnS3yAYfjNCsTsAQ2cJ3vMdkRvmWq38rUv8xCzLxPayYoJFbSKCM6V1gnV53MqxnC9GJXsvzjJmTGoEvkuinBh"
+    },
+    "wallet_trades": [],
+    "expected_tier": "could_not_determine",
+    "expected_cause": "launch_window",
+    "expected_context": [],
+    "expected_category": "swap"
+  },
+  {
+    "name": "event_10",
+    "wallet": "579zerMkXu979CjqTytivkRxzhVdiN7sovS7AnMxaDic",
+    "event": {
+      "id": "receipt:solana_477162439_4ZkKDGcjFEp7CxBAJ2o4A8QqNweVRZaYspneq59tHavi57SHBs21ZXoAMojQWTux9ZwW42BN42oCh8bwECWAvf7S_8_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-03T23:53:23Z",
+      "mint": "3KhkfMr2cvxcsedPdptviMJ4AnBuWubrYjdG2zCzMsYK",
+      "symbol": "\u30e4\u30ae",
+      "amount": "88987.767252",
+      "counterparty": "5cMY5fiZyVUy6oH4KLnxu6CZqy5MAxAQUzxN4SAQrrPV",
+      "tx_hash": "4ZkKDGcjFEp7CxBAJ2o4A8QqNweVRZaYspneq59tHavi57SHBs21ZXoAMojQWTux9ZwW42BN42oCh8bwECWAvf7S"
+    },
+    "wallet_trades": [],
+    "expected_tier": "could_not_determine",
+    "expected_cause": "thin_evidence",
+    "expected_context": [],
+    "expected_category": "unsolicited_receipt"
+  },
+  {
+    "name": "event_11",
+    "wallet": "GhMxDMDe3YgkHDLYeCPrJ5CKi1N8kVYtSRpKDViG28ue",
+    "event": {
+      "id": "solana_472698443_2TUUHnxaBv939XZG6cbMZxHyDP491AUtcuZ7y3EDCGSMFjYcqcp4VmRnSr4HF8pPYNX959RHSsUCSwfk557ssrsV_215_1795384440",
+      "kind": "swap",
+      "time": "2026-11-22T21:52:59Z",
+      "mint": "DF7SpmTYrr44c2H3XobdcD3G2NyTyGMhxT2R6T7hpump",
+      "symbol": "DF7SpmTYrr44c2H3XobdcD3G2NyTyGMhxT2R6T7hpump",
+      "amount": "35837243.427706",
+      "counterparty": "8ywzpYwKAW2khHVY3HNYVrMTqP1davV7RSg3VVQMvUjB",
+      "tx_hash": "2TUUHnxaBv939XZG6cbMZxHyDP491AUtcuZ7y3EDCGSMFjYcqcp4VmRnSr4HF8pPYNX959RHSsUCSwfk557ssrsV"
+    },
+    "wallet_trades": [],
+    "expected_tier": "could_not_determine",
+    "expected_cause": "pre_coverage",
+    "expected_context": [],
+    "expected_category": null
+  },
+  {
+    "name": "event_12",
+    "wallet": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+    "event": {
+      "id": "solana_477100687_2LMzBXkeQZLvmszJy5XEy6eESDwGtcKhXHjQvK8EviuMypRu3yUMJnUR8bMTvZG8FGcGsyATAKZLUzHxZ3UPwSL2_30_1796328871",
+      "kind": "swap",
+      "time": "2026-12-03T20:12:33Z",
+      "mint": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+      "symbol": "9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump",
+      "amount": "793100000.0",
+      "counterparty": "8HwEkdUbEBQP5yWGQ42ffhMBC6124bYanp3eZPe7tNmL",
+      "tx_hash": "2LMzBXkeQZLvmszJy5XEy6eESDwGtcKhXHjQvK8EviuMypRu3yUMJnUR8bMTvZG8FGcGsyATAKZLUzHxZ3UPwSL2"
+    },
+    "wallet_trades": [],
+    "expected_tier": "could_not_determine",
+    "expected_cause": "launch_window",
+    "expected_context": [],
+    "expected_category": null
+  }
+]

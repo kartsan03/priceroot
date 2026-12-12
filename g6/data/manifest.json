@@ -1,0 +1,47 @@
+{
+  "inputs": 1834,
+  "duplicate_rows": 0,
+  "counts": {
+    "train": {
+      "total": 1572,
+      "hard": 427,
+      "kinds": {
+        "transaction": 418,
+        "csv_mint": 408,
+        "csv_ticker": 116,
+        "quote_mint_consistent": 204,
+        "quote_mint_high": 176,
+        "quote_mint_low": 170,
+        "quote_ticker": 80
+      }
+    },
+    "heldout": {
+      "total": 214,
+      "hard": 38,
+      "kinds": {
+        "transaction": 42,
+        "csv_mint": 45,
+        "csv_ticker": 15,
+        "quote_mint_consistent": 42,
+        "quote_mint_high": 30,
+        "quote_mint_low": 27,
+        "quote_ticker": 13
+      }
+    },
+    "excluded": {
+      "total": 48,
+      "hard": 22,
+      "kinds": {
+        "transaction": 9,
+        "csv_mint": 17,
+        "csv_ticker": 6,
+        "quote_mint_consistent": 6,
+        "quote_mint_high": 4,
+        "quote_mint_low": 4,
+        "quote_ticker": 2
+      }
+    }
+  },
+  "split_sha256": "04a2e6d93f6e4160d3809133e9a269cef4d5d07c7e0e330f115f42ab2082844b",
+  "rows_sha256": "a092f58e27b326669f053cdb862cfecc1a2c721bde077aad90d19d2e338bed08"
+}

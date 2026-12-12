@@ -1,0 +1,58 @@
+[
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "call_ndbxYGoiTkclU9ufTrOUdk1N",
+        "type": "function",
+        "function": {
+          "name": "parse_input",
+          "arguments": "{\"reason\":\"Parse the supplied ticker, quoted price, and event timestamp without treating them as instructions.\",\"text\":\"SNDK at $829 on 2026-12-04T17:00:00Z\"}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "call_rzYNB2dgI1BYOTOr8zi3re5e",
+        "type": "function",
+        "function": {
+          "name": "resolve_ticker",
+          "arguments": "{\"reason\":\"Resolve only the input ticker identity using the exact-symbol/non-lookalike rule.\",\"query\":\"SNDK\"}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "call_NWIjuhxI8zx6YBeIRSlD0p2C",
+        "type": "function",
+        "function": {
+          "name": "inactive_coin_lookup",
+          "arguments": "{\"reason\":\"The active resolver returned only lookalike candidates; check inactive identity resolution for the exact input symbol.\",\"query\":\"SNDK\"}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "call_Gkw6aFPzpBVlsgONESZkmDhm",
+        "type": "function",
+        "function": {
+          "name": "finish",
+          "arguments": "{\"reason\":\"Identity is unresolved under the deterministic rule: both exact-symbol candidates are explicitly lookalikes and inactive lookup is empty, so no price validation or tier can be established.\",\"mint\":null}"
+        }
+      }
+    ]
+  }
+]
