@@ -29,7 +29,13 @@ The [caller](examples/valuation.ts) runs the MCP handler offline against recorde
 It holds the $829 quote, accepts a $103.66 test quote and sends a date outside coverage for review.
 Only one valuation row reaches the in-memory ledger. No trades are sent.
 
+For a live comparison, run `node examples/valuation.ts --live`. This makes three sequential HTTPS calls to
+the hosted `check_quote` tool for the same historical inputs. No wallet or local key is needed. A failed
+lookup goes to review and sets a nonzero exit code. The live path never substitutes the recording.
+
 The caller checks the receipt digest and the requested mint, time, quote and display unit.
+Before accepting a point, it recomputes the quote-to-price ratio and checks the 3% tolerance.
+Even a newly hashed receipt is rejected if its price contradicts the verdict.
 A range, refusal or timeout leaves the ledger unchanged. A digest detects edits but cannot establish who supplied the data.
 
 ## Connect an agent

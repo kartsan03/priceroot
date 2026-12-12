@@ -388,12 +388,14 @@ function initShell() {
       const result = valuationDecision(request, receipt);
       const messages = {
         hold: 'Hold · Quote conflicts with the market. No row added.',
-        reject: 'Reject · Receipt belongs to a different request.',
+        reject: result.reason === 'different request' ? 'Reject · Receipt belongs to a different request.'
+          : 'Reject · Point evidence conflicts with the verdict.',
         review: result.reason === 'pre_coverage' ? 'Review · Before coverage. No row added.' : 'Review · No usable point price. No row added.',
         accept: result.row && 'Accept · Add one valuation at ' + money.format(result.row.usdPerDisplayUnit) + ' per display unit.',
       };
       status('#agent-action', result.action, messages[result.action]);
-      if (result.action === 'reject') status('#receipt-status', 'mismatch', 'Receipt does not match the selected request.');
+      if (result.action === 'reject') status('#receipt-status', 'mismatch', result.reason === 'different request'
+        ? 'Receipt does not match the selected request.' : 'Conflicting evidence. No valuation added.');
       else status('#receipt-status', 'match', 'Receipt verified in your browser');
     } catch {
       if (receiptCheck !== check) return;

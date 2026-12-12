@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { evaluate, replay } from '../examples/valuation.ts';
+import { evaluate, liveQuote, replay } from '../examples/valuation.ts';
 import { quoteArgs } from './fixtures/mcp-quote.ts';
 import { receiptSha256 } from '../src/receipt.ts';
 
@@ -37,4 +37,33 @@ test('all three browser receipts reproduce from the offline MCP handler', async 
   const decisions = await Promise.all(requests.map((request, i) => evaluate(request, async () => receipts[i])));
   assert.deepEqual(decisions.map(d => d.action), ['hold', 'accept', 'review']);
   assert.equal(decisions.filter(d => d.row).length, 1);
+});
+
+test('a fresh digest cannot make contradictory evidence eligible for the ledger', async () => {
+  const { sha256, ...original } = await replay(good);
+  for (const patch of [{ price_usd: 999 }, { ratio: 8 }, { tolerance: 9 }, { tier: 'candle_range' }]) {
+    const body = structuredClone(original);
+    Object.assign(body.decision, patch);
+    const result = await evaluate(good, async () => ({ ...body, sha256: receiptSha256(body) }));
+    assert.equal(result.action, 'reject');
+    assert.equal(result.row, undefined);
+  }
+});
+
+test('HTTPS caller checks the tool reply, never substitutes a saved price for a failed read', async () => {
+  const receipt = await replay(good);
+  const result = { content: [{ type: 'text', text: JSON.stringify({ receipt }) }] };
+  const send: typeof fetch = async (url, opts) => {
+    assert.equal(url, 'https://priceroot.cryptobebra.xyz/mcp');
+    assert.equal(opts!.redirect, 'error');
+    assert.deepEqual(JSON.parse(String(opts!.body)).params, { name: 'check_quote', arguments: good });
+    return Response.json({ jsonrpc: '2.0', id: 1, result });
+  };
+  assert.equal((await evaluate(good, r => liveQuote(r, send))).action, 'accept');
+  for (const response of [new Response('', { status: 503 }), Response.json({ jsonrpc: '2.0', id: 2, result }),
+      Response.json({ jsonrpc: '2.0', id: 1, result: { ...result, isError: true } })]) {
+    const outcome = await evaluate(good, r => liveQuote(r, async () => response));
+    assert.equal(outcome.action, 'review');
+    assert.equal(outcome.row, undefined);
+  }
 });
