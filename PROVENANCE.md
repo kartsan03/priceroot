@@ -1,8 +1,8 @@
-# Source provenance · Dec 12, 2026
+# Source provenance · Dec 13, 2026
 
 This snapshot comes from private revision `abd05a67a8a0687d423fdaa037685a4e1f2162f3`. Run `sha256sum -c SHA256SUMS` from the repository root to verify the exported files. The manifest excludes itself.
 
-The Dec 4, 2026 repository began with event extraction, evidence tiers, web output and tests developed Dec 2. The Dec 5 evaluation pack, Dec 6 recovery drill, fresh runs through Dec 10 and Dec 11 validation retain their original bytes. Dec 12 changes include the valuation example and receipt verification UI. Historical method IDs identify private revisions. Use the table to locate the corresponding evidence in this export.
+The Dec 4, 2026 repository began with event extraction, evidence tiers, web output and tests developed Dec 2. The Dec 5 evaluation pack, Dec 6 recovery drill, fresh runs through Dec 10 and Dec 11 validation retain their original bytes. Dec 12 changes include the valuation example and receipt verification UI. Dec 13 adds checks on the historical evidence window, trade references and unit timing in the valuation caller. Historical method IDs identify private revisions. Use the table to locate the corresponding evidence in this export.
 
 | Day | Job | Method | File or recorded digest |
 |---|---|---|---|

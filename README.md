@@ -1,5 +1,9 @@
 # PriceRoot
 
+Should an accounting agent record an $829 quote? PriceRoot checks the unit and nearby Solana trades before a price enters the ledger.
+
+Run `node examples/valuation.ts` with Node 22.18+ to replay three decisions offline. Only one writes a dry-run row.
+
 [Check the $829 quote](https://priceroot.cryptobebra.xyz/#live) · [Inspect the recorded response](web/runs/mcp_check_quote_sndk.json) · [Evidence ledger](docs/EVIDENCE_LEDGER.md)
 
 ![PriceRoot compares a recorded $829 quote with $103.66 per display unit](docs/img/quote.png)
@@ -35,7 +39,10 @@ lookup goes to review and sets a nonzero exit code. The live path never substitu
 
 The caller checks the receipt digest and the requested mint, time, quote and display unit.
 Before accepting a point, it recomputes the quote-to-price ratio and checks the 3% tolerance.
-Even a newly hashed receipt is rejected if its price contradicts the verdict.
+For nearby trades, it also requires a window centered on the requested second, a pool and at least three distinct transaction IDs.
+It rejects missing or stale evidence even if the digest was recomputed. Freshness here is relative to the historical
+question. The receipt lists transaction IDs, so checking individual trade times still requires the source data.
+Run `node --test --experimental-test-isolation=none test/valuation.test.ts` to reproduce the rejection cases.
 A range, refusal or timeout leaves the ledger unchanged. A digest detects edits but cannot establish who supplied the data.
 
 ## Connect an agent
@@ -51,7 +58,7 @@ Node 22.18 or later; no API keys, no `npm install`.
 
 | Check | Run | Expect |
 |---|---|---|
-| Every number here rebuilds | `node src/evalpack.ts --check eval/pack_1205` | `Evaluation pack verified.` |
+| December 5 evaluation pack | `node src/evalpack.ts --check eval/pack_1205` | `Evaluation pack verified.` |
 | Pooled benchmark | `node src/pooled.ts --check` | `Pooled benchmark verified: 1,184 rows, …` |
 | Wallets sealed before any data | `node src/seal.ts verify eval/seals.json eval/predeclared/universe_v1.json` | `PASS`; add `--tamper`: `TAMPER_DETECTED`, exit 1 |
 | Latest bundled watchlist pack, 38 of 38 wallets | `sha256sum web/runs/daily/pack-2026-12-07.json` | `1bf87f89…0347d09d`, as in its [Solana memo](https://solscan.io/tx/2ABUdbcUZWGq2JEQj9J3V5rH5p9zvuKUS5x9V3Y2s6gcJVaEtDBaK6tHosPQYf38ksrEkkVkZagLJAZcUsy9fYw5) and `eval/runs/ledger.jsonl` |
@@ -207,7 +214,7 @@ and keeps its endpoint (key removed), fetch time and row count.
   `getAccountInfo` (the Token-2022 display multiplier and any scheduled change).
 - **Writes:** Memo transactions from the agent's own keypair: each wallet list before any data is fetched, each run
   after it ends, each daily pack. All seals: [account on Solscan](https://solscan.io/account/EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT).
-- **Verify:** the browser rehashes the served file and reads the memo over RPC; so does `node src/seal.ts verify`.
+- **Verification** · The browser hashes the served file and can read the memo over Solana RPC. The offline command `node src/seal.ts verify` compares the file with the digest and memo text in the bundled ledger.
 - **Solana Action (Blink):** `/actions.json` and `/api/actions/seal` return an unsigned Memo transaction repeating the
   newest pack's SHA-256. Any wallet can attest it; the server holds no key and sends nothing. Attest memos start
   `priceroot:v1:attest:`; the seal memos already on mainnet keep their original `v1` prefix, which the verifier reads.

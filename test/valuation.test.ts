@@ -67,3 +67,40 @@ test('HTTPS caller checks the tool reply, never substitutes a saved price for a 
     assert.equal(outcome.row, undefined);
   }
 });
+
+test('fresh digests cannot rescue stale, missing or contradictory historical evidence', async () => {
+  const { sha256, ...original } = await replay(good);
+  const patches = {
+    absentWindow: { evidence_window: null },
+    staleWindow: { evidence_window: { from: '2026-12-03T16:59:00.000Z', to: '2026-12-03T17:01:00.000Z' } },
+    wrongWidth: { evidence_window: { from: '2026-12-04T16:00:00.000Z', to: '2026-12-04T18:00:00.000Z' } },
+    staleRead: { evidence_cutoff: '2026-12-03T17:00:00.000Z' },
+    missingCutoff: { evidence_cutoff: null },
+    missingSource: { source: { ...original.source, evidence_urls: [] } },
+    noTrades: { source: { ...original.source, trades: [] } },
+    repeatedTrade: { source: { ...original.source, trades: Array(5).fill(original.source.trades[0]) } },
+    wrongSource: { source: { ...original.source, kind: 'scaled_unit' } },
+    missingPool: { source: { ...original.source, pools: [] } },
+    negativeScale: { unit: { ...original.unit, multiplier: -1 } },
+    futureScale: { unit: { ...original.unit, multiplier_effective_time_status: 'read', multiplier_effective_time: original.issued_at } },
+    unknownScale: { unit: { ...original.unit, multiplier_effective_time_status: 'after_query' } },
+    contradiction: { decision: { ...original.decision, explanation: 'scaled_unit' } },
+  };
+  for (const [label, patch] of Object.entries(patches)) {
+    const body = { ...original, ...patch };
+    const result = await evaluate(good, async () => ({ ...body, sha256: receiptSha256(body) } as typeof original & { sha256: string }));
+    assert.equal(result.action, 'reject', label);
+    assert.equal(result.row, undefined, label);
+  }
+});
+
+test('malformed reads and wrong display units add no valuation', async () => {
+  const { sha256, ...original } = await replay(good);
+  for (const patch of [{ decision: null }, { unit: { ...original.unit, price_unit: 'raw' } },
+      { question: { ...original.question, declared_unit: 'raw' } }, { issued_at: 'impossible' }]) {
+    const body = { ...original, ...patch };
+    const result = await evaluate(good, async () => ({ ...body, sha256: receiptSha256(body) } as unknown as Awaited<ReturnType<typeof replay>>));
+    assert.equal(result.row, undefined);
+    assert.ok(['review', 'reject'].includes(result.action));
+  }
+});
