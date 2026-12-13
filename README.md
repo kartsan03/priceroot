@@ -75,6 +75,8 @@ Solana traders and bookkeepers filing via tools like Koinly when airdrops, token
 
 ## The measured result
 
+![PriceRoot sealed benchmark: 1.14% median error vs 11.9% hourly close across 1,184 rows](docs/img/benchmark.png)
+
 **1,184 matched wallet-event rows across 1,101 transactions, from 108 wallets**, pooled row by row across ten sealed runs through Dec 10 (2 sealed batches + 8 fresh-wallet runs, Dec 5–10; every wallet list sealed on Solana beforehand):
 
 | Pooled, 1,184 rows | Agent | Naive (hourly close) |
