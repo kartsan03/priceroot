@@ -1,6 +1,8 @@
 // Defaults to the offline MCP handler. Use --live to check the same historical quotes over HTTPS.
 import { valuationDecision } from '../web/valuation.js';
 import { pathToFileURL } from 'node:url';
+import { parseArgs } from 'node:util';
+import { post, verifyLedger } from './ledger.ts';
 import { createMcpHandler } from '../src/mcp.ts';
 import { verifyReceipt, type QuoteReceipt } from '../src/receipt.ts';
 import { client, now, quoteArgs, quoteCall } from '../test/fixtures/mcp-quote.ts';
@@ -34,7 +36,8 @@ export async function evaluate(request: Request, read = replay, timeoutMs = 5000
     });
     const receipt = await Promise.race([read(request), timeout]);
     if (!verifyReceipt(receipt).ok) return { action: 'reject', reason: 'invalid receipt' };
-    return valuationDecision(request, receipt);
+    const decision = valuationDecision(request, receipt);
+    return decision.action === 'accept' ? { ...decision, receipt } : decision;
   } catch {
     return { action: 'review', reason: 'unavailable or timed out' };
   } finally {
@@ -42,16 +45,31 @@ export async function evaluate(request: Request, read = replay, timeoutMs = 5000
   }
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const live = process.argv.includes('--live');
-  console.log(live ? 'Live MCP • historical SNDK queries • dry run' : 'Offline SNDK replay • recorded market data • dry run');
-  const rows = [];
+async function main() {
+  const { values: { live, verify, expect } } = parseArgs({ options: {
+    live: { type: 'boolean' }, verify: { type: 'boolean' }, expect: { type: 'string' },
+  } });
+  const directory = live ? 'out/valuation-live' : 'out/valuation';
+  if (verify) {
+    const { ids, sha256 } = verifyLedger(directory, expect);
+    console.log(`Verified ${ids.size} valuation(s) and CSV in ${directory} • SHA-256 ${sha256}`);
+    return;
+  }
+  if (expect !== undefined) throw new Error('Use --expect with --verify');
+  console.log(live ? 'Live MCP • historical SNDK queries' : 'Offline SNDK replay • recorded market data');
   for (const request of [quoteArgs, { ...quoteArgs, price_usd: 103.66 },
       { ...quoteArgs, time: '2026-04-30T23:59:59Z' }]) {
     const result = live ? await evaluate(request, liveQuote, 31000) : await evaluate(request);
     if (result.reason === 'unavailable or timed out' || result.action === 'reject') process.exitCode = 1;
-    if (result.row) rows.push(result.row);
-    console.log(request.time, '$' + request.price_usd, result.action, result.reason ?? 'verified point');
+    const detail = result.row ? post(directory, request, result.receipt) + ' ' + result.row.sha256 : result.reason;
+    console.log(request.time, '$' + request.price_usd, result.action, detail);
+    if (result.row) console.log(`${directory}/ledger.jsonl • ${directory}/valuations.csv • USD/unit ${result.row.usdPerDisplayUnit}`);
   }
-  console.log('Valuation rows:', JSON.stringify(rows, null, 2));
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main().catch(error => {
+    console.error('Valuation failed:', error.message);
+    process.exitCode = 1;
+  });
 }

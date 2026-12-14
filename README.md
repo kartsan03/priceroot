@@ -2,7 +2,7 @@
 
 Should an accounting agent record an $829 quote? PriceRoot checks the unit and nearby Solana trades before a price enters the ledger.
 
-Run `node examples/valuation.ts` with Node 22.18+ to replay three decisions offline. Only one writes a dry-run row.
+Run `node examples/valuation.ts` with Node 22.18+ to [record one verified price](#watch-an-agent-decide-which-price-to-record) in a local ledger and CSV. Run it twice and the ledger still has one entry.
 
 [Watch 81s demo](https://youtu.be/_-z64BaKc1o) · [Check the $829 quote](https://priceroot.cryptobebra.xyz/#live) · [Inspect the recorded response](web/runs/mcp_check_quote_sndk.json) · [Evidence ledger](docs/EVIDENCE_LEDGER.md)
 
@@ -22,15 +22,36 @@ separate from the [daily Solana memo](#verify-in-60-seconds).
 |---|---:|---:|---:|
 | [Ten runs through Dec 10](#the-measured-result) | 1,184 of 2,959 | 1.14% | 11.94% |
 | [Dec 11 follow-up](docs/BENCHMARK.md#dec-11-follow-up) | 517 of 982 | 0.31% | 3.92% |
+| [Dec 13 follow-up](docs/EVIDENCE_LEDGER.md#dec-13-follow-up) | 408 of 691 | 0.29% | 4.97% |
 
 Only matched rows with a market reference and both estimates count toward the medians. The [coverage table](docs/BENCHMARK.md) accounts for all 1,775 excluded observations in the ten-run comparison.
 PriceRoot can also return a range or explain why it declined to quote.
 
 ## Watch an agent decide which price to record
 
-Run `node examples/valuation.ts` (Node 22.18+, no key, wallet, or install) to run the MCP handler offline against recorded CoinGecko responses: it holds `$829`, accepts `$103.66`, and flags an out-of-coverage date for review. Only one dry-run row enters the ledger; no trades are sent.
+The [CLI](examples/valuation.ts) runs the MCP handler against recorded CoinGecko responses. No key, wallet or install is needed.
 
-Add `--live` to run the same three historical checks against `https://priceroot.cryptobebra.xyz/mcp` without substituting recordings on failure. Before accepting a point, the caller verifies the receipt SHA-256, request parameters, 3% price-ratio tolerance, evidence window, pool, and at least three distinct trade IDs—rejecting missing or stale evidence even with a recomputed digest (`node --test --experimental-test-isolation=none test/valuation.test.ts`). A digest checks integrity, not issuer identity.
+```sh
+node examples/valuation.ts
+node examples/valuation.ts
+node examples/valuation.ts --verify
+cat out/valuation/valuations.csv
+```
+
+The agent holds **$829**, records **$103.66** at full precision and flags the date before coverage for review.
+The second run prints `already recorded`. Each accepted receipt SHA-256 identifies one entry in
+`out/valuation/ledger.jsonl`, with the original request, receipt and USD price per display unit.
+The browser previews the decision. Only the CLI writes files.
+
+**Check for edits.** The [ledger verifier](examples/ledger.ts) rechecks each receipt digest and request, reapplies the
+3% tolerance and evidence rules, and compares the entire CSV against the rebuilt rows. Change a price in a scratch
+copy and verification exits nonzero. The next write also stops. Keep the printed ledger hash separately and use
+`--verify --expect <sha256>` to detect a rollback of both files. [CI](.github/workflows/ci.yml) pins the offline result.
+Hashes cannot authenticate the issuer.
+
+Add `--live` to query `https://priceroot.cryptobebra.xyz/mcp` for the same historical inputs.
+Failures never fall back to recordings. Use `--live --verify` to check `out/valuation-live/` offline.
+A newly issued receipt can have a new digest even for the same historical quote.
 
 ## Connect an agent
 

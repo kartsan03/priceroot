@@ -1,0 +1,29 @@
+name: PriceRoot offline checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sha256sum --quiet -c SHA256SUMS
+      - run: npm test
+      - name: Replay twice and verify the single accepted valuation and CSV
+        run: |
+          node examples/valuation.ts
+          node examples/valuation.ts
+          node examples/valuation.ts --verify --expect c0e876d7ce3516b7a9bd2ea6d7ce7d5332a13df9487c4b81892f8e016f3611f9
+      - run: node src/pooled.ts --check
+      - run: node src/evalpack.ts --check eval/pack_1205

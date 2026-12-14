@@ -1,5 +1,25 @@
 # PriceRoot evidence ledger
 
+## Local valuation ledger
+
+The [offline example](../examples/valuation.ts) accepts one SNDK receipt with SHA-256
+`6f89c49c2f8dae8a4fdac6f5118aa273fffc75bf16c19f3a02c351aa3e571e89`.
+The recorded price is 103.65797778251907 USD per display unit. The [ledger tests](../test/ledger.test.ts)
+cover duplicate posts, invalid evidence, interrupted writes, CSV edits and rollback against a saved digest.
+The ledger and CSV are separate local files. An interrupted append can leave them out of sync.
+Preserve both files and restore a verified pair before resuming. No valuation is published on chain.
+
+## Dec 13 follow-up
+
+The separate fresh-wallet run completed 48 of 48 wallets. Of 691 held-out events, 408 qualified for the
+[paired comparison](../src/pooled.ts). Median error was 0.29% for PriceRoot and 4.97% for the hourly close.
+The [wallet selection memo](https://solscan.io/tx/5b1VeynaGg9jSQVUF54UfLCfHnC73NboETNsx3BsnBGoBy3dASTooHia47umWpWuiCTFrUwdJQkRCvVGJpfKienT)
+at slot 481321328 and [run summary memo](https://solscan.io/tx/4HrD2agiwoWizZ6ayt22wpYyA76jAyxftn5HDME2XaPEo98jQ5Uwg6omkdMv1s1w6aq9eELi9o58Rxnov1YrxLuC)
+at slot 481333210 commit to the input selection and summary. The medians come from a separate comparison.
+The Dec 13 rows are outside this checkout and the pooled benchmark.
+
+## Earlier runs
+
 See [benchmark coverage and recovery](BENCHMARK.md) for the later fresh runs through Dec 10. The following evidence describes the earlier revision.
 
 The method revisions identify private runs. Use the [artifact map](../PROVENANCE.md) and the digests below to check the bundled evidence.
