@@ -4,7 +4,7 @@ Should an accounting agent record an $829 quote? PriceRoot checks the unit and n
 
 Run `node examples/valuation.ts` with Node 22.18+ to replay three decisions offline. Only one writes a dry-run row.
 
-[Check the $829 quote](https://priceroot.cryptobebra.xyz/#live) · [Inspect the recorded response](web/runs/mcp_check_quote_sndk.json) · [Evidence ledger](docs/EVIDENCE_LEDGER.md)
+[Watch 81s demo](https://youtu.be/_-z64BaKc1o) · [Check the $829 quote](https://priceroot.cryptobebra.xyz/#live) · [Inspect the recorded response](web/runs/mcp_check_quote_sndk.json) · [Evidence ledger](docs/EVIDENCE_LEDGER.md)
 
 ![PriceRoot compares a recorded $829 quote with $103.66 per display unit](docs/img/quote.png)
 
