@@ -21,8 +21,9 @@ separate from the [daily Solana memo](#verify-in-60-seconds).
 | Retrospective comparison | Rows scored | PriceRoot median error | Hourly close |
 |---|---:|---:|---:|
 | [Ten runs through Dec 10](#the-measured-result) | 1,184 of 2,959 | 1.14% | 11.94% |
-| [Dec 11 follow-up](docs/BENCHMARK.md#dec-11-follow-up) | 517 of 982 | 0.31% | 3.92% |
-| [Dec 13 follow-up](docs/EVIDENCE_LEDGER.md#dec-13-follow-up) | 408 of 691 | 0.29% | 4.97% |
+| [Dec 11 follow-up](docs/BENCHMARK.md#follow-up-validation-runs-dec-1113) | 517 of 982 | 0.31% | 3.92% |
+| [Dec 12 follow-up](docs/BENCHMARK.md#follow-up-validation-runs-dec-1113) | 382 of 920 | 0.23% | 7.78% |
+| [Dec 13 follow-up](docs/BENCHMARK.md#follow-up-validation-runs-dec-1113) | 408 of 691 | 0.29% | 4.97% |
 
 Only matched rows with a market reference and both estimates count toward the medians. The [coverage table](docs/BENCHMARK.md) accounts for all 1,775 excluded observations in the ten-run comparison.
 PriceRoot can also return a range or explain why it declined to quote.
@@ -55,7 +56,7 @@ A newly issued receipt can have a new digest even for the same historical quote.
 
 ## Connect an agent
 
-Endpoint: `https://priceroot.cryptobebra.xyz/mcp` (stateless streamable HTTP JSON-RPC, protocols `2025-03-26`, `2025-06-18`, `2024-11-05`; server-capped CoinGecko calls, no client key). [Method](https://priceroot.cryptobebra.xyz/app.html#/method).
+Endpoint: `https://priceroot.cryptobebra.xyz/mcp` (stateless streamable HTTP JSON-RPC, protocols `2025-11-25`, `2025-06-18`, `2025-03-26`, `2024-11-05`; server-capped CoinGecko calls, no client key). [Method](https://priceroot.cryptobebra.xyz/app.html#/method).
 
 ![PriceRoot interactive quote check and MCP connection box](docs/img/quote-check.png)
 
@@ -72,7 +73,7 @@ Cursor / MCP JSON: `{ "mcpServers": { "priceroot": { "url": "https://priceroot.c
 |---|---|
 | `defensible_price(mint, time)` | CoinGecko trade-backed price at that second, range, or refusal with cause |
 | `check_quote(mint, time, price_usd)` | Checks a quote against nearby trades and diagnoses wrong unit or idle pool |
-| `recover_swap(signature)` | Reads a mainnet Solana swap, recovers exact-second USD price and Koinly CSV |
+| `recover_swap(signature)` | Reads a mainnet Solana swap and prices it at its block time, from the nearest trades or from the swap's other leg (with the interpolation window stated), plus a Koinly CSV row |
 | `verify_daily_proof(day?)` | Rehashes the newest sealed daily pack against its Solana memo |
 
 Try: *"Verify the latest available daily proof on Solana, then recover the USD price of swap `3SoP4d2sx7xTnRGebyPm4yGoS2y5m6U3Ak6p5832gcaKRWHCgEipRsvybTR4MGqZ5C665fg7SKcJmE16jqeHfEYP`."*
@@ -85,14 +86,14 @@ Node 22.18+; no API keys, no `npm install`.
 |---|---|---|
 | Dec 5 evaluation pack | `node src/evalpack.ts --check eval/pack_1205` | `Evaluation pack verified.` |
 | Pooled benchmark | `node src/pooled.ts --check` | `Pooled benchmark verified: 1,184 rows, …` |
-| Predeclared wallet seal | `node src/seal.ts verify eval/seals.json eval/predeclared/universe_v1.json` | `PASS` (`--tamper`: `TAMPER_DETECTED`, exit 1) |
-| Bundled watchlist pack (38/38) | `sha256sum web/runs/daily/pack-2026-12-07.json` | `1bf87f89…0347d09d` ([Solana memo](https://solscan.io/tx/2ABUdbcUZWGq2JEQj9J3V5rH5p9zvuKUS5x9V3Y2s6gcJVaEtDBaK6tHosPQYf38ksrEkkVkZagLJAZcUsy9fYw5)) |
+| Predeclared wallet seal | `node src/seal.ts verify eval/seals.json eval/predeclared/universe_v1.json` | `PASS` (offline check vs `eval/seals.json`; `--tamper`: `TAMPER_DETECTED`, exit 1; for on-chain check open `/app.html#/seal`) |
+| Newest watchlist pack (Dec 13, 38/38) | `sha256sum web/runs/daily/pack-2026-12-13.json` | `bf0bfd4c…cc01c50` ([Solana memo](https://solscan.io/tx/6796731AY849osgqLEAco3tR6whpA28xkEQsVTuLXoCdo9tX93BnwBRctfhWKrDxs7CyC87ZBRnwDP6NKJd5u4R9)) |
 | Offline suite | `npm test` | 0 fail, 0 skipped |
 | Seal check & MCP locally | `node src/server.ts`, open `/app.html#/seal` or POST `/mcp` (`tools/list`) | `match` / 4 tools + `/api/actions/seal` Blink |
 
 ## Who it is for
 
-Solana traders and bookkeepers filing via tools like Koinly when airdrops, token-to-token swaps, and launch buys show `$0`, plus accounting/trading agents validating quotes before recording or acting. Input: wallet + dates, tx signature, CSV row, mint, or quote (`"SNDK at $829"`). Output: sourced price, range, or refusal + Koinly custom-price CSV.
+Built for agents that keep books — treasury, accounting and tax agents that must not record a wrong price; the same check works before a trade. Also used by Solana traders and bookkeepers filing via tools like Koinly when airdrops, token-to-token swaps, and launch buys show `$0`. Input: wallet + dates, tx signature, CSV row, mint, or quote (`"<mint> at $829"` or `"SNDK at $829"`, which offers candidate mints if a ticker is shared). Output: sourced price, range, or refusal + Koinly custom-price CSV.
 
 ## The measured result
 
@@ -128,7 +129,7 @@ Wallet list sealed before data fetch ([tx](https://solscan.io/tx/4Db4VfqgZZX38tZ
 
 | Case | What is going on | Naive / agent |
 |---|---|---|
-| Token-2022 scaled amounts (SNDK) | 6 of 7 pools quote per raw unit, 1 per display unit (8× multiplier) | 7.931x |
+| Token-2022 scaled amounts (SNDK) | 6 of 7 pools quote per raw unit, 1 per display unit (8× multiplier) | 7.931x (Dec 4 CSV row; 7.997x on the $829 quote) |
 | Quote from idle pool (`4B8C…pump`) | $26,100 reserve, $0 24h volume | 34.48x (`check_quote`: 33.8x) |
 | Launch-second buy | Deployer pays a non-market price | 150.4x |
 | Unindexed airdrop / ticker-only CSV | 404 checked vs listed coins; ticker matched by amount & time (11 right, 0 wrong, 5 refused on 16 rows) | refused / matched |
@@ -151,12 +152,12 @@ Every price carries an inline **Data provided by CoinGecko** (pools: GeckoTermin
 ## How Solana is used
 
 - **Reads:** `getTransaction` (swap classification, own fill, launch co-signers, pasted tx) and `getAccountInfo` (Token-2022 display multiplier + scheduled changes).
-- **Writes:** Memo commitments from the agent's keypair before and after runs ([account on Solscan](https://solscan.io/account/EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT)). Browser and `node src/seal.ts verify` rehash served files against memos.
+- **Writes:** Memo commitments from the agent's keypair before and after runs ([account on Solscan](https://solscan.io/account/EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT)). The browser (`/app.html#/seal`) and `verify_daily_proof` rehash served files against Solana mainnet memos; `node src/seal.ts verify` checks files offline against local seal records (`eval/seals.json`).
 - **Solana Action (Blink):** `/actions.json` and `/api/actions/seal` return an unsigned Memo transaction (`priceroot:v1:attest:`) repeating the newest pack SHA-256.
 
 ## Scheduled runs & stress tests
 
-Daily 38-wallet watchlist + pre-sealed fresh runs (grew to 32 under [rule 3](eval/fresh/pick_r3.py) and 48 under [rule 4](eval/fresh/pick_r4.py); full history in [docs/EVIDENCE_LEDGER.md](docs/EVIDENCE_LEDGER.md) and [eval/fresh/ledger.jsonl](eval/fresh/ledger.jsonl), including Dec 5 watchlist recovery and Dec 11 follow-up `517/982` paired rows at `0.31%` vs `3.92%`).
+The agent runs unattended: a cron job prices the 38-wallet watchlist every day and seals the result on Solana before anyone sees it. From Dec 4 to Dec 14 it wrote 43 Memo seals from one keypair, all confirmed; every sealed pack in `eval/sched/` and validation summary in `eval/validation/` hashes to its memo (open `/app.html#/seal` or call `verify_daily_proof`). Daily 38-wallet watchlist + pre-sealed fresh runs grew to 32 under [rule 3](eval/fresh/pick_r3.py) and 48 under [rule 4](eval/fresh/pick_r4.py); full history in [docs/EVIDENCE_LEDGER.md](docs/EVIDENCE_LEDGER.md), [eval/runs/ledger.jsonl](eval/runs/ledger.jsonl), and [eval/fresh/ledger.jsonl](eval/fresh/ledger.jsonl).
 
 | Run (data day) | Wallets | Priced / Refused / Benchmark | Seal |
 |---|---|---|---|
@@ -174,7 +175,7 @@ Node 22.18+. Offline checks need no credentials. For live requests, copy [.env.e
 
 ![PriceRoot landing page with quote and swap tools](docs/img/landing.png)
 
-- **Built during the hackathon:** Started Dec 4, 2026 from a Dec 2 prototype; pricing engine, sealed batches, MCP tools, receipt verifier, and paired benchmark were built during the event.
-- **Limits:** No on-chain coverage before ~May 2026 (except counter-leg swaps); launch seconds refused; up to 40 largest rows per wallet in batches; raw API payloads not redistributed; prices and evidence only (not tax advice).
+- **Built during the hackathon:** Started Dec 4, 2026 from a Dec 2 prototype; pricing engine, sealed batches, MCP tools, receipt verifier, and paired benchmark were built during the event. PriceRoot was called Unpriced until Dec 12, so every seal from its keypair (`EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT`) uses the memo prefix `unpriced:v1`. The first seal, the wallet list for the first benchmark, landed on Dec 4 at 15:12 UTC ([`4Db4Vfqg…`](https://solscan.io/tx/4Db4VfqgZZX38tZBvDiXhybR9rSEM7v9cfqvE43CvmowaheyX3K5uptktaiVBGdwGBqkAj9oGN8Emh6QdGS3KF8j)). These seals are dated proof of the work before this repository's Dec 12 export.
+- **Limits:** No on-chain coverage before ~May 2026 (except counter-leg swaps); launch seconds refused; up to 40 largest rows per wallet in batches; recorded API responses for the 7 demo cases ship as test fixtures so the offline replay needs no key (bulk run payloads are not redistributed); prices and evidence only (not tax advice).
 
 Data: [CoinGecko API](https://www.coingecko.com/en/api) · pools via GeckoTerminal. MIT License ([LICENSE](LICENSE)) · [Source history and evidence](PROVENANCE.md)

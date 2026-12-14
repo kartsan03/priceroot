@@ -22,6 +22,7 @@ export const copy = {
     no_market: ['No market', 'No pools, nearby trades or covering candle establish a market price.'],
     thin_evidence: ['Thin evidence', 'Available trades and candles do not support a defensible price.'],
     evidence_unavailable: ['Evidence unavailable', 'A required evidence request could not be completed.'],
+    no_api_key: ['No CoinGecko key', 'This server has no CoinGecko key; the hosted site does.'],
     ambiguous_input: ['Ambiguous input', 'The input does not identify one asset and event unambiguously.'],
     scaled_unit_ambiguous: ['Ambiguous price units', 'Raw and UI token units cannot be separated reliably.'],
     scaled_amount: ['Scaled amount', 'The token uses a multiplier between raw and UI units.'],

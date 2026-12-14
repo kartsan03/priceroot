@@ -65,30 +65,32 @@ and compare its digest with the SHA-256 of the corresponding summary file.
 The published records support recomputing statistics from the derived observations.
 Replaying the original HTTP calls requires the private raw snapshots.
 
-## Dec 11 follow-up
+## Follow-up validation runs (Dec 11–13)
 
-A separate run completed 48 of 48 selected wallets, including one retry. Of 982 held-out events,
-517 met the paired criteria. The other 465 are outside this comparison. The table in the README
-keeps this run separate from the Dec 10 pooled release. The collection windows can overlap.
+Three separate post-pooled fresh-wallet runs (`fresh-r4`, 48 wallets/day, each wallet list sealed before collection) are published under `eval/validation/` and kept separate from the Dec 10 pooled benchmark (collection windows can overlap):
 
-[Wallet selection](../eval/validation/2026-12-11/universe.json) · [Run summary](../eval/validation/2026-12-11/summary.json) · [Seal identifiers and hashes](../eval/validation/2026-12-11/ledger.json) · [Paired rows](../eval/validation/2026-12-11/paired.csv)
+| Day | Wallets | Held-out events | Paired rows | PriceRoot median | Hourly close | Files |
+|---|---:|---:|---:|---:|---:|---|
+| 2026-12-11 | 48/48 (1 retry) | 982 | 517 | **0.31%** | 3.92% | [universe](../eval/validation/2026-12-11/universe.json) · [summary](../eval/validation/2026-12-11/summary.json) · [ledger](../eval/validation/2026-12-11/ledger.json) · [paired.csv](../eval/validation/2026-12-11/paired.csv) |
+| 2026-12-12 | 47/48 (1 partial) | 920 | 382 | **0.23%** | 7.78% | [universe](../eval/validation/2026-12-12/universe.json) · [summary](../eval/validation/2026-12-12/summary.json) · [ledger](../eval/validation/2026-12-12/ledger.json) · [paired.csv](../eval/validation/2026-12-12/paired.csv) |
+| 2026-12-13 | 48/48 | 691 | 408 | **0.29%** | 4.97% | [universe](../eval/validation/2026-12-13/universe.json) · [summary](../eval/validation/2026-12-13/summary.json) · [ledger](../eval/validation/2026-12-13/ledger.json) · [paired.csv](../eval/validation/2026-12-13/paired.csv) |
 
-The seals cover the selection and summary. The CSV is derived separately with
-[`extractFresh`](../src/pooled.ts). Recalculate the medians offline from the repository root with Python 3.
+The seals cover each day's selection (`universe.json`) and summary (`summary.json`). Each `paired.csv` is derived separately with [`extractFresh`](../src/pooled.ts). Verify all three days offline from the repository root with Python 3:
 
 ```sh
 python3 - <<'PY'
 import csv, hashlib, json, statistics
 from pathlib import Path
-base = Path('eval/validation/2026-12-11')
-ledger = json.loads((base / 'ledger.json').read_text())
-for name in ('universe', 'summary'):
-    assert hashlib.sha256((base / (name + '.json')).read_bytes()).hexdigest() == ledger[name + '_sha256']
-with (base / 'paired.csv').open() as f:
-    rows = list(csv.DictReader(f))
-assert len(rows) == ledger['paired_n'] == 517
-for method in ('agent', 'naive'):
-    error = statistics.median(float(row[method + '_market_error_pct']) for row in rows)
-    print(method, f'{error:.2f}%')
+for day in ('2026-12-11', '2026-12-12', '2026-12-13'):
+    base = Path('eval/validation') / day
+    ledger = json.loads((base / 'ledger.json').read_text())
+    for name in ('universe', 'summary'):
+        assert hashlib.sha256((base / (name + '.json')).read_bytes()).hexdigest() == ledger[name + '_sha256']
+    with (base / 'paired.csv').open() as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows) == ledger['paired_n']
+    agent = statistics.median(float(row['agent_market_error_pct']) for row in rows)
+    naive = statistics.median(float(row['naive_market_error_pct']) for row in rows)
+    print(day, f'n={len(rows)}', f'agent={agent:.2f}%', f'naive={naive:.2f}%')
 PY
 ```

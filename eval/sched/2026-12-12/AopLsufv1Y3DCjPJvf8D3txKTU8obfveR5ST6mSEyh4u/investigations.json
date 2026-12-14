@@ -1,0 +1,3246 @@
+[
+  {
+    "event": {
+      "id": "swap:solana_480541645_2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7_30_1797064865:from",
+      "kind": "swap",
+      "time": "2026-12-12T08:40:53Z",
+      "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+      "symbol": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+      "amount": "127647.636994",
+      "counterparty": "8b6B4PZoLXTyp5jJBuXLHVsuvmrtrqF8Z8Cynii3ikdm",
+      "tx_hash": "2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u/trades?from=2026-12-12T00%3A00&per_page=300&to=2026-12-13T00%3A00",
+      "source_fetched_at": "2026-12-13T04:36:43.442Z"
+    },
+    "tier": {
+      "confidence": 0.98,
+      "tier": "exact_trade",
+      "result_type": "point",
+      "price_usd": 0.000006367655083150019,
+      "context": [],
+      "evidence": [
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u/trades?from=2026-12-12T00%3A00&per_page=300&to=2026-12-13T00%3A00",
+          "fetched_at": "2026-12-13T04:36:43.442Z"
+        },
+        {
+          "url": "https://solscan.io/token/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+          "fetched_at": "2026-12-13T04:36:44.734Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+          "fetched_at": "2026-12-13T04:36:44.944Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/info",
+          "fetched_at": "2026-12-13T04:36:45.439Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/pools?page=1",
+          "fetched_at": "2026-12-13T04:36:45.779Z"
+        },
+        {
+          "url": "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+          "fetched_at": "2026-12-13T04:36:44.057Z"
+        }
+      ],
+      "reason": "Priced at $0.000006367655083150019: CoinGecko wallet trade with the same transaction hash and mint.",
+      "evidence_urls": [
+        "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u/trades?from=2026-12-12T00%3A00&per_page=300&to=2026-12-13T00%3A00",
+        "https://solscan.io/token/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/pools?page=1"
+      ]
+    },
+    "decision": {
+      "category": "swap",
+      "price_usd": 0.000006367655083150019,
+      "tier_used": "exact_trade",
+      "confidence": 0.98,
+      "escalate": false,
+      "reason": "Priced at $0.000006367655083150019: CoinGecko wallet trade with the same transaction hash and mint.",
+      "evidence_urls": [
+        "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u/trades?from=2026-12-12T00%3A00&per_page=300&to=2026-12-13T00%3A00",
+        "https://solscan.io/token/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/pools?page=1"
+      ]
+    },
+    "classification": {
+      "category": "swap",
+      "status": "confirmed",
+      "wallet_signed": true,
+      "wallet_token_changes": [
+        {
+          "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+          "amount": "-145367.995666"
+        },
+        {
+          "mint": "So11111111111111111111111111111111111111111",
+          "amount": "0.014990666"
+        }
+      ],
+      "programs": [
+        {
+          "id": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+          "label": "Associated Token Account"
+        },
+        {
+          "id": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+          "label": "Jupiter v6"
+        },
+        {
+          "id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "label": "SPL Token"
+        },
+        {
+          "id": "11111111111111111111111111111111",
+          "label": "System Program"
+        },
+        {
+          "id": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+          "label": "Raydium CPMM"
+        },
+        {
+          "id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "label": "Token-2022"
+        },
+        {
+          "id": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+          "label": "Meteora DLMM"
+        },
+        {
+          "id": "DRVSpZ2YUYYKgZP8XtLhAGtT1zYSCKzeHfb4DgRnrgqD"
+        },
+        {
+          "id": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG"
+        }
+      ],
+      "block_time": 1797064853,
+      "token_programs": {
+        "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "So11111111111111111111111111111111111111112": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+      },
+      "source_urls": [
+        "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7"
+      ],
+      "evidence": [
+        {
+          "url": "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+          "fetched_at": "2026-12-13T04:36:44.057Z"
+        }
+      ]
+    },
+    "trace": [
+      {
+        "tool": "tx_details",
+        "input": {
+          "signature": "2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7"
+        },
+        "result": {
+          "category": "swap",
+          "status": "confirmed",
+          "wallet_signed": true,
+          "wallet_token_changes": [
+            {
+              "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+              "amount": "-145367.995666"
+            },
+            {
+              "mint": "So11111111111111111111111111111111111111111",
+              "amount": "0.014990666"
+            }
+          ],
+          "programs": [
+            {
+              "id": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+              "label": "Associated Token Account"
+            },
+            {
+              "id": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+              "label": "Jupiter v6"
+            },
+            {
+              "id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+              "label": "SPL Token"
+            },
+            {
+              "id": "11111111111111111111111111111111",
+              "label": "System Program"
+            },
+            {
+              "id": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+              "label": "Raydium CPMM"
+            },
+            {
+              "id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+              "label": "Token-2022"
+            },
+            {
+              "id": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+              "label": "Meteora DLMM"
+            },
+            {
+              "id": "DRVSpZ2YUYYKgZP8XtLhAGtT1zYSCKzeHfb4DgRnrgqD"
+            },
+            {
+              "id": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG"
+            }
+          ],
+          "block_time": 1797064853,
+          "token_programs": {
+            "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "So11111111111111111111111111111111111111112": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          },
+          "source_urls": [
+            "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7"
+          ],
+          "evidence": [
+            {
+              "url": "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+              "fetched_at": "2026-12-13T04:36:44.057Z"
+            }
+          ]
+        }
+      },
+      {
+        "tool": "scaled_amount_check",
+        "input": {
+          "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+          "time": "2026-12-12T08:40:53Z"
+        },
+        "result": {
+          "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+          "time": "2026-12-12T08:40:53Z",
+          "status": "ok",
+          "multiplier": 1,
+          "evidence": [
+            {
+              "url": "https://solscan.io/token/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+              "fetched_at": "2026-12-13T04:36:44.734Z"
+            }
+          ]
+        }
+      },
+      {
+        "tool": "trades_near",
+        "input": {
+          "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+          "time": "2026-12-12T08:40:53Z",
+          "half": 60
+        },
+        "result": {
+          "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+          "half_width_seconds": 60,
+          "raw_rows": [],
+          "observed_count": 0,
+          "nearest": [],
+          "count": 0,
+          "median_usd": null,
+          "spread": null,
+          "max_offset_seconds": null,
+          "accepted": false,
+          "failed_checks": [
+            "count < 3"
+          ],
+          "dropped_pools": [],
+          "pools": [],
+          "sampled": false,
+          "excluded_tx": "2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+          "evidence": [
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "fetched_at": "2026-12-13T04:36:44.944Z"
+            }
+          ],
+          "source_urls": [
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42"
+          ]
+        }
+      },
+      {
+        "tool": "token_profile",
+        "input": {
+          "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL"
+        },
+        "result": {
+          "status": "indexed",
+          "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+          "name": "Lester",
+          "symbol": "LESTER",
+          "coingecko_coin_id": null,
+          "pools": [
+            {
+              "address": "8b6B4PZoLXTyp5jJBuXLHVsuvmrtrqF8Z8Cynii3ikdm",
+              "reserve_usd": 6001.5241,
+              "created_at": "2026-09-25T17:56:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8b6B4PZoLXTyp5jJBuXLHVsuvmrtrqF8Z8Cynii3ikdm",
+              "name": "cbLTC / LESTER",
+              "volume_24h_usd": 1276.8392563551,
+              "price_usd": 0.000006751689236332544,
+              "fetched_at": "2026-12-13T04:36:45.779Z"
+            },
+            {
+              "address": "HqH2wKTzRr9NzCU2KhSutVUtxr9SdSexXDcFN67YNiDK",
+              "reserve_usd": 1373.0847,
+              "created_at": "2026-09-28T03:40:42Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HqH2wKTzRr9NzCU2KhSutVUtxr9SdSexXDcFN67YNiDK",
+              "name": "LESTER / SOL",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0002717816501,
+              "fetched_at": "2026-12-13T04:36:45.779Z"
+            },
+            {
+              "address": "BdT4wzk7D5E5UEC4f2rnwUFFpq2ggFF3sGs8hNYhrnyN",
+              "reserve_usd": 4.6743,
+              "created_at": "2026-09-25T17:59:05Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BdT4wzk7D5E5UEC4f2rnwUFFpq2ggFF3sGs8hNYhrnyN",
+              "name": "LESTER / SOL",
+              "volume_24h_usd": 0,
+              "price_usd": 0.000004412684272,
+              "fetched_at": "2026-12-13T04:36:45.779Z"
+            },
+            {
+              "address": "9RQ8dgKjFxrMKjzcBBXRjipDd6eBFDNbKup6jyjc1h22",
+              "reserve_usd": 0.00000199985915745089,
+              "created_at": "2026-09-25T18:23:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9RQ8dgKjFxrMKjzcBBXRjipDd6eBFDNbKup6jyjc1h22",
+              "name": "LESTER / USDT",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0001865033444,
+              "fetched_at": "2026-12-13T04:36:45.779Z"
+            },
+            {
+              "address": "3kJ6e8rSPExXkk21R3tcueqp98jck9kYuwgtaqZL4NBy",
+              "reserve_usd": 0.0000159960065778138,
+              "created_at": "2026-09-25T18:13:05Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3kJ6e8rSPExXkk21R3tcueqp98jck9kYuwgtaqZL4NBy",
+              "name": "LESTER / USDC",
+              "volume_24h_usd": 0,
+              "price_usd": 0.00004954641749,
+              "fetched_at": "2026-12-13T04:36:45.779Z"
+            },
+            {
+              "address": "4YuFEAKk89kmhBBph68gx2YZkggiRmWxBKbXW2US9pZS",
+              "reserve_usd": 0.0000105656566250339,
+              "created_at": "2026-09-25T18:20:25Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4YuFEAKk89kmhBBph68gx2YZkggiRmWxBKbXW2US9pZS",
+              "name": "LESTER / SOL",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0001078315836,
+              "fetched_at": "2026-12-13T04:36:45.779Z"
+            },
+            {
+              "address": "D9UQnPCcBwrsUa98GJWw9Z57ksUUPStfU2PVpEAJWSPv",
+              "reserve_usd": 0,
+              "created_at": "2026-10-02T15:42:52Z",
+              "url": "https://www.geckoterminal.com/solana/pools/D9UQnPCcBwrsUa98GJWw9Z57ksUUPStfU2PVpEAJWSPv",
+              "name": "BUTT / LESTER",
+              "volume_24h_usd": 0,
+              "price_usd": 0.000007124272146,
+              "fetched_at": "2026-12-13T04:36:45.779Z"
+            }
+          ],
+          "pool_list_complete": true,
+          "pool_list_pages": 1,
+          "lookalike_of": [
+            {
+              "id": "litecoin-mascot",
+              "symbol": "lester",
+              "name": "Litecoin Mascot",
+              "platforms": {
+                "solana": "5z3iCe53hUANTiG8Js8RjHNE2Arjik7L2CXLyr2rpump"
+              }
+            }
+          ],
+          "evidence": [
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/info",
+              "fetched_at": "2026-12-13T04:36:45.439Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/pools?page=1",
+              "fetched_at": "2026-12-13T04:36:45.779Z"
+            }
+          ],
+          "source_urls": [
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/info",
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL/pools?page=1"
+          ]
+        }
+      }
+    ],
+    "wallet": "AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u",
+    "coingecko_calls": 3,
+    "indicative_usd": 0.8128161245569325
+  },
+  {
+    "event": {
+      "id": "swap:solana_480541645_2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7_30_1797064865:to",
+      "kind": "swap",
+      "time": "2026-12-12T08:40:53Z",
+      "mint": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+      "symbol": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+      "amount": "0.01988624",
+      "counterparty": "8b6B4PZoLXTyp5jJBuXLHVsuvmrtrqF8Z8Cynii3ikdm",
+      "tx_hash": "2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u/trades?from=2026-12-12T00%3A00&per_page=300&to=2026-12-13T00%3A00",
+      "source_fetched_at": "2026-12-13T04:36:43.442Z"
+    },
+    "tier": {
+      "confidence": 0.98,
+      "tier": "exact_trade",
+      "result_type": "point",
+      "price_usd": 38.386172652169975,
+      "context": [
+        "pool_list_incomplete"
+      ],
+      "evidence": [
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u/trades?from=2026-12-12T00%3A00&per_page=300&to=2026-12-13T00%3A00",
+          "fetched_at": "2026-12-13T04:36:43.442Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+          "fetched_at": "2026-12-13T04:36:46.182Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/info",
+          "fetched_at": "2026-12-13T04:35:33.188Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=1",
+          "fetched_at": "2026-12-13T04:35:33.668Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=2",
+          "fetched_at": "2026-12-13T04:35:34.091Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=3",
+          "fetched_at": "2026-12-13T04:35:34.500Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=4",
+          "fetched_at": "2026-12-13T04:35:34.844Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=5",
+          "fetched_at": "2026-12-13T04:35:35.261Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=6",
+          "fetched_at": "2026-12-13T04:35:35.733Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=7",
+          "fetched_at": "2026-12-13T04:35:36.242Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=8",
+          "fetched_at": "2026-12-13T04:35:36.570Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=9",
+          "fetched_at": "2026-12-13T04:35:36.902Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=10",
+          "fetched_at": "2026-12-13T04:35:37.330Z"
+        },
+        {
+          "url": "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+          "fetched_at": "2026-12-13T04:36:44.060Z"
+        }
+      ],
+      "reason": "Priced at $38.386172652169975: CoinGecko wallet trade with the same transaction hash and mint.",
+      "evidence_urls": [
+        "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u/trades?from=2026-12-12T00%3A00&per_page=300&to=2026-12-13T00%3A00",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=2",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=3",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=4",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=5",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=6",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=9",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=10"
+      ]
+    },
+    "decision": {
+      "category": "swap",
+      "price_usd": 38.386172652169975,
+      "tier_used": "exact_trade",
+      "confidence": 0.98,
+      "escalate": false,
+      "reason": "Priced at $38.386172652169975: CoinGecko wallet trade with the same transaction hash and mint.",
+      "evidence_urls": [
+        "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u/trades?from=2026-12-12T00%3A00&per_page=300&to=2026-12-13T00%3A00",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=2",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=3",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=4",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=5",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=6",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=9",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=10"
+      ]
+    },
+    "classification": {
+      "category": "swap",
+      "status": "confirmed",
+      "wallet_signed": true,
+      "wallet_token_changes": [
+        {
+          "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+          "amount": "-145367.995666"
+        },
+        {
+          "mint": "So11111111111111111111111111111111111111111",
+          "amount": "0.014990666"
+        }
+      ],
+      "programs": [
+        {
+          "id": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+          "label": "Associated Token Account"
+        },
+        {
+          "id": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+          "label": "Jupiter v6"
+        },
+        {
+          "id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "label": "SPL Token"
+        },
+        {
+          "id": "11111111111111111111111111111111",
+          "label": "System Program"
+        },
+        {
+          "id": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+          "label": "Raydium CPMM"
+        },
+        {
+          "id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "label": "Token-2022"
+        },
+        {
+          "id": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+          "label": "Meteora DLMM"
+        },
+        {
+          "id": "DRVSpZ2YUYYKgZP8XtLhAGtT1zYSCKzeHfb4DgRnrgqD"
+        },
+        {
+          "id": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG"
+        }
+      ],
+      "block_time": 1797064853,
+      "token_programs": {
+        "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "So11111111111111111111111111111111111111112": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+      },
+      "source_urls": [
+        "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7"
+      ],
+      "evidence": [
+        {
+          "url": "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+          "fetched_at": "2026-12-13T04:36:44.060Z"
+        }
+      ]
+    },
+    "trace": [
+      {
+        "tool": "tx_details",
+        "input": {
+          "signature": "2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7"
+        },
+        "result": {
+          "category": "swap",
+          "status": "confirmed",
+          "wallet_signed": true,
+          "wallet_token_changes": [
+            {
+              "mint": "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL",
+              "amount": "-145367.995666"
+            },
+            {
+              "mint": "So11111111111111111111111111111111111111111",
+              "amount": "0.014990666"
+            }
+          ],
+          "programs": [
+            {
+              "id": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+              "label": "Associated Token Account"
+            },
+            {
+              "id": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
+              "label": "Jupiter v6"
+            },
+            {
+              "id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+              "label": "SPL Token"
+            },
+            {
+              "id": "11111111111111111111111111111111",
+              "label": "System Program"
+            },
+            {
+              "id": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+              "label": "Raydium CPMM"
+            },
+            {
+              "id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+              "label": "Token-2022"
+            },
+            {
+              "id": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+              "label": "Meteora DLMM"
+            },
+            {
+              "id": "DRVSpZ2YUYYKgZP8XtLhAGtT1zYSCKzeHfb4DgRnrgqD"
+            },
+            {
+              "id": "cpamdpZCGKUy5JxQXB4dcpGPiikHawvSWAd6mEn1sGG"
+            }
+          ],
+          "block_time": 1797064853,
+          "token_programs": {
+            "Fh9wRZe64RfyriT9ooqhniV88dFFo4khwGFAqKmoXEDL": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+            "So11111111111111111111111111111111111111112": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+          },
+          "source_urls": [
+            "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7"
+          ],
+          "evidence": [
+            {
+              "url": "https://solscan.io/tx/2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+              "fetched_at": "2026-12-13T04:36:44.060Z"
+            }
+          ]
+        }
+      },
+      {
+        "tool": "scaled_amount_check",
+        "input": {
+          "mint": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+          "time": "2026-12-12T08:40:53Z"
+        },
+        "result": {
+          "status": "ok",
+          "multiplier": 1,
+          "evidence": []
+        }
+      },
+      {
+        "tool": "trades_near",
+        "input": {
+          "mint": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+          "time": "2026-12-12T08:40:53Z",
+          "half": 60
+        },
+        "result": {
+          "mint": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+          "half_width_seconds": 60,
+          "raw_rows": [
+            {
+              "id": "solana_480541859_DydtLjAw7CXeVE3waVJGXM9pGMdY3w5Kse2ZjiFvdPWiHqXNHx18tKjJwmawbf1zJg7nUab2d363EM3fiUaPQYd_3_1797064901",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
+                "pool_dex": "meteora",
+                "block_number": 480541859,
+                "block_timestamp": "2026-12-12T08:41:39Z",
+                "tx_hash": "DydtLjAw7CXeVE3waVJGXM9pGMdY3w5Kse2ZjiFvdPWiHqXNHx18tKjJwmawbf1zJg7nUab2d363EM3fiUaPQYd",
+                "tx_from_address": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+                "kind": "sell",
+                "from_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "to_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "from_token_amount": "0.11905778",
+                "to_token_amount": "4.544791",
+                "price_from_in_usd": "38.246412372481683156199420293968937379936205541549064175829347",
+                "price_to_in_usd": "1.0019235098010453646207581693842586986008920995526158823740748",
+                "price_from_in_currency_token": "0.662126257963239",
+                "price_to_in_currency_token": "0.0173454142011834",
+                "volume_in_usd": "4.55353295003220228724049621748688907341422117340052934185177171266966",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541859_DydtLjAw7CXeVE3waVJGXM9pGMdY3w5Kse2ZjiFvdPWiHqXNHx18tKjJwmawbf1zJg7nUab2d363EM3fiUaPQYd_0_1797064901",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+                "pool_dex": "raydium",
+                "block_number": 480541859,
+                "block_timestamp": "2026-12-12T08:41:39Z",
+                "tx_hash": "DydtLjAw7CXeVE3waVJGXM9pGMdY3w5Kse2ZjiFvdPWiHqXNHx18tKjJwmawbf1zJg7nUab2d363EM3fiUaPQYd",
+                "tx_from_address": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+                "kind": "buy",
+                "from_token_address": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V",
+                "to_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "from_token_amount": "272434.165733",
+                "to_token_amount": "0.11905778",
+                "price_from_in_usd": "0.000017224042350798089985217671118950019020952382236173822470909415",
+                "price_to_in_usd": "38.5044413807619621537833249436010503880766716333014121117247626",
+                "price_from_in_currency_token": "0.000000298184587816133",
+                "price_to_in_currency_token": "0.666593285616308",
+                "volume_in_usd": "4.692417608389537771852638533700317038897643701630944298835855137340076195",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541495_giMAR7fU6n5u85Yfu6ntPNnKFuQ4erwbnFkMnQ77FFNAtP2dofx9tt4MukfQkbuVXVPuHKQ9CzCm7P4AurGEpUu_11_1797064831",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+                "pool_dex": "raydium",
+                "block_number": 480541495,
+                "block_timestamp": "2026-12-12T08:40:21Z",
+                "tx_hash": "giMAR7fU6n5u85Yfu6ntPNnKFuQ4erwbnFkMnQ77FFNAtP2dofx9tt4MukfQkbuVXVPuHKQ9CzCm7P4AurGEpUu",
+                "tx_from_address": "2qCe3m9K22cGH9UXhaHDafqk47zJLnwA1d13m8j5PBbB",
+                "kind": "sell",
+                "from_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "to_token_address": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V",
+                "from_token_amount": "0.01489242",
+                "to_token_amount": "32869.706357",
+                "price_from_in_usd": "38.4983038205120110759192413621854967797538319629116218824184011",
+                "price_to_in_usd": "0.0000172567105787186938586699364703970249435458305421024976206646403",
+                "price_from_in_currency_token": "0.666593285616308",
+                "price_to_in_currency_token": "0.000000298797771902586",
+                "volume_in_usd": "0.573332909782669483987241228447038535952741562201104295954165444909662",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541495_giMAR7fU6n5u85Yfu6ntPNnKFuQ4erwbnFkMnQ77FFNAtP2dofx9tt4MukfQkbuVXVPuHKQ9CzCm7P4AurGEpUu_6_1797064831",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
+                "pool_dex": "meteora",
+                "block_number": 480541495,
+                "block_timestamp": "2026-12-12T08:40:21Z",
+                "tx_hash": "giMAR7fU6n5u85Yfu6ntPNnKFuQ4erwbnFkMnQ77FFNAtP2dofx9tt4MukfQkbuVXVPuHKQ9CzCm7P4AurGEpUu",
+                "tx_from_address": "2qCe3m9K22cGH9UXhaHDafqk47zJLnwA1d13m8j5PBbB",
+                "kind": "buy",
+                "from_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "to_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "from_token_amount": "0.570776",
+                "to_token_amount": "0.01489242",
+                "price_from_in_usd": "1.0021224997577353093530352327795926826756178615735320680330435",
+                "price_to_in_usd": "38.4079600173592359325215671298853308914985363539586458779312659",
+                "price_from_in_currency_token": "0.0173516249655555",
+                "price_to_in_currency_token": "0.665028994034543",
+                "volume_in_usd": "0.571987471921721128931288038025004793046858460557494339663628436756",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541485_5KfsjVovVsUyVGdXXqwTk2iuUJ7xHRwghNhbPabvUhy2U5ktt5RKA6SHYmNvybC2Zzba6ow7JXpJB92LrvvdDoxZ_3_1797064825",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
+                "pool_dex": "meteora",
+                "block_number": 480541485,
+                "block_timestamp": "2026-12-12T08:40:19Z",
+                "tx_hash": "5KfsjVovVsUyVGdXXqwTk2iuUJ7xHRwghNhbPabvUhy2U5ktt5RKA6SHYmNvybC2Zzba6ow7JXpJB92LrvvdDoxZ",
+                "tx_from_address": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+                "kind": "sell",
+                "from_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "to_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "from_token_amount": "0.06086816",
+                "to_token_amount": "2.323597",
+                "price_from_in_usd": "38.246389210987428415615993678397630702144181570685747197300326",
+                "price_to_in_usd": "1.0018894575594029431698188066041203113418663136876789600852032",
+                "price_from_in_currency_token": "0.661854387599195",
+                "price_to_in_currency_token": "0.0173377133647056",
+                "volume_in_usd": "2.32798733791665655079026080177569552919902438691355137012482781102016",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541485_5KfsjVovVsUyVGdXXqwTk2iuUJ7xHRwghNhbPabvUhy2U5ktt5RKA6SHYmNvybC2Zzba6ow7JXpJB92LrvvdDoxZ_0_1797064825",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+                "pool_dex": "raydium",
+                "block_number": 480541485,
+                "block_timestamp": "2026-12-12T08:40:19Z",
+                "tx_hash": "5KfsjVovVsUyVGdXXqwTk2iuUJ7xHRwghNhbPabvUhy2U5ktt5RKA6SHYmNvybC2Zzba6ow7JXpJB92LrvvdDoxZ",
+                "tx_from_address": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+                "kind": "buy",
+                "from_token_address": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V",
+                "to_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "from_token_amount": "139099.546109",
+                "to_token_amount": "0.06086816",
+                "price_from_in_usd": "0.0000172621620891662751781206287163471543838998718721753055387372332",
+                "price_to_in_usd": "38.5202345482543185390584913183507756487202748550843848583856476",
+                "price_from_in_currency_token": "0.000000298721995823883",
+                "price_to_in_currency_token": "0.666593285616308",
+                "volume_in_usd": "2.4011589114630160635067725820936004832742217147228410669167428551384856188",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541452_3m6KeShTW5VyqhYoG5dCEbvsfeQbzTtDZLPeTbtQkvwmRvqESEdowdZRJ2VwCwHpcnmLoVn5PoZquZkxCaN2FFz7_213_1797064828",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
+                "pool_dex": "meteora",
+                "block_number": 480541452,
+                "block_timestamp": "2026-12-12T08:40:11Z",
+                "tx_hash": "3m6KeShTW5VyqhYoG5dCEbvsfeQbzTtDZLPeTbtQkvwmRvqESEdowdZRJ2VwCwHpcnmLoVn5PoZquZkxCaN2FFz7",
+                "tx_from_address": "AWxphAE7TqsvaEM5EwnjJVfP1pWFNTmGhgotGybuaZYP",
+                "kind": "sell",
+                "from_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "to_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "from_token_amount": "0.00120279",
+                "to_token_amount": "0.046005",
+                "price_from_in_usd": "38.3124617286275686888466556679790221816871034504693877812236628",
+                "price_to_in_usd": "1.0016703802320608965149982844606902200821396900065612625863536",
+                "price_from_in_currency_token": "0.663142779157859",
+                "price_to_in_currency_token": "0.0173377133647056",
+                "volume_in_usd": "0.046081845842575953343257868970888488089911431159190074929378009379212",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541452_3m6KeShTW5VyqhYoG5dCEbvsfeQbzTtDZLPeTbtQkvwmRvqESEdowdZRJ2VwCwHpcnmLoVn5PoZquZkxCaN2FFz7_28_1797064828",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "GAU1wjDrD2CTk6mPfwADiJxTFiGEGzmy1nxDMoVCT6dT",
+                "pool_dex": "meteora",
+                "block_number": 480541452,
+                "block_timestamp": "2026-12-12T08:40:11Z",
+                "tx_hash": "3m6KeShTW5VyqhYoG5dCEbvsfeQbzTtDZLPeTbtQkvwmRvqESEdowdZRJ2VwCwHpcnmLoVn5PoZquZkxCaN2FFz7",
+                "tx_from_address": "AWxphAE7TqsvaEM5EwnjJVfP1pWFNTmGhgotGybuaZYP",
+                "kind": "buy",
+                "from_token_address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+                "to_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "from_token_amount": "0.000001",
+                "to_token_amount": "0.00120279",
+                "price_from_in_usd": "47562.174834507862849334689511651640501254264621102297354559856",
+                "price_to_in_usd": "39.5432077374336817485833937862049926072440613889639427666461098",
+                "price_from_in_currency_token": "823.244223405776",
+                "price_to_in_currency_token": "0.684445517011096",
+                "volume_in_usd": "0.047562174834507862849334689511651640501254264621102297354559856",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541446_5MnqGzByWPxW3XMyaTiGiZyMCbAMiyD4fTbTofkw4qULLRd9YBaVb69VxbhLSNdcpsE9WqJXj35wW7jydYT8z2RS_215_1797064822",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
+                "pool_dex": "meteora",
+                "block_number": 480541446,
+                "block_timestamp": "2026-12-12T08:40:10Z",
+                "tx_hash": "5MnqGzByWPxW3XMyaTiGiZyMCbAMiyD4fTbTofkw4qULLRd9YBaVb69VxbhLSNdcpsE9WqJXj35wW7jydYT8z2RS",
+                "tx_from_address": "FMLRsr2t18QLMbyVSnF6kK9MS3qULAgCTnnKk5JETiXw",
+                "kind": "sell",
+                "from_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "to_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "from_token_amount": "0.00111837",
+                "to_token_amount": "0.042776",
+                "price_from_in_usd": "38.312408231552440449761030280993850546916291465952742092537119",
+                "price_to_in_usd": "1.001670282259241174827991347655837333154829714608663821087856",
+                "price_from_in_currency_token": "0.663141918049167",
+                "price_to_in_currency_token": "0.0173377133647056",
+                "volume_in_usd": "0.04284744799392130282579924343535509263615477288677756817403073777603",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541446_5MnqGzByWPxW3XMyaTiGiZyMCbAMiyD4fTbTofkw4qULLRd9YBaVb69VxbhLSNdcpsE9WqJXj35wW7jydYT8z2RS_210_1797064822",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "GAU1wjDrD2CTk6mPfwADiJxTFiGEGzmy1nxDMoVCT6dT",
+                "pool_dex": "meteora",
+                "block_number": 480541446,
+                "block_timestamp": "2026-12-12T08:40:10Z",
+                "tx_hash": "5MnqGzByWPxW3XMyaTiGiZyMCbAMiyD4fTbTofkw4qULLRd9YBaVb69VxbhLSNdcpsE9WqJXj35wW7jydYT8z2RS",
+                "tx_from_address": "FMLRsr2t18QLMbyVSnF6kK9MS3qULAgCTnnKk5JETiXw",
+                "kind": "buy",
+                "from_token_address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+                "to_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "from_token_amount": "0.0000009",
+                "to_token_amount": "0.00111837",
+                "price_from_in_usd": "47562.17018247814070356932026899883528677936670381580185342576",
+                "price_to_in_usd": "38.275305278423350384940509716311599784786726767284413932273407",
+                "price_from_in_currency_token": "823.244223405776",
+                "price_to_in_currency_token": "0.662499710350956",
+                "volume_in_usd": "0.042805953164230326633212388242098951758101430033434221668083184",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541397_3faGmLY1L3sZXt8zizYZhyC7SRrdHLTNKTHCBNVfSRMdCAjgeeVqMnRZ6rQyiwagzXFB5m8J3QJbWpXBnTqKDTsF_47_1797064803",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+                "pool_dex": "raydium",
+                "block_number": 480541397,
+                "block_timestamp": "2026-12-12T08:40:00Z",
+                "tx_hash": "3faGmLY1L3sZXt8zizYZhyC7SRrdHLTNKTHCBNVfSRMdCAjgeeVqMnRZ6rQyiwagzXFB5m8J3QJbWpXBnTqKDTsF",
+                "tx_from_address": "2UnoP7dhp3GNJHV4ASMnd7gY72ZzmBsQWf4bNGrMki6Z",
+                "kind": "sell",
+                "from_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "to_token_address": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V",
+                "from_token_amount": "0.59982484",
+                "to_token_amount": "1329438.038376",
+                "price_from_in_usd": "38.500607535248011599014721548844062512450518811744847419253792",
+                "price_to_in_usd": "0.000017271484674713397358704149765078873551254755089079731144309798",
+                "price_from_in_currency_token": "0.666455800901586",
+                "price_to_in_currency_token": "0.000000298974013360889",
+                "volume_in_usd": "23.09362075473293291769714951067994198148063045417184322407831870579328",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541397_3faGmLY1L3sZXt8zizYZhyC7SRrdHLTNKTHCBNVfSRMdCAjgeeVqMnRZ6rQyiwagzXFB5m8J3QJbWpXBnTqKDTsF_44_1797064803",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "5CjfHvX8LhU3Phmu4fQWo91cHPtKGemFTC2xm7Us4Koc",
+                "pool_dex": "raydium-clmm",
+                "block_number": 480541397,
+                "block_timestamp": "2026-12-12T08:40:00Z",
+                "tx_hash": "3faGmLY1L3sZXt8zizYZhyC7SRrdHLTNKTHCBNVfSRMdCAjgeeVqMnRZ6rQyiwagzXFB5m8J3QJbWpXBnTqKDTsF",
+                "tx_from_address": "2UnoP7dhp3GNJHV4ASMnd7gY72ZzmBsQWf4bNGrMki6Z",
+                "kind": "buy",
+                "from_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "to_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "from_token_amount": "23.059092",
+                "to_token_amount": "0.59982484",
+                "price_from_in_usd": "1.0017644320506025942381219212984536529457504",
+                "price_to_in_usd": "38.5108729424786638293132024274424472846772893",
+                "price_from_in_currency_token": "0.0173397638939936",
+                "price_to_in_currency_token": "0.666593285616309",
+                "volume_in_usd": "23.0997782009825938759755232904378022410121294826368",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541394_38pWHpkGmBuConFXm4tjw63Z8CYcoHQbgYWZTWi3Br9edXnKzTKX7nSpX9cmjReYWhtn7D5XAA1yWYfNBCttJAQK_510_1797064801",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+                "pool_dex": "raydium",
+                "block_number": 480541394,
+                "block_timestamp": "2026-12-12T08:39:59Z",
+                "tx_hash": "38pWHpkGmBuConFXm4tjw63Z8CYcoHQbgYWZTWi3Br9edXnKzTKX7nSpX9cmjReYWhtn7D5XAA1yWYfNBCttJAQK",
+                "tx_from_address": "4s9YZWojH2hCMyPC5F1cS2vvQScgGmkRwSQYaqCd3rme",
+                "kind": "sell",
+                "from_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "to_token_address": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V",
+                "from_token_amount": "0.90928933",
+                "to_token_amount": "2041456.676715",
+                "price_from_in_usd": "38.500228345052823770987626042267126636139385980636069586412756",
+                "price_to_in_usd": "0.000017095405901646083033791636251792241033574678519895034406131072",
+                "price_from_in_currency_token": "0.666449237018016",
+                "price_to_in_currency_token": "0.00000029592604276409",
+                "volume_in_usd": "35.00784683672009094132941192226362726000033606494396468806263200669348",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541394_38pWHpkGmBuConFXm4tjw63Z8CYcoHQbgYWZTWi3Br9edXnKzTKX7nSpX9cmjReYWhtn7D5XAA1yWYfNBCttJAQK_56_1797064801",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "5CjfHvX8LhU3Phmu4fQWo91cHPtKGemFTC2xm7Us4Koc",
+                "pool_dex": "raydium-clmm",
+                "block_number": 480541394,
+                "block_timestamp": "2026-12-12T08:39:59Z",
+                "tx_hash": "38pWHpkGmBuConFXm4tjw63Z8CYcoHQbgYWZTWi3Br9edXnKzTKX7nSpX9cmjReYWhtn7D5XAA1yWYfNBCttJAQK",
+                "tx_from_address": "4s9YZWojH2hCMyPC5F1cS2vvQScgGmkRwSQYaqCd3rme",
+                "kind": "buy",
+                "from_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "to_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "from_token_amount": "34.948639",
+                "to_token_amount": "0.90928933",
+                "price_from_in_usd": "1.0017644320506025942381219212984536529457504",
+                "price_to_in_usd": "38.5029300836253531162871284598745771138356079",
+                "price_from_in_currency_token": "0.0173397638939936",
+                "price_to_in_currency_token": "0.666455800901586",
+                "volume_in_usd": "35.0103034987765397984916030654460679750323173137056",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            }
+          ],
+          "observed_count": 14,
+          "nearest": [
+            {
+              "id": "solana_480541495_giMAR7fU6n5u85Yfu6ntPNnKFuQ4erwbnFkMnQ77FFNAtP2dofx9tt4MukfQkbuVXVPuHKQ9CzCm7P4AurGEpUu_11_1797064831",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+                "pool_dex": "raydium",
+                "block_number": 480541495,
+                "block_timestamp": "2026-12-12T08:40:21Z",
+                "tx_hash": "giMAR7fU6n5u85Yfu6ntPNnKFuQ4erwbnFkMnQ77FFNAtP2dofx9tt4MukfQkbuVXVPuHKQ9CzCm7P4AurGEpUu",
+                "tx_from_address": "2qCe3m9K22cGH9UXhaHDafqk47zJLnwA1d13m8j5PBbB",
+                "kind": "sell",
+                "from_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "to_token_address": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V",
+                "from_token_amount": "0.01489242",
+                "to_token_amount": "32869.706357",
+                "price_from_in_usd": "38.4983038205120110759192413621854967797538319629116218824184011",
+                "price_to_in_usd": "0.0000172567105787186938586699364703970249435458305421024976206646403",
+                "price_from_in_currency_token": "0.666593285616308",
+                "price_to_in_currency_token": "0.000000298797771902586",
+                "volume_in_usd": "0.573332909782669483987241228447038535952741562201104295954165444909662",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541495_giMAR7fU6n5u85Yfu6ntPNnKFuQ4erwbnFkMnQ77FFNAtP2dofx9tt4MukfQkbuVXVPuHKQ9CzCm7P4AurGEpUu_6_1797064831",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
+                "pool_dex": "meteora",
+                "block_number": 480541495,
+                "block_timestamp": "2026-12-12T08:40:21Z",
+                "tx_hash": "giMAR7fU6n5u85Yfu6ntPNnKFuQ4erwbnFkMnQ77FFNAtP2dofx9tt4MukfQkbuVXVPuHKQ9CzCm7P4AurGEpUu",
+                "tx_from_address": "2qCe3m9K22cGH9UXhaHDafqk47zJLnwA1d13m8j5PBbB",
+                "kind": "buy",
+                "from_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "to_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "from_token_amount": "0.570776",
+                "to_token_amount": "0.01489242",
+                "price_from_in_usd": "1.0021224997577353093530352327795926826756178615735320680330435",
+                "price_to_in_usd": "38.4079600173592359325215671298853308914985363539586458779312659",
+                "price_from_in_currency_token": "0.0173516249655555",
+                "price_to_in_currency_token": "0.665028994034543",
+                "volume_in_usd": "0.571987471921721128931288038025004793046858460557494339663628436756",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541485_5KfsjVovVsUyVGdXXqwTk2iuUJ7xHRwghNhbPabvUhy2U5ktt5RKA6SHYmNvybC2Zzba6ow7JXpJB92LrvvdDoxZ_0_1797064825",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+                "pool_dex": "raydium",
+                "block_number": 480541485,
+                "block_timestamp": "2026-12-12T08:40:19Z",
+                "tx_hash": "5KfsjVovVsUyVGdXXqwTk2iuUJ7xHRwghNhbPabvUhy2U5ktt5RKA6SHYmNvybC2Zzba6ow7JXpJB92LrvvdDoxZ",
+                "tx_from_address": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+                "kind": "buy",
+                "from_token_address": "9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V",
+                "to_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "from_token_amount": "139099.546109",
+                "to_token_amount": "0.06086816",
+                "price_from_in_usd": "0.0000172621620891662751781206287163471543838998718721753055387372332",
+                "price_to_in_usd": "38.5202345482543185390584913183507756487202748550843848583856476",
+                "price_from_in_currency_token": "0.000000298721995823883",
+                "price_to_in_currency_token": "0.666593285616308",
+                "volume_in_usd": "2.4011589114630160635067725820936004832742217147228410669167428551384856188",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541485_5KfsjVovVsUyVGdXXqwTk2iuUJ7xHRwghNhbPabvUhy2U5ktt5RKA6SHYmNvybC2Zzba6ow7JXpJB92LrvvdDoxZ_3_1797064825",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
+                "pool_dex": "meteora",
+                "block_number": 480541485,
+                "block_timestamp": "2026-12-12T08:40:19Z",
+                "tx_hash": "5KfsjVovVsUyVGdXXqwTk2iuUJ7xHRwghNhbPabvUhy2U5ktt5RKA6SHYmNvybC2Zzba6ow7JXpJB92LrvvdDoxZ",
+                "tx_from_address": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+                "kind": "sell",
+                "from_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "to_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "from_token_amount": "0.06086816",
+                "to_token_amount": "2.323597",
+                "price_from_in_usd": "38.246389210987428415615993678397630702144181570685747197300326",
+                "price_to_in_usd": "1.0018894575594029431698188066041203113418663136876789600852032",
+                "price_from_in_currency_token": "0.661854387599195",
+                "price_to_in_currency_token": "0.0173377133647056",
+                "volume_in_usd": "2.32798733791665655079026080177569552919902438691355137012482781102016",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            },
+            {
+              "id": "solana_480541452_3m6KeShTW5VyqhYoG5dCEbvsfeQbzTtDZLPeTbtQkvwmRvqESEdowdZRJ2VwCwHpcnmLoVn5PoZquZkxCaN2FFz7_213_1797064828",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
+                "pool_dex": "meteora",
+                "block_number": 480541452,
+                "block_timestamp": "2026-12-12T08:40:11Z",
+                "tx_hash": "3m6KeShTW5VyqhYoG5dCEbvsfeQbzTtDZLPeTbtQkvwmRvqESEdowdZRJ2VwCwHpcnmLoVn5PoZquZkxCaN2FFz7",
+                "tx_from_address": "AWxphAE7TqsvaEM5EwnjJVfP1pWFNTmGhgotGybuaZYP",
+                "kind": "sell",
+                "from_token_address": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+                "to_token_address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+                "from_token_amount": "0.00120279",
+                "to_token_amount": "0.046005",
+                "price_from_in_usd": "38.3124617286275686888466556679790221816871034504693877812236628",
+                "price_to_in_usd": "1.0016703802320608965149982844606902200821396900065612625863536",
+                "price_from_in_currency_token": "0.663142779157859",
+                "price_to_in_currency_token": "0.0173377133647056",
+                "volume_in_usd": "0.046081845842575953343257868970888488089911431159190074929378009379212",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "source_fetched_at": "2026-12-13T04:36:46.182Z"
+            }
+          ],
+          "count": 5,
+          "median_usd": 38.40796001735924,
+          "spread": 1.0071600311275453,
+          "max_offset_seconds": 42,
+          "accepted": true,
+          "failed_checks": [],
+          "dropped_pools": [],
+          "pools": [
+            "3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+            "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme"
+          ],
+          "sampled": false,
+          "excluded_tx": "2U4XJzgs8CSwE5mNziBhekFShUb1XUbN4bUi2ier9sZVrVpHxiFAG5gH2s5d3knyM9PSYdQLMx4pag733Cr5tTu7",
+          "evidence": [
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42",
+              "fetched_at": "2026-12-13T04:36:46.182Z"
+            }
+          ],
+          "source_urls": [
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/trades/range?from=2026-12-12T08%3A39&per_page=300&to=2026-12-12T08%3A42"
+          ]
+        }
+      },
+      {
+        "tool": "token_profile",
+        "input": {
+          "mint": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf"
+        },
+        "result": {
+          "status": "indexed",
+          "mint": "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf",
+          "name": "Coinbase Wrapped LTC",
+          "symbol": "cbLTC",
+          "coingecko_coin_id": null,
+          "pools": [
+            {
+              "address": "5CjfHvX8LhU3Phmu4fQWo91cHPtKGemFTC2xm7Us4Koc",
+              "reserve_usd": 55482.9329,
+              "created_at": "2026-09-25T18:11:31Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5CjfHvX8LhU3Phmu4fQWo91cHPtKGemFTC2xm7Us4Koc",
+              "name": "cbLTC / USDC",
+              "volume_24h_usd": 115835.499359042,
+              "price_usd": 39.6196650032,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+              "reserve_usd": 7549.2984,
+              "created_at": "2026-12-12T02:06:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3nMTumDBJdTiQ2VzQaPbp8MpZTPEcpzEU8YzNzFkyKb3",
+              "name": "cbLTC / bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins",
+              "volume_24h_usd": 219992.37852403,
+              "price_usd": 39.8024203774,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "YX55Rr5rpeE6yryKPc9XiyfQTVu3X9VG5XaL9Vz3HCw",
+              "reserve_usd": 11897.1679,
+              "created_at": "2026-10-18T20:10:02Z",
+              "url": "https://www.geckoterminal.com/solana/pools/YX55Rr5rpeE6yryKPc9XiyfQTVu3X9VG5XaL9Vz3HCw",
+              "name": "cbLTC / DOGE",
+              "volume_24h_usd": 35237.3899731334,
+              "price_usd": 39.7628060661,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "GAU1wjDrD2CTk6mPfwADiJxTFiGEGzmy1nxDMoVCT6dT",
+              "reserve_usd": 3489.1619,
+              "created_at": "2026-12-01T06:52:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GAU1wjDrD2CTk6mPfwADiJxTFiGEGzmy1nxDMoVCT6dT",
+              "name": "cbLTC / cbBTC",
+              "volume_24h_usd": 15799.0510594619,
+              "price_usd": 39.1926450758,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "5aSYdvaQQSriLDM8JnpqaiiVkynPcQxBc2qQfsLyUycL",
+              "reserve_usd": 3540.8703,
+              "created_at": "2026-10-31T06:15:15Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5aSYdvaQQSriLDM8JnpqaiiVkynPcQxBc2qQfsLyUycL",
+              "name": "cbLTC / JLP",
+              "volume_24h_usd": 6591.3327340812,
+              "price_usd": 39.6738365997,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
+              "reserve_usd": 324.1642,
+              "created_at": "2026-09-25T18:22:21Z",
+              "url": "https://www.geckoterminal.com/solana/pools/ECf68g38XhDqTAJoaknZs3E4TpFun3cm9fLxmKrwoFme",
+              "name": "cbLTC / USDC",
+              "volume_24h_usd": 48034.6605138007,
+              "price_usd": 40.046236198,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "ADH8bBKpf6wnbYFdAFBDe3e3vfrhmnRjPoir5YGRH9iM",
+              "reserve_usd": 1796.1822,
+              "created_at": "2026-09-25T17:40:43Z",
+              "url": "https://www.geckoterminal.com/solana/pools/ADH8bBKpf6wnbYFdAFBDe3e3vfrhmnRjPoir5YGRH9iM",
+              "name": "cbLTC / SOL",
+              "volume_24h_usd": 8520.5562728103,
+              "price_usd": 39.9135125771,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "2TAqsBbcnRdWDqFWTFMJUQp8Xft3qFUja1QromCdjrsf",
+              "reserve_usd": 2517.823,
+              "created_at": "2026-12-12T18:03:47Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2TAqsBbcnRdWDqFWTFMJUQp8Xft3qFUja1QromCdjrsf",
+              "name": "LIVM / cbLTC",
+              "volume_24h_usd": 3743.7787578044,
+              "price_usd": 39.655568270165475,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "12u3dvweTUZp6qG6yDGT7iZ1e3AwrgxGvqSqjscqewTm",
+              "reserve_usd": 4999.2822,
+              "created_at": "2026-12-12T18:49:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/12u3dvweTUZp6qG6yDGT7iZ1e3AwrgxGvqSqjscqewTm",
+              "name": "LCAT / cbLTC",
+              "volume_24h_usd": 1707.4261099254,
+              "price_usd": 39.59838465693968,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "GMfvNGZWNXSeuBxPHcLuoTyQ5zsTbTb5xCH5azb8wKUr",
+              "reserve_usd": 2556.4153,
+              "created_at": "2026-12-12T22:49:59Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GMfvNGZWNXSeuBxPHcLuoTyQ5zsTbTb5xCH5azb8wKUr",
+              "name": "Ł / cbLTC",
+              "volume_24h_usd": 3142.7169912827,
+              "price_usd": 40.4576409513011,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "8b6B4PZoLXTyp5jJBuXLHVsuvmrtrqF8Z8Cynii3ikdm",
+              "reserve_usd": 6001.5241,
+              "created_at": "2026-09-25T17:56:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8b6B4PZoLXTyp5jJBuXLHVsuvmrtrqF8Z8Cynii3ikdm",
+              "name": "cbLTC / LESTER",
+              "volume_24h_usd": 1276.8392563551,
+              "price_usd": 39.6847956492,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "ged2aq3gNVt8tS8SqKJWUkrgnFxbcgagcanURqK8iFv",
+              "reserve_usd": 1844.6872,
+              "created_at": "2026-12-12T10:20:28Z",
+              "url": "https://www.geckoterminal.com/solana/pools/ged2aq3gNVt8tS8SqKJWUkrgnFxbcgagcanURqK8iFv",
+              "name": "bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins / cbLTC",
+              "volume_24h_usd": 2564.5867287343,
+              "price_usd": 39.19425192688348,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "AdmKDApV6UfGX5LqWryEqCt2maUk6TE82rN7bRDnhnnP",
+              "reserve_usd": 4984.1717,
+              "created_at": "2026-12-12T18:54:10Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AdmKDApV6UfGX5LqWryEqCt2maUk6TE82rN7bRDnhnnP",
+              "name": "LESTER / cbLTC",
+              "volume_24h_usd": 728.9676224772,
+              "price_usd": 39.57411649853526,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "2Wiyg1h9EW83Hbz3BjjVTW69YVDisustNoGTWwqKjgMK",
+              "reserve_usd": 2503.2016,
+              "created_at": "2026-12-12T22:59:23Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2Wiyg1h9EW83Hbz3BjjVTW69YVDisustNoGTWwqKjgMK",
+              "name": "Ł / cbLTC",
+              "volume_24h_usd": 1078.6083630003,
+              "price_usd": 39.55664180313874,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "9osjQfEGFp2QgwuCY6LCWW94j85rxGXLWXVv2fNY3knf",
+              "reserve_usd": 378.3881,
+              "created_at": "2026-09-25T17:36:35Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9osjQfEGFp2QgwuCY6LCWW94j85rxGXLWXVv2fNY3knf",
+              "name": "cbLTC / SOL",
+              "volume_24h_usd": 5748.065952329,
+              "price_usd": 39.6816405511,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "GJxsWe1pv7sHZ8jCH2pMahKdqndgeUPZ2doTaJWmjbrg",
+              "reserve_usd": 1723.0611,
+              "created_at": "2026-12-12T22:50:14Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GJxsWe1pv7sHZ8jCH2pMahKdqndgeUPZ2doTaJWmjbrg",
+              "name": "Ł / cbLTC",
+              "volume_24h_usd": 337.8641067557,
+              "price_usd": 39.518562280907254,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "E2tqKJtNMQK1begLYPVt2zZPKWYWaTwJfcr8HaJnr1Ao",
+              "reserve_usd": 4000.703,
+              "created_at": "2026-09-25T17:58:46Z",
+              "url": "https://www.geckoterminal.com/solana/pools/E2tqKJtNMQK1begLYPVt2zZPKWYWaTwJfcr8HaJnr1Ao",
+              "name": "cbLTC / CHIKUN",
+              "volume_24h_usd": 111.782970375,
+              "price_usd": 39.7437865931,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "9iEs8ftvBMCtFxPAVakh4JKbFZM4HxAETkyw4HvNYadK",
+              "reserve_usd": 1580.8262,
+              "created_at": "2026-12-12T10:30:51Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9iEs8ftvBMCtFxPAVakh4JKbFZM4HxAETkyw4HvNYadK",
+              "name": "bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins / cbLTC",
+              "volume_24h_usd": 112.4940439656,
+              "price_usd": 38.301168124016456,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "8S2UZrnww17gVekRixKosz8enjeiJsH43PP7yjXdytqg",
+              "reserve_usd": 2514.5357,
+              "created_at": "2026-12-12T06:15:34Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8S2UZrnww17gVekRixKosz8enjeiJsH43PP7yjXdytqg",
+              "name": "stablecoi / cbLTC",
+              "volume_24h_usd": 60.0591189664,
+              "price_usd": 39.2496112752098,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "9GBfMSmuMEnjjgqsm9ZDZroecFt7Q5N8XPUN9eGdLgv1",
+              "reserve_usd": 2486.2395,
+              "created_at": "2026-10-09T13:48:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9GBfMSmuMEnjjgqsm9ZDZroecFt7Q5N8XPUN9eGdLgv1",
+              "name": "cbLTC / LCAT",
+              "volume_24h_usd": 50.831625865,
+              "price_usd": 39.7075199416,
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "address": "8rTgGnGX8WRJygiReweqo8jfyNrqn8VAKfFpx5NU9dRz",
+              "reserve_usd": 5915.3613,
+              "created_at": "2026-09-26T02:15:35Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8rTgGnGX8WRJygiReweqo8jfyNrqn8VAKfFpx5NU9dRz",
+              "name": "LTCat / cbLTC",
+              "volume_24h_usd": 17.8507095326,
+              "price_usd": 37.95587730548507,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "4pNPaT3MeXXeftnAkR63eXXxHSdyfvoBXArzACNBGZFZ",
+              "reserve_usd": 3000.8701,
+              "created_at": "2026-09-25T17:39:39Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4pNPaT3MeXXeftnAkR63eXXxHSdyfvoBXArzACNBGZFZ",
+              "name": "cbLTC / LMC",
+              "volume_24h_usd": 4.4096823333,
+              "price_usd": 39.5411396597,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "DoZH9kPTvdw9cYFHsQK1MF6gyxHSKsuoxATxKJAvUsSc",
+              "reserve_usd": 3187.6397,
+              "created_at": "2026-09-25T17:36:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DoZH9kPTvdw9cYFHsQK1MF6gyxHSKsuoxATxKJAvUsSc",
+              "name": "cbLTC / LESTER",
+              "volume_24h_usd": 0.3205310681,
+              "price_usd": 39.0822166716,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "36nBXz4ufsoLPdDUVzUS7JYgcirE3acsXb6fiCCo6HzR",
+              "reserve_usd": 2.3235,
+              "created_at": "2026-12-12T14:54:00Z",
+              "url": "https://www.geckoterminal.com/solana/pools/36nBXz4ufsoLPdDUVzUS7JYgcirE3acsXb6fiCCo6HzR",
+              "name": "PEPE / cbLTC",
+              "volume_24h_usd": 0.06995224841,
+              "price_usd": 39.9571284389,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "6KrAKv6Kj58nymjy1u7eMS8bxpNN6fnzP4MiZNHZgMPE",
+              "reserve_usd": 118852.6251,
+              "created_at": "2026-09-25T17:49:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6KrAKv6Kj58nymjy1u7eMS8bxpNN6fnzP4MiZNHZgMPE",
+              "name": "cbLTC / USDC",
+              "volume_24h_usd": 0,
+              "price_usd": 70.0191712722,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "9ABBycUC17ZcDpSAbSf445CMaj8U4QQfB1TAcbcsH1yq",
+              "reserve_usd": 18157.7493,
+              "created_at": "2026-11-09T22:01:31Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9ABBycUC17ZcDpSAbSf445CMaj8U4QQfB1TAcbcsH1yq",
+              "name": "LESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 51.7311762966,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "8SHwxEsgpxcLpvoz4E7riDsCcrigFt3Dgn7F3kGGCxHt",
+              "reserve_usd": 13294.5053,
+              "created_at": "2026-11-09T22:01:05Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8SHwxEsgpxcLpvoz4E7riDsCcrigFt3Dgn7F3kGGCxHt",
+              "name": "LESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.443863743,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "qPZHkso3mAXUZA7K53wivbnT17jvaUqgCACNFToTypq",
+              "reserve_usd": 16361.5175,
+              "created_at": "2026-11-08T16:12:09Z",
+              "url": "https://www.geckoterminal.com/solana/pools/qPZHkso3mAXUZA7K53wivbnT17jvaUqgCACNFToTypq",
+              "name": "GARLICOIN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 50.2317401939,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "G75e7UhqvoFQdrvjAMLo3MPgDJK8E2YKujwtvrhQmtXw",
+              "reserve_usd": 16275.6046,
+              "created_at": "2026-11-03T10:31:42Z",
+              "url": "https://www.geckoterminal.com/solana/pools/G75e7UhqvoFQdrvjAMLo3MPgDJK8E2YKujwtvrhQmtXw",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 50.5263119904,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "47sAiNLGQLcccXVSdNmceDqWPt3WV1W32j1sxVemvDqP",
+              "reserve_usd": 11964.8604,
+              "created_at": "2026-12-02T21:13:36Z",
+              "url": "https://www.geckoterminal.com/solana/pools/47sAiNLGQLcccXVSdNmceDqWPt3WV1W32j1sxVemvDqP",
+              "name": "NSETUP / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 42.0641239962,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "3WsEoidnpAoKkaZ1igmNptLTiid81PmL8TVKLxa7E65t",
+              "reserve_usd": 18825.5264,
+              "created_at": "2026-10-29T01:17:55Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3WsEoidnpAoKkaZ1igmNptLTiid81PmL8TVKLxa7E65t",
+              "name": "FLOATLITE / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.2006943067,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "DLc6PkSSHDt8N6cDPTAyinQPLCF5sHQCChuUpx9JMqit",
+              "reserve_usd": 16167.0099,
+              "created_at": "2026-11-08T18:21:46Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DLc6PkSSHDt8N6cDPTAyinQPLCF5sHQCChuUpx9JMqit",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 50.2779209175,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "HufGPRZTQ2sKAVKq8mHZyhJfdre6tUFxYfL3M7FYA6ah",
+              "reserve_usd": 19884.2234,
+              "created_at": "2026-09-25T17:21:51Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HufGPRZTQ2sKAVKq8mHZyhJfdre6tUFxYfL3M7FYA6ah",
+              "name": "cbLTC / SOL",
+              "volume_24h_usd": 0,
+              "price_usd": 77.2915264536,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "Gu9jBXrHHw6Q5pEM7b9GnFMD6q4PCosdwJWHP25ia4fZ",
+              "reserve_usd": 9066.7087,
+              "created_at": "2026-10-27T20:48:15Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Gu9jBXrHHw6Q5pEM7b9GnFMD6q4PCosdwJWHP25ia4fZ",
+              "name": "Chinu / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 56.308760677,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "7LY3xEAjF6KHAYQqN2epjNUbHuNBAa4jAvcxqXhvJa4f",
+              "reserve_usd": 7000.2151,
+              "created_at": "2026-09-25T18:11:26Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7LY3xEAjF6KHAYQqN2epjNUbHuNBAa4jAvcxqXhvJa4f",
+              "name": "cbLTC / USDC",
+              "volume_24h_usd": 0,
+              "price_usd": 71.5802801291,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "HYyNh5z77EMj77aTzP4Lexw1K4KgGD4R7PAwfyJ3HN5A",
+              "reserve_usd": 5251.4482,
+              "created_at": "2026-10-17T06:40:54Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HYyNh5z77EMj77aTzP4Lexw1K4KgGD4R7PAwfyJ3HN5A",
+              "name": "cbLTC / DOGE",
+              "volume_24h_usd": 0,
+              "price_usd": 59.1793593184,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "CH11eJtCRSnF9cfKm6CrGbaPRTUnynkLFb7RSAbzDCSg",
+              "reserve_usd": 2737.5714,
+              "created_at": "2026-12-12T02:24:05Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CH11eJtCRSnF9cfKm6CrGbaPRTUnynkLFb7RSAbzDCSg",
+              "name": "CRYPTOLESS / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 38.0799046641,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "33cDEEpEr7CCuMkZD3Pz3dMqjT2aQh2NPcDqAGK3fawo",
+              "reserve_usd": 2695.5305,
+              "created_at": "2026-12-11T21:02:29Z",
+              "url": "https://www.geckoterminal.com/solana/pools/33cDEEpEr7CCuMkZD3Pz3dMqjT2aQh2NPcDqAGK3fawo",
+              "name": "LESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 38.4375053147,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "B5tA18o8ZMum36RZfPt8ysx6ru3q7S4hJjBssn8V8U19",
+              "reserve_usd": 3170.6243,
+              "created_at": "2026-09-25T17:38:07Z",
+              "url": "https://www.geckoterminal.com/solana/pools/B5tA18o8ZMum36RZfPt8ysx6ru3q7S4hJjBssn8V8U19",
+              "name": "cbLTC / LITECAT",
+              "volume_24h_usd": 0,
+              "price_usd": 40.8606122251,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "8aZn1TEPTyMyaHfRFGDanYfbsuuoJpB6Bd1XzBx8a9pp",
+              "reserve_usd": 4453.6775,
+              "created_at": "2026-10-27T21:12:24Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8aZn1TEPTyMyaHfRFGDanYfbsuuoJpB6Bd1XzBx8a9pp",
+              "name": "cbLTC / USDC",
+              "volume_24h_usd": 0,
+              "price_usd": 56.872287616,
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "address": "G11UoNV581Ztu6TqyTVpgx75pbXVcMEfTAacuuqNSN8o",
+              "reserve_usd": 2616.2545,
+              "created_at": "2026-12-11T15:54:21Z",
+              "url": "https://www.geckoterminal.com/solana/pools/G11UoNV581Ztu6TqyTVpgx75pbXVcMEfTAacuuqNSN8o",
+              "name": "GM / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 38.5605263667,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "DmCX6YrdUvG9VnVLQjiWAXExUr47qe4rG2fwHBmPhjbf",
+              "reserve_usd": 2551.6435,
+              "created_at": "2026-12-12T01:56:47Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DmCX6YrdUvG9VnVLQjiWAXExUr47qe4rG2fwHBmPhjbf",
+              "name": "pve / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.19318400458808,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "9Kj3SDBGZtePYdqEhrZtaoECE6g98wTCggZNy6aitV9S",
+              "reserve_usd": 2483.1609,
+              "created_at": "2026-12-11T15:54:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9Kj3SDBGZtePYdqEhrZtaoECE6g98wTCggZNy6aitV9S",
+              "name": "GM / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 37.7823981907919,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "EvxEe4QTTtooqWCjjmpQzsoDFjWAaMwcCoRPVd9aC3yg",
+              "reserve_usd": 2657.3747,
+              "created_at": "2026-12-08T18:41:38Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EvxEe4QTTtooqWCjjmpQzsoDFjWAaMwcCoRPVd9aC3yg",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 35.3937843373,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "GYE2BJmJoceCMYHWxZ3NTrkUpd8JWFU79oDkUKBt5D5N",
+              "reserve_usd": 2458.104,
+              "created_at": "2026-12-12T01:57:37Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GYE2BJmJoceCMYHWxZ3NTrkUpd8JWFU79oDkUKBt5D5N",
+              "name": "[invalid] / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 38.538111774957216,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "GfZdskBzK7GaCjoLx6QSrwTBNyKDgpZQpcKjjJ7Sicqr",
+              "reserve_usd": 2444.0267,
+              "created_at": "2026-12-12T01:57:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GfZdskBzK7GaCjoLx6QSrwTBNyKDgpZQpcKjjJ7Sicqr",
+              "name": "bnbxrpsolanat / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 38.58176858471996,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "B9sDXpP3DdTCymKTtHASkZMPkW65cgcTQoaqfmoNvmvy",
+              "reserve_usd": 2408.6463,
+              "created_at": "2026-12-12T03:23:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/B9sDXpP3DdTCymKTtHASkZMPkW65cgcTQoaqfmoNvmvy",
+              "name": "JKC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 38.06528533245632,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "2moauEMftqJGfoTLw1oc5m1NvH1FMKiZ4kJWwZ2116X6",
+              "reserve_usd": 2579.661,
+              "created_at": "2026-12-08T20:01:57Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2moauEMftqJGfoTLw1oc5m1NvH1FMKiZ4kJWwZ2116X6",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 35.404991323,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "2g63K1hdeE3K11CeLf4Spa8oFSnFQXaZsLowqegLrZaJ",
+              "reserve_usd": 2399.0086,
+              "created_at": "2026-12-12T02:30:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2g63K1hdeE3K11CeLf4Spa8oFSnFQXaZsLowqegLrZaJ",
+              "name": "CRYPTO / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 38.100951849190615,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "BT5wiGGT96iAVfg8GVeZD84z7uEtfUKj2irh6E4rF4ek",
+              "reserve_usd": 2567.536,
+              "created_at": "2026-12-08T20:01:48Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BT5wiGGT96iAVfg8GVeZD84z7uEtfUKj2irh6E4rF4ek",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 34.6824432671,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "EeXBzusgT55BFvsCactpQCPq2RLNAaR3d9RsFqacdaP",
+              "reserve_usd": 2867.2151,
+              "created_at": "2026-10-02T21:38:32Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EeXBzusgT55BFvsCactpQCPq2RLNAaR3d9RsFqacdaP",
+              "name": "cbLTC / light",
+              "volume_24h_usd": 0,
+              "price_usd": 43.648363138,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "BdQJ6bqFbhiRKrWgAmo9pu1pccBq5Ks78d5huuVzQUgh",
+              "reserve_usd": 2274.1723,
+              "created_at": "2026-12-09T01:22:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BdQJ6bqFbhiRKrWgAmo9pu1pccBq5Ks78d5huuVzQUgh",
+              "name": "KERMIT / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 36.0322502358,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "7PEmZHeTEZfveLkXmd9ABu6yBayu7T3d3j55dr1Vrm7h",
+              "reserve_usd": 2693.5233,
+              "created_at": "2026-09-25T19:03:22Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7PEmZHeTEZfveLkXmd9ABu6yBayu7T3d3j55dr1Vrm7h",
+              "name": "cbLTC / CHIKUN",
+              "volume_24h_usd": 0,
+              "price_usd": 44.7090553037,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "GGZtz9nFa2KhzvDvBrCttAhW4DPTdA7aTxdJgBBVxFho",
+              "reserve_usd": 2663.9135,
+              "created_at": "2026-10-27T20:38:48Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GGZtz9nFa2KhzvDvBrCttAhW4DPTdA7aTxdJgBBVxFho",
+              "name": "DOCK / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.0061722535,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "D3Qtn1UwTCcBopHs9qpvzKvwviRiJbAjdXP2rFoJC3ww",
+              "reserve_usd": 2746.6883,
+              "created_at": "2026-11-29T04:13:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/D3Qtn1UwTCcBopHs9qpvzKvwviRiJbAjdXP2rFoJC3ww",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.6214298628,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "DnqDTRdP4ikSHtoa9Ez77ZSeadC9jAPXe1eFnNSDXnU",
+              "reserve_usd": 2695.1465,
+              "created_at": "2026-11-21T19:43:07Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DnqDTRdP4ikSHtoa9Ez77ZSeadC9jAPXe1eFnNSDXnU",
+              "name": "HOUSE / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.7289422675,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "34CDU1irVxnAwCc9xmt5ddzykyNN913uBx6UdSbEehMC",
+              "reserve_usd": 2609.2268,
+              "created_at": "2026-09-30T19:59:01Z",
+              "url": "https://www.geckoterminal.com/solana/pools/34CDU1irVxnAwCc9xmt5ddzykyNN913uBx6UdSbEehMC",
+              "name": "cbLTC / DS",
+              "volume_24h_usd": 0,
+              "price_usd": 41.8955128795,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "CapHcwEhvUYnm8sRRyfxxZWqnsaBTRQCQ3h28WZhz5Fa",
+              "reserve_usd": 2098.5617,
+              "created_at": "2026-12-03T21:04:02Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CapHcwEhvUYnm8sRRyfxxZWqnsaBTRQCQ3h28WZhz5Fa",
+              "name": "SWR / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 40.4329455174,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "DTx859xbkJabeYkgzizugAxBt2UQedyRBBJZpuKxFtFi",
+              "reserve_usd": 2574.7607,
+              "created_at": "2026-11-24T05:13:53Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DTx859xbkJabeYkgzizugAxBt2UQedyRBBJZpuKxFtFi",
+              "name": "PORK / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.8895305802,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "6YRj4kMW8JdA7ysnPoZotZEB4CKkq5rWNQxDLMAhzDZ1",
+              "reserve_usd": 3230.0618,
+              "created_at": "2026-09-25T22:52:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6YRj4kMW8JdA7ysnPoZotZEB4CKkq5rWNQxDLMAhzDZ1",
+              "name": "cbLTC / CHICKUN",
+              "volume_24h_usd": 0,
+              "price_usd": 53.9181215755,
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "address": "Ctyi5sBMRJw9TZdmYTN9MhypF2VjZ3JGftyABEnEhNM2",
+              "reserve_usd": 2620.9992,
+              "created_at": "2026-11-21T19:48:24Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Ctyi5sBMRJw9TZdmYTN9MhypF2VjZ3JGftyABEnEhNM2",
+              "name": "HOUSE / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.9131437919,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "HRJzaUXESj8ydZucF4q2PSiocK1CSokVRci4dN3u8oN5",
+              "reserve_usd": 2619.8925,
+              "created_at": "2026-11-15T14:59:24Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HRJzaUXESj8ydZucF4q2PSiocK1CSokVRci4dN3u8oN5",
+              "name": "BUCKAROO / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.6377061604,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "4M3AfvjonCh2VQo7V3SErFwGogQhaJGiqZGT2fSjXUmp",
+              "reserve_usd": 2546.9913,
+              "created_at": "2026-11-26T00:37:51Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4M3AfvjonCh2VQo7V3SErFwGogQhaJGiqZGT2fSjXUmp",
+              "name": "SI / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 42.375705148,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "EjycQTtigno3qL9anPc6g4JByNYRNWyPqdt6EpkdgHpz",
+              "reserve_usd": 2512.7108,
+              "created_at": "2026-11-26T15:18:05Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EjycQTtigno3qL9anPc6g4JByNYRNWyPqdt6EpkdgHpz",
+              "name": "Liteconers / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.0082924523,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "2r3wppMGZBzZKhyTSXad3KLZcGU1enQzZHDoYgCESnYP",
+              "reserve_usd": 2554.0276,
+              "created_at": "2026-11-17T18:32:31Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2r3wppMGZBzZKhyTSXad3KLZcGU1enQzZHDoYgCESnYP",
+              "name": "PUMPCAT / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.889710862,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "2En57cxBdo2Z4TvpJeyjb7dx943aGVxhusnTGHDpkw4u",
+              "reserve_usd": 2525.7291,
+              "created_at": "2026-11-30T01:51:01Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2En57cxBdo2Z4TvpJeyjb7dx943aGVxhusnTGHDpkw4u",
+              "name": "JKC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.9674147466,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "AwFFiqYSgM4J7kREVHNhWLKUQXasD5p2B13RqeZcja2J",
+              "reserve_usd": 2553.0259,
+              "created_at": "2026-11-21T19:43:54Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AwFFiqYSgM4J7kREVHNhWLKUQXasD5p2B13RqeZcja2J",
+              "name": "HOUSE / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 40.571901686,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "D7b4Wz87HTzTGYTT9x37k1eXGvtGFiiDQdwmxSZBNtof",
+              "reserve_usd": 2497.2272,
+              "created_at": "2026-11-30T16:44:43Z",
+              "url": "https://www.geckoterminal.com/solana/pools/D7b4Wz87HTzTGYTT9x37k1eXGvtGFiiDQdwmxSZBNtof",
+              "name": "BELIEVE / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 42.6507073465,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "2SLT3DfXHqDHwUtkQQm81J9iYMUzLMJzPH1xM3yuPBE9",
+              "reserve_usd": 2460.5156,
+              "created_at": "2026-11-18T14:39:02Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2SLT3DfXHqDHwUtkQQm81J9iYMUzLMJzPH1xM3yuPBE9",
+              "name": "FREEDOM / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 42.2613547765,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "5d5NPNMZvgmFnwZR7KNZEcc7nkNH9YY78RMbBd78T2nF",
+              "reserve_usd": 2454.5917,
+              "created_at": "2026-11-26T00:37:44Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5d5NPNMZvgmFnwZR7KNZEcc7nkNH9YY78RMbBd78T2nF",
+              "name": "SILVER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 42.3349955651,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "APQoBVsuGH7LxUkRmtuMhcp7NHSWQiNmPxj56EbUriUL",
+              "reserve_usd": 2478.3435,
+              "created_at": "2026-11-30T01:47:28Z",
+              "url": "https://www.geckoterminal.com/solana/pools/APQoBVsuGH7LxUkRmtuMhcp7NHSWQiNmPxj56EbUriUL",
+              "name": "JKC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 42.991475463,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "4AxjyN4K7jSBhGE7qDW6XitYV5gbjY3i7fbPNNs3SLHL",
+              "reserve_usd": 3225.5223,
+              "created_at": "2026-10-28T17:03:14Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4AxjyN4K7jSBhGE7qDW6XitYV5gbjY3i7fbPNNs3SLHL",
+              "name": "DOCK / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.3602675289,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "AZdSSZBJip1o1Xr3UTtS139Tiz9MrHRJq5WDdx7EjDA1",
+              "reserve_usd": 2495.9335,
+              "created_at": "2026-11-29T04:13:15Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AZdSSZBJip1o1Xr3UTtS139Tiz9MrHRJq5WDdx7EjDA1",
+              "name": "LUT / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.5872786291,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "2AEYszUADsZD1kiWWVm75oageJ4rU6gc2kWVVbZB9qfA",
+              "reserve_usd": 4162.2105,
+              "created_at": "2026-09-25T17:44:49Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2AEYszUADsZD1kiWWVm75oageJ4rU6gc2kWVVbZB9qfA",
+              "name": "cbLTC / USDC",
+              "volume_24h_usd": 0,
+              "price_usd": 70.4742283045,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "GzuxQxymaEU8J7K9SZLJ4W9cnSsHxgwMYr81E4buDcig",
+              "reserve_usd": 2399.9347,
+              "created_at": "2026-12-01T01:20:59Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GzuxQxymaEU8J7K9SZLJ4W9cnSsHxgwMYr81E4buDcig",
+              "name": "cwoin / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.4327894632,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "81igEdu3jA1i5sPB2buxaiZkjm72DSC2nXxb8F84TU4x",
+              "reserve_usd": 2484.7686,
+              "created_at": "2026-11-17T16:01:28Z",
+              "url": "https://www.geckoterminal.com/solana/pools/81igEdu3jA1i5sPB2buxaiZkjm72DSC2nXxb8F84TU4x",
+              "name": "ltc / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.7250940602,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "EQYsXxv6sDt1w8RV2sX1CRD88sdxCXDhLPhfVh6MyjeG",
+              "reserve_usd": 2392.4601,
+              "created_at": "2026-12-01T01:21:09Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EQYsXxv6sDt1w8RV2sX1CRD88sdxCXDhLPhfVh6MyjeG",
+              "name": "Garacoin / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.2882795173,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "GhEpNLvDqyh4YvKZmA2oiByNfq37gUxrXJEgZPS2Y6r2",
+              "reserve_usd": 2467.0356,
+              "created_at": "2026-11-17T16:01:22Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GhEpNLvDqyh4YvKZmA2oiByNfq37gUxrXJEgZPS2Y6r2",
+              "name": "ltc / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.8358744018,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "6B6viRtBrFerUgi8utu6pyJYgLnL9b4z7eEZTXF2GFJY",
+              "reserve_usd": 2177.25,
+              "created_at": "2026-12-01T12:08:15Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6B6viRtBrFerUgi8utu6pyJYgLnL9b4z7eEZTXF2GFJY",
+              "name": "SON / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.1810345597,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "Dbhr532PsaTYrwwDLDgtjDfyMTzPPBVyNSzF57qHNQuW",
+              "reserve_usd": 1988.0262,
+              "created_at": "2026-12-02T07:39:52Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Dbhr532PsaTYrwwDLDgtjDfyMTzPPBVyNSzF57qHNQuW",
+              "name": "FAIRBRIX / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 41.9127868492,
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "address": "F8yWZrLJFvuBLCboia5vSCzE9eKU7etsJLtsj6cT2WUC",
+              "reserve_usd": 2288.334,
+              "created_at": "2026-09-25T17:38:28Z",
+              "url": "https://www.geckoterminal.com/solana/pools/F8yWZrLJFvuBLCboia5vSCzE9eKU7etsJLtsj6cT2WUC",
+              "name": "cbLTC / LMC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.7462707473,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "GjVTziHyjE3Vt1uM8svuZ53ojubc9msrufuShyRf77kB",
+              "reserve_usd": 2688.466,
+              "created_at": "2026-11-08T18:07:44Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GjVTziHyjE3Vt1uM8svuZ53ojubc9msrufuShyRf77kB",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 51.8490352005,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "AputQdD3jJUGBw4ezhDVA4m4iTEwynaMRpTghnf7hKXu",
+              "reserve_usd": 3273.2799,
+              "created_at": "2026-09-30T16:10:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AputQdD3jJUGBw4ezhDVA4m4iTEwynaMRpTghnf7hKXu",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.8539191697,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "89juB6g2VXagc8j7wM5tErrJybE9K2fvtNEmk73PMycJ",
+              "reserve_usd": 1863.3915,
+              "created_at": "2026-12-12T02:07:49Z",
+              "url": "https://www.geckoterminal.com/solana/pools/89juB6g2VXagc8j7wM5tErrJybE9K2fvtNEmk73PMycJ",
+              "name": "bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.024269961762585,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "6tUH4djts4DWM7b2qutqc5SmJy64GZP6GB52wJ8aERJB",
+              "reserve_usd": 2694.9426,
+              "created_at": "2026-11-09T22:01:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6tUH4djts4DWM7b2qutqc5SmJy64GZP6GB52wJ8aERJB",
+              "name": "LESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 51.0995468252,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "UcAUff3Z8E3XdKNuDX5yK5ZeFuU7GMfSk3yNNRnPDaU",
+              "reserve_usd": 2530.6953,
+              "created_at": "2026-11-11T17:19:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/UcAUff3Z8E3XdKNuDX5yK5ZeFuU7GMfSk3yNNRnPDaU",
+              "name": "CHN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 51.6930511756,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "AMjVX1on1A75nMQkLsnYhw35CQ9Sg2FaG5P4C26MGRup",
+              "reserve_usd": 3853.212,
+              "created_at": "2026-09-25T17:25:20Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AMjVX1on1A75nMQkLsnYhw35CQ9Sg2FaG5P4C26MGRup",
+              "name": "cbLTC / SOL",
+              "volume_24h_usd": 0,
+              "price_usd": 71.3005496285,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "3XYDT9jNfz2NYMQrBs5ezP6ujS3mhYxHNQzWyoGzs2Bj",
+              "reserve_usd": 3215.6375,
+              "created_at": "2026-09-25T22:53:31Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3XYDT9jNfz2NYMQrBs5ezP6ujS3mhYxHNQzWyoGzs2Bj",
+              "name": "Value / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.9532095944,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "BRAhFPYm195YKMFN7pdohGnHmj71h1BG38TjbATok42M",
+              "reserve_usd": 3213.0888,
+              "created_at": "2026-09-25T17:37:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BRAhFPYm195YKMFN7pdohGnHmj71h1BG38TjbATok42M",
+              "name": "Lara / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 59.4201670422,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "EqLRJoyPqEnEpLpF5iQYS2V7X2GMJtWjxToJsmELy3Xx",
+              "reserve_usd": 2277.7829,
+              "created_at": "2026-09-25T18:54:37Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EqLRJoyPqEnEpLpF5iQYS2V7X2GMJtWjxToJsmELy3Xx",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.7522533642,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "2BTzbjHdQwbLhnTMMyZ6aGN7kKttcA9JsmCVExfHk4WG",
+              "reserve_usd": 1807.9818,
+              "created_at": "2026-12-12T01:57:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2BTzbjHdQwbLhnTMMyZ6aGN7kKttcA9JsmCVExfHk4WG",
+              "name": "CRYPTO / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 38.41613345605831,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "EYhKRacaqQ1bAk9pjmGRKkRQgSV8tbfYSUu2Ktg9hjeT",
+              "reserve_usd": 2232.3992,
+              "created_at": "2026-09-25T19:58:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EYhKRacaqQ1bAk9pjmGRKkRQgSV8tbfYSUu2Ktg9hjeT",
+              "name": "SILVER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.4387734515,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "o7Fdix4fWXVryY2vKnDfjh7foB1z1LNsWSbx7ujzi1D",
+              "reserve_usd": 3396.7939,
+              "created_at": "2026-10-09T12:42:05Z",
+              "url": "https://www.geckoterminal.com/solana/pools/o7Fdix4fWXVryY2vKnDfjh7foB1z1LNsWSbx7ujzi1D",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 63.8961558412,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "2GW15GEHLFDvexb4U2x1TTQ9eeVM85gmSdivYAjCS5Mj",
+              "reserve_usd": 2213.9467,
+              "created_at": "2026-11-14T01:44:54Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2GW15GEHLFDvexb4U2x1TTQ9eeVM85gmSdivYAjCS5Mj",
+              "name": "CLIPPY / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.795689583,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "8HKqASrw4R8S4Bqb7mKp2e9TGF7vT3RWhgDpRL8F6tzW",
+              "reserve_usd": 3095.9108,
+              "created_at": "2026-09-25T18:12:01Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8HKqASrw4R8S4Bqb7mKp2e9TGF7vT3RWhgDpRL8F6tzW",
+              "name": "LCC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.0346017164,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "DE1EtPVauBausE6XcaHjBSVaNozNVmXxxdkaaGP8X5cd",
+              "reserve_usd": 2153.26,
+              "created_at": "2026-11-12T19:51:51Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DE1EtPVauBausE6XcaHjBSVaNozNVmXxxdkaaGP8X5cd",
+              "name": "LITECOIN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.350995695,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "FC9wWDMGWVaRkbutKC8rBWVvrxevJXceofZZq4htmEzi",
+              "reserve_usd": 2225.4718,
+              "created_at": "2026-09-25T17:36:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FC9wWDMGWVaRkbutKC8rBWVvrxevJXceofZZq4htmEzi",
+              "name": "cbLTC / LESTER",
+              "volume_24h_usd": 0,
+              "price_usd": 39.7117225878,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "6pC3e44yXNzTBM9JbwLmPzNXhGB2ZffpuBWsAWqqwWc9",
+              "reserve_usd": 2072.2562,
+              "created_at": "2026-11-12T19:51:51Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6pC3e44yXNzTBM9JbwLmPzNXhGB2ZffpuBWsAWqqwWc9",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.4620443715,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "EBkRj5bXR3ZV58bxLPh6qBMJh7H6mJjaCrR9HbCTgRLp",
+              "reserve_usd": 3083.6676,
+              "created_at": "2026-10-07T21:43:58Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EBkRj5bXR3ZV58bxLPh6qBMJh7H6mJjaCrR9HbCTgRLp",
+              "name": "ecoiners / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.5704658027,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "2buVM74bMf6k8MS7qNv9JrTrSFb7y6DVyFSVZYy4XDcC",
+              "reserve_usd": 1763.6795,
+              "created_at": "2026-12-12T01:59:34Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2buVM74bMf6k8MS7qNv9JrTrSFb7y6DVyFSVZYy4XDcC",
+              "name": "bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.23088343264059,
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "address": "JBoWgkExjsStCqHSoCapmYkKSB6UYCJdoRz4FMdwMAgs",
+              "reserve_usd": 2487.7867,
+              "created_at": "2026-11-10T14:30:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/JBoWgkExjsStCqHSoCapmYkKSB6UYCJdoRz4FMdwMAgs",
+              "name": "LITECOINERS / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 51.4403035215,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "3sneSX6apXcAcr8z1GmWi25MXhWrvcgtTtSPYTmH9gry",
+              "reserve_usd": 3094.2531,
+              "created_at": "2026-09-25T17:36:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3sneSX6apXcAcr8z1GmWi25MXhWrvcgtTtSPYTmH9gry",
+              "name": "cbLTC / Lester",
+              "volume_24h_usd": 0,
+              "price_usd": 56.6900232249,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "2EuWKX9Jgyh9HTsfNANmgXTTPHLskGS1hQPmSLmvXqab",
+              "reserve_usd": 2125.2491,
+              "created_at": "2026-11-12T23:45:22Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2EuWKX9Jgyh9HTsfNANmgXTTPHLskGS1hQPmSLmvXqab",
+              "name": "Aztec / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.5940740505,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "3ani2bVtdkNWHZKZsW9L4pXeU7Wb8ekPJf5QNq7dWn2J",
+              "reserve_usd": 3077.7967,
+              "created_at": "2026-09-25T17:36:57Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3ani2bVtdkNWHZKZsW9L4pXeU7Wb8ekPJf5QNq7dWn2J",
+              "name": "CBLTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.8754385387,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "D8XS8Cvm9XxkqhExCindpfB9UEV2ptYrUn5LUj4FYuo8",
+              "reserve_usd": 3062.0702,
+              "created_at": "2026-09-25T22:34:59Z",
+              "url": "https://www.geckoterminal.com/solana/pools/D8XS8Cvm9XxkqhExCindpfB9UEV2ptYrUn5LUj4FYuo8",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.7611495181,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "3K96WexhGPYpoheWAtpX8ZCENqThHrCw225eD5NL94hU",
+              "reserve_usd": 2838.9483,
+              "created_at": "2026-10-31T14:36:09Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3K96WexhGPYpoheWAtpX8ZCENqThHrCw225eD5NL94hU",
+              "name": "ZMB / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.6219694187,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "A9VVASq43rLpRATjzcWWX516cf19SyFSHYtUroCrCVWu",
+              "reserve_usd": 2132.2244,
+              "created_at": "2026-09-25T17:42:49Z",
+              "url": "https://www.geckoterminal.com/solana/pools/A9VVASq43rLpRATjzcWWX516cf19SyFSHYtUroCrCVWu",
+              "name": "punani / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 48.5697064135,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "4Wkx8JfiTQv9Di7okupqdRnb8oqRCduWj4EvepJrah5f",
+              "reserve_usd": 2444.81,
+              "created_at": "2026-11-10T16:07:49Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4Wkx8JfiTQv9Di7okupqdRnb8oqRCduWj4EvepJrah5f",
+              "name": "Honeypot / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.7000388917,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "FJQqq5Rp5SVUm5WiQujqKx2TBuB9hZRXTGKXt92TVWuj",
+              "reserve_usd": 3062.0073,
+              "created_at": "2026-10-03T18:03:28Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FJQqq5Rp5SVUm5WiQujqKx2TBuB9hZRXTGKXt92TVWuj",
+              "name": "69 / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 59.0745879398,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "AS457hcDDDMHJhzJrei6NM7LNWtKANDY2QnTAyb6yG95",
+              "reserve_usd": 2242.6577,
+              "created_at": "2026-11-10T16:10:31Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AS457hcDDDMHJhzJrei6NM7LNWtKANDY2QnTAyb6yG95",
+              "name": "LITEINU / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 45.3637209543,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "6MNbAjkP1copbZbkuMYGeeWNShYozeYWDsBrwwAwtXPN",
+              "reserve_usd": 2198.5634,
+              "created_at": "2026-09-25T20:45:10Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6MNbAjkP1copbZbkuMYGeeWNShYozeYWDsBrwwAwtXPN",
+              "name": "CHIKUN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 45.2959463937,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "1V7b2UUYGBGJEHqHF2CiDLWBY23n1DrwZe5DVzyPfUo",
+              "reserve_usd": 2445.886,
+              "created_at": "2026-11-09T22:12:01Z",
+              "url": "https://www.geckoterminal.com/solana/pools/1V7b2UUYGBGJEHqHF2CiDLWBY23n1DrwZe5DVzyPfUo",
+              "name": "LESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.459115899,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "DXRUf32Gywse9TJUHSXGVNQFxZE2v36yWBNP48e9Wu6j",
+              "reserve_usd": 2431.2971,
+              "created_at": "2026-11-10T14:42:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DXRUf32Gywse9TJUHSXGVNQFxZE2v36yWBNP48e9Wu6j",
+              "name": "ZL / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 51.6680444186,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "21YBMDXarGwV7jAqPtVWfyPLdp7YyX7CyUdw9uWs1V6h",
+              "reserve_usd": 2915.3771,
+              "created_at": "2026-10-27T21:08:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/21YBMDXarGwV7jAqPtVWfyPLdp7YyX7CyUdw9uWs1V6h",
+              "name": "Stonkus / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 57.368079376,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "48Zeti4g8Rv6BMzYpmPHmnptLXx1X24MKXfhD57qUmPe",
+              "reserve_usd": 2428.95,
+              "created_at": "2026-11-10T14:41:40Z",
+              "url": "https://www.geckoterminal.com/solana/pools/48Zeti4g8Rv6BMzYpmPHmnptLXx1X24MKXfhD57qUmPe",
+              "name": "ZLESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 50.3591524898,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "PRe29nMqLugApjxBvbiSbeb8CUbNnkMCsMMv9iZY7JD",
+              "reserve_usd": 3018.8102,
+              "created_at": "2026-10-08T18:51:14Z",
+              "url": "https://www.geckoterminal.com/solana/pools/PRe29nMqLugApjxBvbiSbeb8CUbNnkMCsMMv9iZY7JD",
+              "name": "AGAIN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.8190747144,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "BBwJumXmGMDxh3efpLR3wYiqRi561MM8CVNcGyEmhZk4",
+              "reserve_usd": 2049.4886,
+              "created_at": "2026-09-26T02:26:04Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BBwJumXmGMDxh3efpLR3wYiqRi561MM8CVNcGyEmhZk4",
+              "name": "SILVER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 40.8625873995,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "HMikcpPupsLdcQHYLiYcKeRRpUsmwmjeora4hnHH9VT1",
+              "reserve_usd": 2886.8118,
+              "created_at": "2026-11-03T03:14:55Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HMikcpPupsLdcQHYLiYcKeRRpUsmwmjeora4hnHH9VT1",
+              "name": "MEM / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.6308060166,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "6uYL15B8e9VYZNn32PEZoyo2VjibM8ysovHU8tsdyFpe",
+              "reserve_usd": 2423.9553,
+              "created_at": "2026-11-10T14:41:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6uYL15B8e9VYZNn32PEZoyo2VjibM8ysovHU8tsdyFpe",
+              "name": "ZLESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 50.4194860376,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "EAdNd9XL94UZAAfNpqkyw5tKTGNxXasXjibhX3nGVm7z",
+              "reserve_usd": 3023.9716,
+              "created_at": "2026-09-27T16:44:09Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EAdNd9XL94UZAAfNpqkyw5tKTGNxXasXjibhX3nGVm7z",
+              "name": "LITEVADER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 57.8841014943,
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "address": "FCJeTruMiR7Rdq3U9hLsrp9LLqsUnYDjcH45SHSB7vQ5",
+              "reserve_usd": 3026.1051,
+              "created_at": "2026-09-30T19:25:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FCJeTruMiR7Rdq3U9hLsrp9LLqsUnYDjcH45SHSB7vQ5",
+              "name": "sock / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.9234631507,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "CNHjxQsbcQowU7oJ9esy4zQSKmkMY7A6r4whdLaxoPQ",
+              "reserve_usd": 1714.8059,
+              "created_at": "2026-12-12T01:59:22Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CNHjxQsbcQowU7oJ9esy4zQSKmkMY7A6r4whdLaxoPQ",
+              "name": "bnbxrpsola / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.2573588894024,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "F2BjZi1Em67asjpsghbQ6oMqYobnrrbybwc3tufXBNpM",
+              "reserve_usd": 2204.2756,
+              "created_at": "2026-11-08T16:11:14Z",
+              "url": "https://www.geckoterminal.com/solana/pools/F2BjZi1Em67asjpsghbQ6oMqYobnrrbybwc3tufXBNpM",
+              "name": "garlicoin / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 45.3096742509,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "DDTw1WsXM2GZBSvWVncL4nfbwySD6wzYMBvW4dFdXtir",
+              "reserve_usd": 3002.791,
+              "created_at": "2026-09-30T19:25:35Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DDTw1WsXM2GZBSvWVncL4nfbwySD6wzYMBvW4dFdXtir",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.77068062,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "B9zzZmchM4qhmre6vVUpDLhCsQ3WyYK7H3XF8spWrqfK",
+              "reserve_usd": 2663.4174,
+              "created_at": "2026-11-04T20:00:11Z",
+              "url": "https://www.geckoterminal.com/solana/pools/B9zzZmchM4qhmre6vVUpDLhCsQ3WyYK7H3XF8spWrqfK",
+              "name": "DEMOCRAT / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 56.3190644499,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "BSYpdGRt2xT7ftDTamov2wGqTFT9aqCA7hEAbiuWPD6T",
+              "reserve_usd": 2152.6649,
+              "created_at": "2026-09-30T16:10:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BSYpdGRt2xT7ftDTamov2wGqTFT9aqCA7hEAbiuWPD6T",
+              "name": "JAMIE / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.7625422175,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "GJkrJksGp5JEWEyuN84QiS6ZHnEzD7SosiiGGShVyHAp",
+              "reserve_usd": 2211.6902,
+              "created_at": "2026-09-25T19:57:31Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GJkrJksGp5JEWEyuN84QiS6ZHnEzD7SosiiGGShVyHAp",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.9467250676,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "79hTn5MUASB2ZEbaHnw9tKfsL35MGdUGmUCZjUd2ddXb",
+              "reserve_usd": 2046.0271,
+              "created_at": "2026-09-25T22:45:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/79hTn5MUASB2ZEbaHnw9tKfsL35MGdUGmUCZjUd2ddXb",
+              "name": "Litecat / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.2390469756,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "3hPHjXVVLL4JzVdrwm8yWRftPCWnrsWbrZYKEeRnERPU",
+              "reserve_usd": 2150.9015,
+              "created_at": "2026-09-30T19:25:35Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3hPHjXVVLL4JzVdrwm8yWRftPCWnrsWbrZYKEeRnERPU",
+              "name": "SOCK / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.6352293361,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "AVo48CfBZ1F5PvjTAjHVKMAL2QMTX4TFNHWg2taJzzpN",
+              "reserve_usd": 2391.9657,
+              "created_at": "2026-11-09T22:09:43Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AVo48CfBZ1F5PvjTAjHVKMAL2QMTX4TFNHWg2taJzzpN",
+              "name": "LESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.8996657357,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "3Dku5mKgkiWjrU5oGqguaAEovwYAkUatbzCou5ws5oXo",
+              "reserve_usd": 2378.8242,
+              "created_at": "2026-11-10T14:41:43Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3Dku5mKgkiWjrU5oGqguaAEovwYAkUatbzCou5ws5oXo",
+              "name": "ZLESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 51.4659479649,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "BeJ8uZLRoB9GpXJZZhByNpsvuMYPJhEymRTeHXFXkPPp",
+              "reserve_usd": 2372.521,
+              "created_at": "2026-11-10T15:12:20Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BeJ8uZLRoB9GpXJZZhByNpsvuMYPJhEymRTeHXFXkPPp",
+              "name": "LAD / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 51.3671040687,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "5EoPPtrCc5uKhnfXpTsJy5nvdM9P6nY4XZKTM29aqwSZ",
+              "reserve_usd": 2129.1386,
+              "created_at": "2026-10-27T21:31:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5EoPPtrCc5uKhnfXpTsJy5nvdM9P6nY4XZKTM29aqwSZ",
+              "name": "CHIMKEN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.2009435332,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "8T5c5j9hDWk2h6ewBAofiZjCDUntE7cwwmzMWCC8eZeE",
+              "reserve_usd": 2138.082,
+              "created_at": "2026-09-29T22:03:04Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8T5c5j9hDWk2h6ewBAofiZjCDUntE7cwwmzMWCC8eZeE",
+              "name": "convicta / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.8139862982,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "6F2oHVHKj7Bo9Rf7DYPn2HcPdFpjqNfhdet4yPYdQXx6",
+              "reserve_usd": 2110.2464,
+              "created_at": "2026-11-12T19:51:53Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6F2oHVHKj7Bo9Rf7DYPn2HcPdFpjqNfhdet4yPYdQXx6",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.6527982142,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "E7aGvLNixLf3BqTThwJVKacdBeqcwNeHfM9CTvySWcBX",
+              "reserve_usd": 2381.528,
+              "created_at": "2026-11-09T10:17:22Z",
+              "url": "https://www.geckoterminal.com/solana/pools/E7aGvLNixLf3BqTThwJVKacdBeqcwNeHfM9CTvySWcBX",
+              "name": "LAYERM / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 50.1532951942,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "Fka2q29CoqpcCRexEnHQH6zKBwozu5utFtUxSpKgAMQw",
+              "reserve_usd": 2610.7703,
+              "created_at": "2026-09-30T19:29:58Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Fka2q29CoqpcCRexEnHQH6zKBwozu5utFtUxSpKgAMQw",
+              "name": "SKADOOSH / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.8191675196,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "CwNBLdDbDggKondoifYfKVEzmaTxozQ5jR19WqL5h2LG",
+              "reserve_usd": 2817.0082,
+              "created_at": "2026-09-29T22:15:16Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CwNBLdDbDggKondoifYfKVEzmaTxozQ5jR19WqL5h2LG",
+              "name": "Starcurve / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.2690754719,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "6bm11qQ3VoY5yWM3rhWMmmqt4miHrihEfJUMWodFC37g",
+              "reserve_usd": 2027.1857,
+              "created_at": "2026-09-25T18:12:01Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6bm11qQ3VoY5yWM3rhWMmmqt4miHrihEfJUMWodFC37g",
+              "name": "WRAPLTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.4887641495,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "8v3PWRtt4MNZRN5su34KbYLdyAcSt98TrX9hZ9KRbJE2",
+              "reserve_usd": 1681.6745,
+              "created_at": "2026-12-12T01:56:48Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8v3PWRtt4MNZRN5su34KbYLdyAcSt98TrX9hZ9KRbJE2",
+              "name": "bnbxrpsolanat / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.160583504605974,
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "address": "BF4KmbgtuU3RiLa83hhrimELj1Aw72xVwmNJG6LpbmUa",
+              "reserve_usd": 2104.1566,
+              "created_at": "2026-10-06T20:04:37Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BF4KmbgtuU3RiLa83hhrimELj1Aw72xVwmNJG6LpbmUa",
+              "name": "DINOSAUR / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.7705519886,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "3GpkEuPFhHBdFGTYqu6xLynJ2pLfagr1WaqXAexwREek",
+              "reserve_usd": 2604.0851,
+              "created_at": "2026-09-30T19:29:59Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3GpkEuPFhHBdFGTYqu6xLynJ2pLfagr1WaqXAexwREek",
+              "name": "SKADOOSH / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.7950043049,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "He1Ue2grJH8pxhzAWUt1V1XAVwLCyurcoMYJTpawrYM8",
+              "reserve_usd": 2052.0517,
+              "created_at": "2026-09-25T18:14:18Z",
+              "url": "https://www.geckoterminal.com/solana/pools/He1Ue2grJH8pxhzAWUt1V1XAVwLCyurcoMYJTpawrYM8",
+              "name": "LITECAT / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.0953063865,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "HWVJ3VriNC7pk7iUtmUHGBWyfihnKSBerUpTCfDm19Qx",
+              "reserve_usd": 2945.8551,
+              "created_at": "2026-09-25T19:10:50Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HWVJ3VriNC7pk7iUtmUHGBWyfihnKSBerUpTCfDm19Qx",
+              "name": "LILMO / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.8539191697,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "3RdiMFfRyKgh6SPW5KrFbJ7YUtFeFQrWRnBgTeURnbX8",
+              "reserve_usd": 2712.1627,
+              "created_at": "2026-09-30T19:37:06Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3RdiMFfRyKgh6SPW5KrFbJ7YUtFeFQrWRnBgTeURnbX8",
+              "name": "SI / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.7570517678,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "J5bz834h8jJXjzcykzD1NdDUxp7hFpvbPPG198XHPLdo",
+              "reserve_usd": 3023.1543,
+              "created_at": "2026-10-20T12:59:37Z",
+              "url": "https://www.geckoterminal.com/solana/pools/J5bz834h8jJXjzcykzD1NdDUxp7hFpvbPPG198XHPLdo",
+              "name": "ORANGE / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.3138273636,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "5Q5Lo4YCGBytK2rDZZK64U9NoFQhFzcqTNGZ9PSVgGtJ",
+              "reserve_usd": 2709.7595,
+              "created_at": "2026-09-30T19:47:44Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5Q5Lo4YCGBytK2rDZZK64U9NoFQhFzcqTNGZ9PSVgGtJ",
+              "name": "quANT / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.7796345262,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "7HxGPizG2xEP74Ni74LT6JY5HEAvgV7fAWjcNsXAVHCz",
+              "reserve_usd": 2704.8668,
+              "created_at": "2026-09-30T16:10:22Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7HxGPizG2xEP74Ni74LT6JY5HEAvgV7fAWjcNsXAVHCz",
+              "name": "freedom / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.9590321398,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "9p1yyTmmFUwnfvUfV4bvFbXYFfuWXYYvCwyX2YGzDnnB",
+              "reserve_usd": 2454.161,
+              "created_at": "2026-11-09T18:57:08Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9p1yyTmmFUwnfvUfV4bvFbXYFfuWXYYvCwyX2YGzDnnB",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 51.2175274914,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "DZBkBBw81PdT6ymvjiauxikUt5ct9UTzExnEH1CgFsTS",
+              "reserve_usd": 2345.2824,
+              "created_at": "2026-11-10T14:43:38Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DZBkBBw81PdT6ymvjiauxikUt5ct9UTzExnEH1CgFsTS",
+              "name": "ZLC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 50.5329386134,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "4Z3gvMr4Ey5khmdbthUcAubZXYG5AD9yrrhSD8QBh9zf",
+              "reserve_usd": 2590.4584,
+              "created_at": "2026-11-03T21:09:25Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4Z3gvMr4Ey5khmdbthUcAubZXYG5AD9yrrhSD8QBh9zf",
+              "name": "PISS / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.5298814899,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "8WvS53XAeqUqQbqtKGhjGqmegewYqhW75nUi41RmZeoP",
+              "reserve_usd": 2081.5534,
+              "created_at": "2026-10-07T18:31:10Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8WvS53XAeqUqQbqtKGhjGqmegewYqhW75nUi41RmZeoP",
+              "name": "fart / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.4963789069,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "6y4ycHmZREKmi5YZdwqoA7vY4P5DyVA4tXGrpcuhrZER",
+              "reserve_usd": 2685.7234,
+              "created_at": "2026-09-30T16:10:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6y4ycHmZREKmi5YZdwqoA7vY4P5DyVA4tXGrpcuhrZER",
+              "name": "LITEDOLLAR / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.8944822851,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "FTFQzV5qKm3xFVXXFC6EKEg4EHyW75NnJh38i28r8FTv",
+              "reserve_usd": 2773.8979,
+              "created_at": "2026-09-25T17:59:36Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FTFQzV5qKm3xFVXXFC6EKEg4EHyW75NnJh38i28r8FTv",
+              "name": "BDSM / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 57.941794719,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "G4PcQtcTXC5YNkNvcBMS8sh2v2zuMhvzyeXakxMjjR16",
+              "reserve_usd": 2000.9631,
+              "created_at": "2026-09-25T18:01:02Z",
+              "url": "https://www.geckoterminal.com/solana/pools/G4PcQtcTXC5YNkNvcBMS8sh2v2zuMhvzyeXakxMjjR16",
+              "name": "LITEINU / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.4826651432,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "8FNvdNyiNjhUnTAsLdGnThFqB7v43zkXGJdbTLPM7KBu",
+              "reserve_usd": 1939.9043,
+              "created_at": "2026-09-28T23:25:25Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8FNvdNyiNjhUnTAsLdGnThFqB7v43zkXGJdbTLPM7KBu",
+              "name": "coin / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.4619444742,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "ENLsba3iTeABsMnME3rn5mc4FRFgCSaSP8dQq6dznVAz",
+              "reserve_usd": 2682.9682,
+              "created_at": "2026-09-30T19:54:28Z",
+              "url": "https://www.geckoterminal.com/solana/pools/ENLsba3iTeABsMnME3rn5mc4FRFgCSaSP8dQq6dznVAz",
+              "name": "SOCKCOIN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.7707746511,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "BJysr5TASTcyseTSYqzmLMhET9NNgRb2emDE6P1vYEus",
+              "reserve_usd": 2401.9628,
+              "created_at": "2026-11-09T22:11:16Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BJysr5TASTcyseTSYqzmLMhET9NNgRb2emDE6P1vYEus",
+              "name": "LESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 50.8040722719,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "42vjVhYjVwkodzyDc1XY4Z8rnVNqCGDsgcZEvRKxtCzd",
+              "reserve_usd": 1650.4964,
+              "created_at": "2026-12-12T01:56:55Z",
+              "url": "https://www.geckoterminal.com/solana/pools/42vjVhYjVwkodzyDc1XY4Z8rnVNqCGDsgcZEvRKxtCzd",
+              "name": "PVE / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 38.83609923321579,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "4H7u46X55krexCHDSZxGxSpbPnRmD1cBp3qyEqvz6MhD",
+              "reserve_usd": 1651.3557,
+              "created_at": "2026-09-25T17:42:32Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4H7u46X55krexCHDSZxGxSpbPnRmD1cBp3qyEqvz6MhD",
+              "name": "LITCOIN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 37.1507542594,
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "address": "5rrcUuRqXLtftuZqx6usWe9DnC9ZEJX763dDy7xGQjuD",
+              "reserve_usd": 2904.3348,
+              "created_at": "2026-09-26T18:55:51Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5rrcUuRqXLtftuZqx6usWe9DnC9ZEJX763dDy7xGQjuD",
+              "name": "dino / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.994312129,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "2Afyd1dokmddJGhzNjzHQoWN8VCBPPq286jqdzyVR2wv",
+              "reserve_usd": 2534.4338,
+              "created_at": "2026-10-25T18:20:00Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2Afyd1dokmddJGhzNjzHQoWN8VCBPPq286jqdzyVR2wv",
+              "name": "TITTYCOIN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 53.7991917514,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "J3eSSTxUF1C5q48cb7NdG48rDN8VfCaMLhfKhzXhuB3Y",
+              "reserve_usd": 2774.1956,
+              "created_at": "2026-10-27T21:08:47Z",
+              "url": "https://www.geckoterminal.com/solana/pools/J3eSSTxUF1C5q48cb7NdG48rDN8VfCaMLhfKhzXhuB3Y",
+              "name": "Chinu / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 57.4276029723,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "GJLvTn7tRmaeDnUvgdWVRAcaFHH4GEpTKAhs8VpPaNof",
+              "reserve_usd": 2889.1508,
+              "created_at": "2026-09-28T23:25:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GJLvTn7tRmaeDnUvgdWVRAcaFHH4GEpTKAhs8VpPaNof",
+              "name": "RIGHT / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.8440811283,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "GBKM3dFT9mrc9dwwFv4rN2hayR72wtN8TxgNMUaDXfgF",
+              "reserve_usd": 1980.076,
+              "created_at": "2026-09-25T22:25:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GBKM3dFT9mrc9dwwFv4rN2hayR72wtN8TxgNMUaDXfgF",
+              "name": "CHIKUN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.2406082656,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "J9i2tu9FQmyFipp4E2PhskCYCKvr4gihApWgNsEXs4DK",
+              "reserve_usd": 2079.4136,
+              "created_at": "2026-09-30T16:10:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/J9i2tu9FQmyFipp4E2PhskCYCKvr4gihApWgNsEXs4DK",
+              "name": "FTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.7625422175,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "Cf9g7Mk3hwSyqojT1iXSvMpZ4ag3bUF6NF4WEZrJpxsS",
+              "reserve_usd": 1890.7229,
+              "created_at": "2026-11-09T22:01:09Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Cf9g7Mk3hwSyqojT1iXSvMpZ4ag3bUF6NF4WEZrJpxsS",
+              "name": "LESTER / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 43.5547102817,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "CKDtZW3x4uKDiPYyZP1WnkB2hV5KKhMwHkb3dtXd2Ubc",
+              "reserve_usd": 2067.6576,
+              "created_at": "2026-09-30T19:51:20Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CKDtZW3x4uKDiPYyZP1WnkB2hV5KKhMwHkb3dtXd2Ubc",
+              "name": "SI / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.7168766948,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "GhYJGn3v7gq3ygMQZwqWM6m2FLEibXR22bT58fc2NMeH",
+              "reserve_usd": 2142.1896,
+              "created_at": "2026-11-08T18:20:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GhYJGn3v7gq3ygMQZwqWM6m2FLEibXR22bT58fc2NMeH",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.6483662348,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "AHRut7j1ThVwRqQibPdgr3YXyncAdjF4fcFhpC4p9WKF",
+              "reserve_usd": 2048.3604,
+              "created_at": "2026-10-08T15:18:40Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AHRut7j1ThVwRqQibPdgr3YXyncAdjF4fcFhpC4p9WKF",
+              "name": "CAR / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.4384946528,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "HXT8rE2VGg1waZbsUBLLLCmKBwU78oXKh96ghif5fHAb",
+              "reserve_usd": 2542.0633,
+              "created_at": "2026-09-30T20:20:37Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HXT8rE2VGg1waZbsUBLLLCmKBwU78oXKh96ghif5fHAb",
+              "name": "Lester / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.8239717698,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "AwVgJv4NniZGYMxpAh5GxicZxg3PqU9aYnFnbYDn7xWf",
+              "reserve_usd": 2897.224,
+              "created_at": "2026-09-25T17:45:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AwVgJv4NniZGYMxpAh5GxicZxg3PqU9aYnFnbYDn7xWf",
+              "name": "HTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 59.1183199539,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "BeQBwRCZDUq1QtvqnMMA4HW75zJ7CX3qtJQzBZU2Nuh6",
+              "reserve_usd": 2121.9402,
+              "created_at": "2026-09-25T17:42:39Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BeQBwRCZDUq1QtvqnMMA4HW75zJ7CX3qtJQzBZU2Nuh6",
+              "name": "CHIKUN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 45.2258166415,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "6fvdTJCudY7rK1wpkTvx3GfsYwtB8aspmRwUUtCjEJer",
+              "reserve_usd": 2331.7115,
+              "created_at": "2026-11-08T16:11:29Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6fvdTJCudY7rK1wpkTvx3GfsYwtB8aspmRwUUtCjEJer",
+              "name": "garlicoin / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 51.3692210681,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "4ddLi6ve1WEf2tWdGsP8xwRdixxo6gURq4j2Le16dv8U",
+              "reserve_usd": 2870.9374,
+              "created_at": "2026-09-25T22:02:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4ddLi6ve1WEf2tWdGsP8xwRdixxo6gURq4j2Le16dv8U",
+              "name": "STRATA / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.8538658159,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "4GAiAGy3u7YzxCMKpDC6pWB5PujUxXqJD74QXfWLEHhW",
+              "reserve_usd": 2604.5268,
+              "created_at": "2026-09-25T22:29:04Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4GAiAGy3u7YzxCMKpDC6pWB5PujUxXqJD74QXfWLEHhW",
+              "name": "Pointless / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 56.0630060149,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "3hTPHLnBR112gsVyNvtv8SM3UWybnmvWMhU1mMeUbGTq",
+              "reserve_usd": 2062.9612,
+              "created_at": "2026-10-05T19:39:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3hTPHLnBR112gsVyNvtv8SM3UWybnmvWMhU1mMeUbGTq",
+              "name": "MOONBIRDS / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.8222385004,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "DX7tPFTmFfCAsU5ZsEg7tN77ipLdgpoAaiVtNiqqu9SY",
+              "reserve_usd": 2067.5745,
+              "created_at": "2026-09-30T16:10:18Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DX7tPFTmFfCAsU5ZsEg7tN77ipLdgpoAaiVtNiqqu9SY",
+              "name": "LITEBUCK / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.763173739,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "6hrV2xKAp3RYTJFc93tyfRtnGFQch8ktNYCszWVSaEow",
+              "reserve_usd": 1632.6275,
+              "created_at": "2026-12-12T02:06:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6hrV2xKAp3RYTJFc93tyfRtnGFQch8ktNYCszWVSaEow",
+              "name": "bnbxrpsolanat / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.146505321491595,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "AbgCVTKQMsuTz8FkEgB1kV7N9bfK1rC7Ny7P1NoDeLnN",
+              "reserve_usd": 2640.6563,
+              "created_at": "2026-10-01T22:53:49Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AbgCVTKQMsuTz8FkEgB1kV7N9bfK1rC7Ny7P1NoDeLnN",
+              "name": "MOMHOUSE / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 55.2577742835,
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "address": "6g8x2fdu4YCdm1Zg4vjXWbu947WjSEgAVqjcG7fHkUxQ",
+              "reserve_usd": 2625.1535,
+              "created_at": "2026-09-25T18:28:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6g8x2fdu4YCdm1Zg4vjXWbu947WjSEgAVqjcG7fHkUxQ",
+              "name": "LITE CAT / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 55.0214054937,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "BxNWujg6XsN4xjiA4pqwdn9q7hgtSaU1QJN1YMCunpJg",
+              "reserve_usd": 2622.9262,
+              "created_at": "2026-09-25T19:27:59Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BxNWujg6XsN4xjiA4pqwdn9q7hgtSaU1QJN1YMCunpJg",
+              "name": "URANUS / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 55.0409449173,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "3R9w9dVtrb41Wmwtr8y11gcKw718gaPbEWQxvaXTJg6h",
+              "reserve_usd": 2696.2688,
+              "created_at": "2026-10-27T20:37:06Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3R9w9dVtrb41Wmwtr8y11gcKw718gaPbEWQxvaXTJg6h",
+              "name": "DOGEKIN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 56.7484477851,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "5jzexGRxg2qXHmYyzg7bCsGmXridQLLavn6NNPYerqVm",
+              "reserve_usd": 2622.5339,
+              "created_at": "2026-09-26T18:56:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5jzexGRxg2qXHmYyzg7bCsGmXridQLLavn6NNPYerqVm",
+              "name": "DINO / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.9642494962,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "CnhsTrZuQfVLK8jvB8z4DWfNJevQJ2ToZRr3LX1YKYyX",
+              "reserve_usd": 1895.9695,
+              "created_at": "2026-09-28T23:25:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CnhsTrZuQfVLK8jvB8z4DWfNJevQJ2ToZRr3LX1YKYyX",
+              "name": "COIN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 49.4619444742,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "F9CvrUPQjbSHanMuTLSmuJRRrZMESRAT8YbfqHGwJRH2",
+              "reserve_usd": 2845.2281,
+              "created_at": "2026-09-25T22:55:07Z",
+              "url": "https://www.geckoterminal.com/solana/pools/F9CvrUPQjbSHanMuTLSmuJRRrZMESRAT8YbfqHGwJRH2",
+              "name": "VCAT / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.8539191697,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "FF3zuMSQ2aa43mu4bJX4s7Ne43ePdsjPLp57eaw6wbKk",
+              "reserve_usd": 2619.0965,
+              "created_at": "2026-09-26T18:57:11Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FF3zuMSQ2aa43mu4bJX4s7Ne43ePdsjPLp57eaw6wbKk",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.9671475033,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "aCNbV7SgGs5j5zdvisxsbma6GzqEiFUr4HqC4bHr2Re",
+              "reserve_usd": 2843.97,
+              "created_at": "2026-09-25T17:37:20Z",
+              "url": "https://www.geckoterminal.com/solana/pools/aCNbV7SgGs5j5zdvisxsbma6GzqEiFUr4HqC4bHr2Re",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.8540814884,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "9bd2ZchCzSudKJ47pPFdiSsKEjRGiNRcmRQ4KNLqAMhp",
+              "reserve_usd": 2609.4295,
+              "created_at": "2026-09-25T18:06:47Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9bd2ZchCzSudKJ47pPFdiSsKEjRGiNRcmRQ4KNLqAMhp",
+              "name": "LTC / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 55.0245614466,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "344i8nqSK7tn1YECBmeeMuQBS1VUniStspxaChoo32b1",
+              "reserve_usd": 2041.3538,
+              "created_at": "2026-10-04T15:38:52Z",
+              "url": "https://www.geckoterminal.com/solana/pools/344i8nqSK7tn1YECBmeeMuQBS1VUniStspxaChoo32b1",
+              "name": "NAMETAG / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 44.7005719672,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "23JnLwTcbktAsVeFxYe2xAc45voxikKw7TGu3ZXAvMo6",
+              "reserve_usd": 2527.2978,
+              "created_at": "2026-11-04T20:00:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/23JnLwTcbktAsVeFxYe2xAc45voxikKw7TGu3ZXAvMo6",
+              "name": "DEMOCRAT / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 54.9251165209,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "BtvjW71Bu6ZS4MeRVnXGb6hSiD95GeLfBKpBcrS9XcfL",
+              "reserve_usd": 1616.7177,
+              "created_at": "2026-12-12T01:57:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BtvjW71Bu6ZS4MeRVnXGb6hSiD95GeLfBKpBcrS9XcfL",
+              "name": "bnbxrpsolanat / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.197534878384,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "6hUhBiv18ceTdU8fRhmzbKmLsvhEKtRz4HDRxQxr4YkA",
+              "reserve_usd": 2577.1947,
+              "created_at": "2026-10-03T20:41:06Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6hUhBiv18ceTdU8fRhmzbKmLsvhEKtRz4HDRxQxr4YkA",
+              "name": "freedom / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 55.1836725852,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "CgodYBS8DYF8rVd4JYCwpeDGGKU6mEwCvgWQgBxLF1vG",
+              "reserve_usd": 2818.4369,
+              "created_at": "2026-09-30T19:25:35Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CgodYBS8DYF8rVd4JYCwpeDGGKU6mEwCvgWQgBxLF1vG",
+              "name": "SOCK / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 56.6238541849,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "9US1ebbq58Wb74M8uBUXnfo7j3yoJfoo5XszT5vY3Hib",
+              "reserve_usd": 2846.2831,
+              "created_at": "2026-09-25T22:53:37Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9US1ebbq58Wb74M8uBUXnfo7j3yoJfoo5XszT5vY3Hib",
+              "name": "Valueable / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.7888870768,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "MY7EHPqj1zfwThQMMZ4NxitMGJgeri2MbgRYGasu877",
+              "reserve_usd": 1968.2717,
+              "created_at": "2026-09-30T16:10:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/MY7EHPqj1zfwThQMMZ4NxitMGJgeri2MbgRYGasu877",
+              "name": "LFM / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.393592225,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "H231GFQNcsee9rmD6oqfyssoUH6cqQfh81Nkc1M4dLsW",
+              "reserve_usd": 2014.237,
+              "created_at": "2026-10-19T13:59:59Z",
+              "url": "https://www.geckoterminal.com/solana/pools/H231GFQNcsee9rmD6oqfyssoUH6cqQfh81Nkc1M4dLsW",
+              "name": "LTCN / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 38.4156176933,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "4NHUhV6hf2Rff1AmNYeQ2WvVZbFPDegSpVo8pz5hob4Y",
+              "reserve_usd": 2019.5793,
+              "created_at": "2026-09-30T19:29:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4NHUhV6hf2Rff1AmNYeQ2WvVZbFPDegSpVo8pz5hob4Y",
+              "name": "SOCK / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 39.6462812829,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "HiMw3CU2jdNWd1EJztLAWsnn9caVP24yK6F8QQccvry1",
+              "reserve_usd": 2840.2118,
+              "created_at": "2026-10-03T18:03:42Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HiMw3CU2jdNWd1EJztLAWsnn9caVP24yK6F8QQccvry1",
+              "name": "69 / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 58.7340377509,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            },
+            {
+              "address": "2FYDuF1zCkdSJfRj9xT7Q7A25j3YXYqLHRnv57YeRDUT",
+              "reserve_usd": 2599.1178,
+              "created_at": "2026-10-02T20:26:07Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2FYDuF1zCkdSJfRj9xT7Q7A25j3YXYqLHRnv57YeRDUT",
+              "name": "lite / cbLTC",
+              "volume_24h_usd": 0,
+              "price_usd": 55.2101780052,
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            }
+          ],
+          "pool_list_complete": false,
+          "pool_list_pages": 10,
+          "lookalike_of": [],
+          "evidence": [
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/info",
+              "fetched_at": "2026-12-13T04:35:33.188Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=1",
+              "fetched_at": "2026-12-13T04:35:33.668Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=2",
+              "fetched_at": "2026-12-13T04:35:34.091Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=3",
+              "fetched_at": "2026-12-13T04:35:34.500Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=4",
+              "fetched_at": "2026-12-13T04:35:34.844Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=5",
+              "fetched_at": "2026-12-13T04:35:35.261Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=6",
+              "fetched_at": "2026-12-13T04:35:35.733Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=7",
+              "fetched_at": "2026-12-13T04:35:36.242Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=8",
+              "fetched_at": "2026-12-13T04:35:36.570Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=9",
+              "fetched_at": "2026-12-13T04:35:36.902Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=10",
+              "fetched_at": "2026-12-13T04:35:37.330Z"
+            }
+          ],
+          "source_urls": [
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/info",
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf/pools?page=1"
+          ]
+        }
+      }
+    ],
+    "wallet": "AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u",
+    "coingecko_calls": 1,
+    "indicative_usd": 0.7633566420424887
+  }
+]

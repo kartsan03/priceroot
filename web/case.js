@@ -137,9 +137,11 @@ export function packCase(entry, source) {
   const cg=evidence.filter(x=>new URL(x.url).hostname.endsWith('coingecko.com'));
   const totals=source.model?{prompt_tokens:source.model.prompt_tokens,completion_tokens:source.model.completion_tokens,cost_usd:source.model.cost_usd,latency_ms:source.model.latency_ms}:null;
   const task=packTask(source);
+  const candidates=Array.isArray(source.candidates)&&source.candidates.length?compact(source.candidates):undefined;
   const result={id:entry.id,label:entry.label,kind:entry.kind,planner:entry.planner,input:entry.input??source.input,
     wallet:source.wallet??null,mint:source.mint??null,time:source.rows?.[0]?.event.time??source.parsed?.request?.time??null,
     tier,quote:source.quote?compact(source.quote):source.parsed?.request?.kind==='quote'?{verdict:'could_not_determine',ratio:null,quote_source:null}:null,
+    ...(candidates?{candidates}:{}),
     trace,validator,model_steps:modelSteps,totals,evidence,naive:entry.naive??null,truth:entry.truth??null,note:entry.note??null,
     ...(task?{task}:{}),primary,agent_error_percent:error,coingecko_calls:cg.length,coingecko_call_basis:'Distinct CoinGecko fetches recorded in evidence; shared coin-list requests and cache hits without evidence are not counted.',
     fetched:{from:times[0]??null,to:times.at(-1)??null},
@@ -176,6 +178,23 @@ function renderCandidates(items) {
     <span>${e(humanInput(c.symbol??c.name??'Candidate'))} <code>${e(short(c.mint??c.address))}</code></span>
     ${c.reserve_usd==null?'':`<small title="${e(c.reserve_usd)}">${usd(c.reserve_usd)} reserve</small>`}
     ${c.volume_24h_usd==null?'':`<small title="${e(c.volume_24h_usd)}">${usd(c.volume_24h_usd)} volume</small>`}</div>`).join(''));
+}
+export function tryMintInput(input, mint) {
+  const s=String(input??'').trim();
+  const quote=s.match(/^(\S+)(\s+at\s+\$.*)$/i);
+  if(quote)return `${mint}${quote[2]}`;
+  return mint;
+}
+function renderAmbiguousPicks(c) {
+  if(c?.tier?.cause!=='ambiguous_input')return '';
+  const raw=c.candidates?.length?c.candidates:c.trace?.find(t=>t.tool==='resolve_ticker')?.result?.candidates;
+  const items=(raw??[]).filter(x=>x?.mint).sort((a,b)=>(b.reserve_usd??-1)-(a.reserve_usd??-1)).slice(0,5);
+  if(!items.length)return '';
+  return `<div class="candidate-picks" aria-label="Candidate mints"><p class="candidate-picks-head">Multiple tokens match that ticker. Pick a mint to check it:</p><div class="candidate-picks-list">${items.map(item=>{
+    const sym=item.symbol??item.name??'Token', res=item.reserve_usd!=null?` · ${item.display?.reserve??usd(item.reserve_usd)} reserve`:'';
+    const next=tryMintInput(c.input,item.mint);
+    return `<button type="button" class="rc-btn" data-try-input="${e(next)}" title="${e(item.mint)}">${e(sym)} · <span class="mono">${e(short(item.mint))}</span>${e(res)} — check this one</button>`;
+  }).join('')}</div></div>`;
 }
 
 const poolDrillCases={
@@ -267,7 +286,7 @@ export function renderCase(c,visible=c?.trace.length??0) {
     title:e(humanInput(c.label)),tone:caseTone(c.tier),verdictText:caseVerdict(c.tier),
     figure:refused?{value:'No price',unit:e(label('cause',c.tier.cause))}:{value:e(casePrice(c.tier)),raw:priceRaw(c.tier),unit:e(context?.unit??'USD')},
     why:e(verdict(c.tier)),
-    extra:context?`<div class="scaled-context"><span>${e(context.symbol)} · ${e(eventTime(context.time))}</span>${context.input_quote_usd!=null?`<span>Input quote · <span title="${e(context.input_quote_usd)}">${e(displayUsd(context.input_quote_usd))}</span></span>`:''}</div>`:'',
+    extra:`${context?`<div class="scaled-context"><span>${e(context.symbol)} · ${e(eventTime(context.time))}</span>${context.input_quote_usd!=null?`<span>Input quote · <span title="${e(context.input_quote_usd)}">${e(displayUsd(context.input_quote_usd))}</span></span>`:''}</div>`:''}${renderAmbiguousPicks(c)}`,
     facts:caseFacts(c),proof:recordedProof(c),actions:caseActions(false)})}</section>`;
   const replay=`${Object.hasOwn(poolDrillCases,c.id)?renderPoolDrill(c,visible>=c.trace.length):''}
     <div class="replay-head"><div><strong>Replay the investigation</strong><span class="meta">${e(c.planner)} planner · ${c.id==='try'?'live':'recorded'}</span></div>

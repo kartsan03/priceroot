@@ -7,6 +7,9 @@ export const CG_BASE = 'https://pro-api.coingecko.com/api/v3';
 export class CallCapError extends Error {
   constructor() { super('CoinGecko call cap reached'); }
 }
+export class NoApiKeyError extends Error {
+  constructor() { super('Set COINGECKO_API_KEY'); }
+}
 export class HttpError extends Error {
   status: number;
   constructor(status: number) { super(`Upstream request failed (HTTP ${status})`); this.status = status; }
@@ -127,7 +130,7 @@ export class HttpClient {
       const headers: Record<string, string> = { accept: 'application/json' };
       if (lane === 'cg') {
         const key = process.env.COINGECKO_API_KEY;
-        if (!key) throw new Error('Set COINGECKO_API_KEY');
+        if (!key) throw new NoApiKeyError();
         headers['x-cg-pro-api-key'] = key;
         this.calls++;
       } else headers['content-type'] = 'application/json';

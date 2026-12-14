@@ -1,0 +1,13 @@
+{
+  "wallet": "GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC",
+  "from": "2026-12-11",
+  "to": "2026-12-12",
+  "extraction_complete": true,
+  "method": "v2",
+  "discovered": 0,
+  "investigated": 0,
+  "coingecko_calls": 2,
+  "warnings": [],
+  "remaining": [],
+  "http_retries": 0
+}

@@ -583,6 +583,7 @@ async function boot() {
     if(target.hasAttribute('data-koinly')){const file=view()==='row'?rowKoinly(state.row):recoveryKoinly(state.recovery);if(file)download(file);return;}
     if(target.hasAttribute('data-case-koinly')){const file=caseKoinlyFile(state.currentCase);if(file)download(file);}
     if(target.hasAttribute('data-case-details') && state.currentCase){opener=target;showDrawer(renderCaseDrawer(state.currentCase,drawerSeal()));}
+    if(target.dataset.tryInput){$('ask-text').value=target.dataset.tryInput;submitAsk();return;}
     if(target.dataset.open)openRow(target.dataset.open);
     if(target.dataset.filter){state.filter=target.dataset.filter;const active=state.filter;render();document.querySelector(`[data-filter="${active}"]`)?.focus();}
     if(target.dataset.download) {
@@ -615,9 +616,9 @@ async function boot() {
     try {const result=await provider.connect();$('wallet').value=(result.publicKey ?? provider.publicKey).toString();status('');}catch{status('Wallet connection cancelled.');}
   };
   const askStatus=text=>{$('ask-status').textContent=text;$('ask-status').hidden=!text;};
-  // The landing composer links here with ?ask=; prefill the input and leave sending to the user.
-  const asked=new URLSearchParams(location.search).get('ask');
-  if(asked){$('ask-text').value=asked.slice(0,500);$('case-ask').hidden=false;$('ask-text').focus({preventScroll:true});}
+  // The landing composer links here with ?ask=; prefill and run it once boot finishes so no unrelated case flashes first.
+  const asked=new URLSearchParams(location.search).get('ask')?.trim()??'';
+  if(asked){$('ask-text').value=asked.slice(0,500);$('case-ask').hidden=false;}
   // Own model key: provider pills, preset models (or a custom name), and a base URL for a local OpenAI-compatible server.
   const OWN={openai:{name:'OpenAI',models:['gpt-6-luna','gpt-5.6-sol','gpt-5.6-luna'],key:'sk-…'},anthropic:{name:'Anthropic',models:['claude-sonnet-5-5','claude-opus-5-5','claude-haiku-5-5'],key:'sk-ant-…'},
     gemini:{name:'Gemini',models:['gemini-3.8-flash','gemini-4-carbon','gemini-4-hydrogen'],key:'AIza…'},local:{name:'local',models:['qwen3:8b','llama3.3'],key:'Optional'}};
@@ -673,8 +674,12 @@ async function boot() {
   }
   $('ask-model-pick').onchange=()=>{if(syncModel())$('ask-model').focus();};
   pickProvider('openai');
-  $('ask-form').onsubmit=async event=>{
-    event.preventDefault();
+  const askErrorText=(raw,fallback='Investigation unavailable. Check the input or try again.')=>{
+    if(/COINGECKO_API_KEY|has no CoinGecko key/i.test(String(raw??'')))return 'This server has no CoinGecko key; the hosted site does.';
+    return fallback;
+  };
+  async function submitAsk(event) {
+    event?.preventDefault();
     const provider=ownProvider(),base=provider==='local'?$('ask-base').value.trim():'';
     let key=$('ask-key').value.trim(),model=$('ask-model').value.trim();
     const own=Boolean(key||base);
@@ -691,7 +696,7 @@ async function boot() {
         const response=await fetch('/api/recover',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({text})});
         const body=await response.json().catch(()=>({}));
         if(requestId!==state.caseLoading)return;
-        if(!response.ok||body.error||!body.tier){askStatus(body.error??'Recovery unavailable. Try a sample case.');return;}
+        if(!response.ok||body.error||!body.tier){askStatus(askErrorText(body.error,body.error??'Recovery unavailable. Try a sample case.'));return;}
         state.recovery=body;history.replaceState(null,'','#/recover');render();askStatus('');
       } catch {if(requestId===state.caseLoading)askStatus('Recovery unavailable. Try a sample case.');}
       finally {$('ask-submit').disabled=false;}
@@ -703,8 +708,8 @@ async function boot() {
     try {
       const pending=fetch('/api/ask',{method:'POST',headers,body:JSON.stringify({text,planner,...(own?{model,provider,...(base?{base_url:base}:{})}:{})})});
       key='';delete headers['x-model-key'];
-      const response=await pending,body=await response.json();
-      if(!response.ok || body.error)throw new Error('Investigation unavailable. Check the input or try again.');
+      const response=await pending,body=await response.json().catch(()=>({}));
+      if(!response.ok || body.error)throw new Error(body.error||'Failed');
       const c=packCase({id:'try',label:'Your input',kind:'live',planner,input:text},body);
       if(requestId!==state.caseLoading)return;
       state.currentCase=c;state.visible=c.trace.length;
@@ -712,9 +717,11 @@ async function boot() {
       history.replaceState(null,'','#/case/try');render();askStatus('');
     } catch(error) {
       if(requestId!==state.caseLoading)return;
-      state.currentCase=null;render();$('screen').innerHTML='<p class="empty">Investigation unavailable. Check the input or try again.</p>';askStatus('');
+      const message=askErrorText(error?.message);
+      state.currentCase=null;render();$('screen').innerHTML=`<p class="empty">${e(message)}</p>`;askStatus('');
     } finally {key='';model='';$('ask-submit').disabled=false;}
-  };
+  }
+  $('ask-form').onsubmit=submitAsk;
   $('wallet-form').onsubmit=async event=>{
     event.preventDefault();
     let key=$('ask-key').value.trim(), model=$('ask-model').value.trim();
@@ -776,11 +783,18 @@ async function boot() {
     renderLedgers();
     $('run-ledgers').querySelector('[data-later]')?.focus();
   });
-  await route();
-  const requestedRow=new URL(location.href).searchParams.get('row');
-  if(view()==='run'&&requestedRow){
-    const row=state.run?.investigations.find(r=>r.event.symbol===requestedRow);
-    if(row)openRow(row.event.id);
+  if(asked){
+    history.replaceState(null,'','#/case/try');
+    render();
+    $('screen').innerHTML='<p class="empty loading">Investigating your input…</p>';
+    await submitAsk();
+  }else{
+    await route();
+    const requestedRow=new URL(location.href).searchParams.get('row');
+    if(view()==='run'&&requestedRow){
+      const row=state.run?.investigations.find(r=>r.event.symbol===requestedRow);
+      if(row)openRow(row.event.id);
+    }
   }
 }
 if(typeof document!=='undefined')boot().catch(()=>{document.getElementById('screen').innerHTML='<p class="empty">Saved data unavailable.</p>';});

@@ -14,16 +14,17 @@ const ROWS = {
 const sha = (bytes: Uint8Array | Buffer) => createHash('sha256').update(bytes).digest('hex');
 const ledger = async () => (await readFile(new URL('../eval/runs/ledger.jsonl', import.meta.url), 'utf8')).trim().split('\n').map(line => JSON.parse(line));
 
+const NEWEST_DAY = '2026-12-13';
 test('Verify Seal defaults to the newest 38/38 pack, and that pack is the one in the run ledger', async () => {
   const days = JSON.parse(String(await web('runs/daily.json')));
   const newest = [...days].sort((a: any, b: any) => b.seal.slot - a.seal.slot)[0];
-  assert.equal(newest.day, DAY);
+  assert.equal(newest.day, NEWEST_DAY);
   assert.equal(newest.wallets.length, 38);
-  assert.equal(newest.seal.file, `daily/pack-${DAY}.json`);
+  assert.equal(newest.seal.file, `daily/pack-${NEWEST_DAY}.json`);
   const pack = await web(newest.seal.file.replace(/^/, 'runs/'));
   assert.ok(pack.length <= 500_000, 'pack stays small');
   assert.equal(sha(pack), newest.seal.sha256);
-  const entry = (await ledger()).find(line => line.day === DAY && line.job === 'watchlist');
+  const entry = (await ledger()).find(line => line.day === NEWEST_DAY && line.job === 'watchlist');
   assert.equal(entry.artifact_sha256, newest.seal.sha256);
   assert.equal(entry.artifact, 'pack.json');
   assert.equal(newest.seal.memo, `unpriced:v1:run:${newest.seal.sha256}`);

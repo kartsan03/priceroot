@@ -1,0 +1,30 @@
+[
+  {
+    "event": {
+      "id": "receipt:solana_479403636_3RvrGSCUrnNfb8Hi4Xs38HYU8DFY9i4B8MqMDFsrAV25szaBFJz8mGbuvbzVgQfnX9f3Fbos2siFYvPpnmpNs8gp_10_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-09T12:53:46Z",
+      "mint": "AKKMuJtsVRJp4ZKAp9uNa6fKTx21q4m8Ye1Cqz7AnpS1",
+      "symbol": "AKKMuJtsVRJp4ZKAp9uNa6fKTx21q4m8Ye1Cqz7AnpS1",
+      "amount": "1000.0",
+      "counterparty": null,
+      "tx_hash": "3RvrGSCUrnNfb8Hi4Xs38HYU8DFY9i4B8MqMDFsrAV25szaBFJz8mGbuvbzVgQfnX9f3Fbos2siFYvPpnmpNs8gp",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8/transfers?direction=in&from=2026-12-09T00%3A00&per_page=300&to=2026-12-10T00%3A00",
+      "source_fetched_at": "2026-12-10T04:36:16.255Z"
+    },
+    "decision": {
+      "category": "unsolicited_receipt",
+      "price_usd": null,
+      "tier_used": "could_not_determine",
+      "confidence": 0,
+      "escalate": true,
+      "reason": "Could not determine: not_indexed (token info returned HTTP 404).",
+      "evidence_urls": [
+        "https://solscan.io/tx/3RvrGSCUrnNfb8Hi4Xs38HYU8DFY9i4B8MqMDFsrAV25szaBFJz8mGbuvbzVgQfnX9f3Fbos2siFYvPpnmpNs8gp",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8/transfers?direction=in&from=2026-12-09T00%3A00&per_page=300&to=2026-12-10T00%3A00",
+        "https://solscan.io/token/AKKMuJtsVRJp4ZKAp9uNa6fKTx21q4m8Ye1Cqz7AnpS1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/AKKMuJtsVRJp4ZKAp9uNa6fKTx21q4m8Ye1Cqz7AnpS1/info"
+      ]
+    }
+  }
+]

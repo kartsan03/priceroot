@@ -6,7 +6,7 @@ import type { IncomingMessage, ServerResponse } from 'node:http';
 import { ACTION_HEADERS, ACTIONS_RULES, attestMemo, createHandler, sealedPacks, walletKey } from '../api/actions.ts';
 import { base58Decode, base58Encode, MEMO_PROGRAM } from '../src/seal.ts';
 
-const SHA = '1bf87f8989a67f5d12364e0ec6a9c2fb1d28f4274bd0e5c392d2535f0347d09d';
+const SHA = 'bf0bfd4c68a7495af0d66e53602e08467ca9729cf695f25072c0bdf66cc01c50';
 const WALLET = '9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL';
 const BLOCKHASH = base58Encode(new Uint8Array(32).fill(7));
 const rpc = (calls: any[] = []) => (async (url: string, init: any) => {
@@ -33,7 +33,7 @@ const corsOk = (headers: any) => {
 
 test('the shipped packs list starts with the newest sealed 38-wallet day', async () => {
   const [newest] = await sealedPacks();
-  assert.deepEqual({ day: newest.day, sha256: newest.sha256, wallets: newest.wallets }, { day: '2026-12-07', sha256: SHA, wallets: 38 });
+  assert.deepEqual({ day: newest.day, sha256: newest.sha256, wallets: newest.wallets }, { day: '2026-12-13', sha256: SHA, wallets: 38 });
 });
 
 test('actions.json maps the action paths and every response carries the Actions CORS headers', async () => {
@@ -56,8 +56,9 @@ test('GET describes the newest sealed pack with an absolute icon and one transac
   assert.equal(body.icon, 'https://priceroot.example/action-icon.png');
   const png = readFileSync(new URL('../web/action-icon.png', import.meta.url));
   assert.deepEqual([...png.subarray(1, 4)], [0x50, 0x4e, 0x47], 'the icon the action points at ships as a PNG');
-  assert.match(body.title, /2026-12-07/);
+  assert.match(body.title, /2026-12-13/);
   assert.match(body.description, /38 wallets/);
+  assert.match(body.description, /after Verify on Solana shows match/);
   assert.match(body.description, /CoinGecko/);
   assert.equal(body.links.actions.length, 1);
   assert.deepEqual(body.links.actions[0], { type: 'transaction', label: 'Co-sign pack digest', href: `/api/actions/seal?sha256=${SHA}` });

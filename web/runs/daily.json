@@ -1,5 +1,4775 @@
 [
   {
+    "day": "2026-12-13",
+    "method_commit": "fea907e",
+    "planner": "fixed",
+    "seal": {
+      "kind": "run",
+      "file": "daily/pack-2026-12-13.json",
+      "sha256": "bf0bfd4c68a7495af0d66e53602e08467ca9729cf695f25072c0bdf66cc01c50",
+      "memo": "unpriced:v1:run:bf0bfd4c68a7495af0d66e53602e08467ca9729cf695f25072c0bdf66cc01c50",
+      "signature": "6796731AY849osgqLEAco3tR6whpA28xkEQsVTuLXoCdo9tX93BnwBRctfhWKrDxs7CyC87ZBRnwDP6NKJd5u4R9",
+      "slot": 481278933,
+      "confirmed_at": "2026-12-14T04:38:45.041Z",
+      "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT",
+      "source_file": "eval/sched/2026-12-13/pack.json",
+      "label": "Daily run seal"
+    },
+    "wallets": [
+      {
+        "wallet": "27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK",
+        "discovered": 7,
+        "investigated": 7,
+        "priced": 7,
+        "refused": 0,
+        "coingecko_calls": 35,
+        "file": "daily/2026-12-13-27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK.json",
+        "source_hashes": [
+          "7217d5cc75fef857afbe46f60153ce9d9cdf6414ae4c9b71392c7b179d72594e",
+          "7f1dd1d4a71a676ee9f71e5cb01d244a69525f8e23b8537b405761544bc852ac"
+        ],
+        "display": {
+          "discovered": "7",
+          "investigated": "7",
+          "priced": "7",
+          "refused": "0",
+          "coingecko_calls": "35"
+        }
+      },
+      {
+        "wallet": "2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4.json",
+        "source_hashes": [
+          "d1aec3fe19dc3a1baf121e30756c3dba8214da62dc80ec255f21e1c9e3c59834",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p",
+        "discovered": 3,
+        "investigated": 3,
+        "priced": 0,
+        "refused": 3,
+        "coingecko_calls": 23,
+        "file": "daily/2026-12-13-2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p.json",
+        "source_hashes": [
+          "28eae3f5bdd93c8de39a94821f3b3a354af99fed37a39a20bfe16e6635071f10",
+          "86bcfcc6a167863c1970a089dbdb97953a752c7d7fe28fc3c57a119376e0c26b"
+        ],
+        "display": {
+          "discovered": "3",
+          "investigated": "3",
+          "priced": "0",
+          "refused": "3",
+          "coingecko_calls": "23"
+        }
+      },
+      {
+        "wallet": "3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U.json",
+        "source_hashes": [
+          "a4517e511ffb6e6b277272c76f3a01ec40a1fe827c2b08b790fc5656ef6e79ef",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 0,
+        "refused": 1,
+        "coingecko_calls": 9,
+        "file": "daily/2026-12-13-54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu.json",
+        "source_hashes": [
+          "0cf307c416bdc55aacc77d784c2f59fef48a78d44a8d662bd57a3e6721318296",
+          "ae282df33f9b2b3d5d1aa29ef393ee99fbde2b8c0fc9880fbf77a38f45d0f67b"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "0",
+          "refused": "1",
+          "coingecko_calls": "9"
+        }
+      },
+      {
+        "wallet": "5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4",
+        "discovered": 12,
+        "investigated": 12,
+        "priced": 12,
+        "refused": 0,
+        "coingecko_calls": 29,
+        "file": "daily/2026-12-13-5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4.json",
+        "source_hashes": [
+          "b51500cffc2fa7431a3cdc1dbd4b85858f3b4045c2a518757ca88e47451b5189",
+          "4afb4b9d11d2003b250cdb3128b9a052a00bf514e06819f8c3139a40820fdbd7"
+        ],
+        "display": {
+          "discovered": "12",
+          "investigated": "12",
+          "priced": "12",
+          "refused": "0",
+          "coingecko_calls": "29"
+        }
+      },
+      {
+        "wallet": "5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx.json",
+        "source_hashes": [
+          "925849ce88bdd986e7b5baf57836ef5fa016a6e3f99f8e276205ddf878ee6753",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16.json",
+        "source_hashes": [
+          "a79b42fe7c283bff538faeb40b72f61c9066811f7f850396b1e8a2958f63fce7",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB.json",
+        "source_hashes": [
+          "f0bf0cb19a82a02988ba775cf53f3e734125860140b836d85679dd225262535b",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V.json",
+        "source_hashes": [
+          "fe697d6c12ebb1633cfb1347b3f00e36a8e06601d82d466491fe66ef7b304bb1",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow.json",
+        "source_hashes": [
+          "9652f56ffa2dc5d654fcb85e3a0e6568614df97f1aab706a34e41e7f96ab54fc",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6",
+        "discovered": 3,
+        "investigated": 3,
+        "priced": 0,
+        "refused": 3,
+        "coingecko_calls": 23,
+        "file": "daily/2026-12-13-8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6.json",
+        "source_hashes": [
+          "7a5caa067de20b742a93296181783597ebec97d3a1e833ba8c68e987d1b968ba",
+          "9abd490cfb4c062b7e68df5e69d99ad9fa05bb73e6142fc66cf51efac716ada8"
+        ],
+        "display": {
+          "discovered": "3",
+          "investigated": "3",
+          "priced": "0",
+          "refused": "3",
+          "coingecko_calls": "23"
+        }
+      },
+      {
+        "wallet": "8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt.json",
+        "source_hashes": [
+          "b036b579561bd3ecdd45eb4fc2403942857baff7529dff8abc9c01e7262c98cc",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 7,
+        "file": "daily/2026-12-13-98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe.json",
+        "source_hashes": [
+          "9deb98749db176996b3416c861fd87306bfb03cb7788e330ef3550b9a8383fc5",
+          "b9b098c885db6f58f23772e61c60766cdd5b2f29a78d91747adfa2ffe6e6cfcf"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "7"
+        }
+      },
+      {
+        "wallet": "9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8.json",
+        "source_hashes": [
+          "d1131451b4adee75edb2daa44c4a3f127f56d110971c861fb43aa70caa8296d5",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J.json",
+        "source_hashes": [
+          "a4a5694c716bf30c018e956395a3c099fc1f989ccefefed8488e3cd4aaf1b9ac",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL",
+        "discovered": 4,
+        "investigated": 4,
+        "priced": 4,
+        "refused": 0,
+        "coingecko_calls": 25,
+        "file": "daily/2026-12-13-9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL.json",
+        "source_hashes": [
+          "0265ac8ae2b0802be72555805848cdacc7127e267e63f332171435917e7a4a9a",
+          "c12f0c7bf1673620dd0b78b08e59d6e1e3194b565216e9551d99c3dbc6ae41a5"
+        ],
+        "display": {
+          "discovered": "4",
+          "investigated": "4",
+          "priced": "4",
+          "refused": "0",
+          "coingecko_calls": "25"
+        }
+      },
+      {
+        "wallet": "9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8",
+        "discovered": 105,
+        "investigated": 20,
+        "priced": 16,
+        "refused": 4,
+        "coingecko_calls": 97,
+        "file": "daily/2026-12-13-9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8.json",
+        "source_hashes": [
+          "deb0baac7c5ddd51dc64ca650fbd19ee0756bf96c7793f65e433ba28c8d8d619",
+          "60c93bd29acab38b5fc4275f3bca51bad78de59a9ac46fca5e707e961fa0fa1e"
+        ],
+        "display": {
+          "discovered": "105",
+          "investigated": "20",
+          "priced": "16",
+          "refused": "4",
+          "coingecko_calls": "97"
+        }
+      },
+      {
+        "wallet": "AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u.json",
+        "source_hashes": [
+          "11e0c746ffcc2facacb3a7b86cf2c081b216cd2e8a39cecf3345853fc5ffe64b",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 0,
+        "refused": 2,
+        "coingecko_calls": 4,
+        "file": "daily/2026-12-13-Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc.json",
+        "source_hashes": [
+          "51900b1a60ade57217324dbf4e0a3b7e1ffa270a80a0586c4fdc8429c678ecba",
+          "7bd375cfdf32846b9ca1aaaae9543cdf5e5a640462a82af4f80f8afefd0691a1"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "0",
+          "refused": "2",
+          "coingecko_calls": "4"
+        }
+      },
+      {
+        "wallet": "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA.json",
+        "source_hashes": [
+          "8ef016d8944bc11639c142b8be436774d9f0e4a5fadc9835a62e00bae54c76f9",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS",
+        "discovered": 30,
+        "investigated": 20,
+        "priced": 10,
+        "refused": 9,
+        "coingecko_calls": 66,
+        "file": "daily/2026-12-13-CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS.json",
+        "source_hashes": [
+          "b62f94becda2223890b780c24991a2ed92c32dc5aeab9250e84dafb52c7a0a26",
+          "eda904ad3c4222b4f7ce726923123172eb7598fe8649e3cc573adeb741cb7bef"
+        ],
+        "display": {
+          "discovered": "30",
+          "investigated": "20",
+          "priced": "10",
+          "refused": "9",
+          "coingecko_calls": "66"
+        }
+      },
+      {
+        "wallet": "DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w.json",
+        "source_hashes": [
+          "9dd0f9185bf90df9e9db8c61c595ddda520af87e50a30a150f75fedf08c426d1",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3.json",
+        "source_hashes": [
+          "ad774767ca659e8d4784fbbec2c3e4bab1141e627fc285f3c4a51ed815a7aae0",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 0,
+        "refused": 1,
+        "coingecko_calls": 3,
+        "file": "daily/2026-12-13-EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp.json",
+        "source_hashes": [
+          "3f032136e0d9438345c6edb68145214c99442579ee5ebbe62825a55a4f56dd02",
+          "ead5119ff282dc5fec117a0677b8959278c480ca3a0f41045467ce3245647190"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "0",
+          "refused": "1",
+          "coingecko_calls": "3"
+        }
+      },
+      {
+        "wallet": "EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 0,
+        "refused": 1,
+        "coingecko_calls": 9,
+        "file": "daily/2026-12-13-EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5.json",
+        "source_hashes": [
+          "03c7bed27b6cf1ffffc244cbc7742c2c0e7c42dfdb66f407c27585a2bb78eaf4",
+          "4119b5a2e36677ccf7df159e80c2be5e13220864dea74b58f40946425e40aed8"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "0",
+          "refused": "1",
+          "coingecko_calls": "9"
+        }
+      },
+      {
+        "wallet": "FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL.json",
+        "source_hashes": [
+          "9338b2931875707b923ffb93e478516ee5fbb568a6e106a681f7d5bd5db2b51f",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh.json",
+        "source_hashes": [
+          "7aa4f8114865e984865900caa4acb0457ec5d540cbe17c30e7a2947c75619d18",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH.json",
+        "source_hashes": [
+          "37316b8264e5f9064edd384f44204397a4ad560a5ea2595c9eb8188d58b8dd99",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 3,
+        "file": "daily/2026-12-13-FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL.json",
+        "source_hashes": [
+          "d4edc92422c458996aab550645d16303a00ddb02348ccde841c3c79ff538059f",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "3"
+        }
+      },
+      {
+        "wallet": "GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT",
+        "discovered": 9,
+        "investigated": 9,
+        "priced": 8,
+        "refused": 1,
+        "coingecko_calls": 39,
+        "file": "daily/2026-12-13-GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT.json",
+        "source_hashes": [
+          "13aaf480cc79735ddaf3807b949d99bc3a5f56e90f0a4a19b96186471fadcee2",
+          "f93e525d6e72eb257aea14c084f94ff6cac6eb35335cb07072a6d182c78cc9ac"
+        ],
+        "display": {
+          "discovered": "9",
+          "investigated": "9",
+          "priced": "8",
+          "refused": "1",
+          "coingecko_calls": "39"
+        }
+      },
+      {
+        "wallet": "GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC.json",
+        "source_hashes": [
+          "b3ced624ff6e8c1e1501eddff05cbfa456a98d4c6379afcff449cbf2025b58ef",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx.json",
+        "source_hashes": [
+          "a9373ac0d0cc40edd8078019f31f36d600f5dfd127719339df5c49e77157a8be",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud.json",
+        "source_hashes": [
+          "63de98aa288c380d73831dba41390edc403dd7652f691de6c21b0d0fabc195d4",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum.json",
+        "source_hashes": [
+          "c12f1b2ee87a1f0e04a4bf74df993e68a0d080d8b0efd94e7773dc6cfd2d708a",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX.json",
+        "source_hashes": [
+          "5021dad2a316df6ad683e32594c7a399138486a01458bf6dc6abaaba6935c3d8",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p.json",
+        "source_hashes": [
+          "c1d8865cb7b7eebff3f3c638ab055805822ade44cdcdfb3212894c1737be00dc",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-13-yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF.json",
+        "source_hashes": [
+          "55f7cb2484d8204fc2eed3bfc420b4ee08c4afca0209db63444f8273f5db91e2",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      }
+    ],
+    "totals": {
+      "wallets": 38,
+      "discovered": 179,
+      "investigated": 84,
+      "priced": 58,
+      "refused": 25,
+      "coingecko_calls": 420
+    },
+    "display": {
+      "wallets": "38",
+      "discovered": "179",
+      "investigated": "84",
+      "priced": "58",
+      "refused": "25",
+      "coingecko_calls": "420"
+    }
+  },
+  {
+    "day": "2026-12-12",
+    "method_commit": "fea907e",
+    "planner": "fixed",
+    "seal": {
+      "kind": "run",
+      "file": "daily/pack-2026-12-12.json",
+      "sha256": "37649b8af0f62cb96ad1117a89ce4d194417509ce98c278c3464ce5132af5285",
+      "memo": "unpriced:v1:run:37649b8af0f62cb96ad1117a89ce4d194417509ce98c278c3464ce5132af5285",
+      "signature": "5v9F11Np4akrbCuUY35r4g8oDBUGaNf1NJW6W68F3P6zimsLbSxMR1DpSrhGFRAi4Jvay81Bc1TeKT32XHdrEDk8",
+      "slot": 480876495,
+      "confirmed_at": "2026-12-13T04:38:34.296Z",
+      "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT",
+      "source_file": "eval/sched/2026-12-12/pack.json",
+      "label": "Daily run seal"
+    },
+    "wallets": [
+      {
+        "wallet": "27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 7,
+        "file": "daily/2026-12-12-27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK.json",
+        "source_hashes": [
+          "40b67d868054ce8d70a2ce5bbe99eb8f4378e032b79d76db5581e1032e7dc80d",
+          "cdb147279d5774c446bcc25cc0b846cea81cf32e1a8cf80f2570c37d1b9419d6"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "7"
+        }
+      },
+      {
+        "wallet": "2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4.json",
+        "source_hashes": [
+          "ad223338a3dd48b00841b056c0409d179162d95569dfe5a878c30a62005816c2",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p",
+        "discovered": 6,
+        "investigated": 6,
+        "priced": 0,
+        "refused": 6,
+        "coingecko_calls": 38,
+        "file": "daily/2026-12-12-2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p.json",
+        "source_hashes": [
+          "e40312dbd4bc52cb0bf4527501ad3fc425438caa47836fb872a35062cc7c2349",
+          "c8226e304c73251467f80c56698558afc0365d8c45d2f6110809825e11d44e03"
+        ],
+        "display": {
+          "discovered": "6",
+          "investigated": "6",
+          "priced": "0",
+          "refused": "6",
+          "coingecko_calls": "38"
+        }
+      },
+      {
+        "wallet": "3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U.json",
+        "source_hashes": [
+          "ec8cb8ba49217c573f8f5e46c719d5f1b2d2472acc78cea513caa9bd93f41f4d",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu",
+        "discovered": 3,
+        "investigated": 3,
+        "priced": 0,
+        "refused": 3,
+        "coingecko_calls": 15,
+        "file": "daily/2026-12-12-54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu.json",
+        "source_hashes": [
+          "3a1a3e0f0f8a831588351bb87617d3c1bb6efe2f9efcb5a7d7d42b05ab921478",
+          "f318805d6712e464dada0cd2860f2d695b9053e90fc0d030552fd5a8d82d312b"
+        ],
+        "display": {
+          "discovered": "3",
+          "investigated": "3",
+          "priced": "0",
+          "refused": "3",
+          "coingecko_calls": "15"
+        }
+      },
+      {
+        "wallet": "5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4.json",
+        "source_hashes": [
+          "b41a718598e1177d0931d647e8402117bb8aaf58ba2ebdfc8fd928bcaca08ffd",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx",
+        "discovered": 4,
+        "investigated": 4,
+        "priced": 1,
+        "refused": 3,
+        "coingecko_calls": 10,
+        "file": "daily/2026-12-12-5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx.json",
+        "source_hashes": [
+          "e6ef60b9d50f27c82c27f62dde3485bcdd6e035b2127f9e76e87f0bf5e38fabf",
+          "b93bdf0a1d29adff033595f02978a876c96bd737ec556f0c47e5ba9d8310e67d"
+        ],
+        "display": {
+          "discovered": "4",
+          "investigated": "4",
+          "priced": "1",
+          "refused": "3",
+          "coingecko_calls": "10"
+        }
+      },
+      {
+        "wallet": "5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16.json",
+        "source_hashes": [
+          "c0f2b683b3501647f1ed9bdb88f0b8c8c27c4729c4f4327354ea0280886fe8cb",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB.json",
+        "source_hashes": [
+          "f238537a2354649e6fe5fff3f16833d97323d3750a98aa4e85ede15e91519a1a",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V.json",
+        "source_hashes": [
+          "cd543e5e526076949e1398ced9a27ba88b72888ae94dcb84ddb64b4ae66b93e6",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow.json",
+        "source_hashes": [
+          "61f9cb7b257bc670660647f7f658d3011828b0cd6716509f5523ad2122d29ae0",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6",
+        "discovered": 6,
+        "investigated": 6,
+        "priced": 0,
+        "refused": 6,
+        "coingecko_calls": 38,
+        "file": "daily/2026-12-12-8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6.json",
+        "source_hashes": [
+          "c9bde4b26a209955c22246ce2b9f008f5bc451dc1d66d29df60cd7e189bf0b1c",
+          "45505eaf5cff11d50d8f893b6fdeb83eee3cc83cef7caaac7a08b7028ce097e2"
+        ],
+        "display": {
+          "discovered": "6",
+          "investigated": "6",
+          "priced": "0",
+          "refused": "6",
+          "coingecko_calls": "38"
+        }
+      },
+      {
+        "wallet": "8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt.json",
+        "source_hashes": [
+          "1c64a57e52246de5885b7acac4843d7f25e5f44b0778e3699a62015ef27574d5",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe.json",
+        "source_hashes": [
+          "75b8b4f7ffc450ffd158b143dd532d2550af25ae0e0c043ccb5f1b5a5fadfa8b",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8.json",
+        "source_hashes": [
+          "97531b3590f991e21ebeeffb709e7fc3956fb66fff0d8121cd76aaa29ea1b750",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J.json",
+        "source_hashes": [
+          "b32a8b9d9472aa8e3aaa016b4185461530d2806a05c5aa0787e70c9b5f3dc1fb",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 16,
+        "file": "daily/2026-12-12-9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL.json",
+        "source_hashes": [
+          "100509c75f01cfc3505088a9f374d4d4c96b2632c3d350a64ba580d6016db6b1",
+          "aa49231cd96e549da3654c22ef3ef67c1f7080cee9cd7e96ed83ce090afcabd8"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "16"
+        }
+      },
+      {
+        "wallet": "9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8",
+        "discovered": 199,
+        "investigated": 20,
+        "priced": 20,
+        "refused": 0,
+        "coingecko_calls": 45,
+        "file": "daily/2026-12-12-9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8.json",
+        "source_hashes": [
+          "a085afe5de18dc335df01051cf08435d60fcb42756e8f40a24f616321d169210",
+          "99ffac41dbc8a0ecc7a7b2fa4b89c00ec9b58a37bef7844eb0f41a78d7cf44ad"
+        ],
+        "display": {
+          "discovered": "199",
+          "investigated": "20",
+          "priced": "20",
+          "refused": "0",
+          "coingecko_calls": "45"
+        }
+      },
+      {
+        "wallet": "AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 2,
+        "refused": 0,
+        "coingecko_calls": 6,
+        "file": "daily/2026-12-12-AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u.json",
+        "source_hashes": [
+          "10942554fe66db22ce59d80103c125d0a197cb5c35bebe4dc063e128773af6ac",
+          "908d4e066cdbe7fb8fa4a60ff44d745f9942a9a0ae6f01dd91409d64d15c78d4"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "2",
+          "refused": "0",
+          "coingecko_calls": "6"
+        }
+      },
+      {
+        "wallet": "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc.json",
+        "source_hashes": [
+          "1acc62ce75d4943c94dd8e8699de34db02562f8600d2d0a4bcd975cf8f07a979",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA.json",
+        "source_hashes": [
+          "9012a6831a8d2fb3af2c5e2f0b7ec4052e644dc5255f1dd8cfde770b92e409ea",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS",
+        "discovered": 36,
+        "investigated": 20,
+        "priced": 20,
+        "refused": 0,
+        "coingecko_calls": 51,
+        "file": "daily/2026-12-12-CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS.json",
+        "source_hashes": [
+          "4e84273fc043b4592b220484accfded51f0bc90767d145b07ff9c34572e79868",
+          "d3ecabcd1c5f06f58000a349c19d0003f9220960e25048bf4aa904499cea57ee"
+        ],
+        "display": {
+          "discovered": "36",
+          "investigated": "20",
+          "priced": "20",
+          "refused": "0",
+          "coingecko_calls": "51"
+        }
+      },
+      {
+        "wallet": "DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w.json",
+        "source_hashes": [
+          "a942c47557fdf83611528c791e8996e05688566fd8aa3b5db82220966d0414e6",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3.json",
+        "source_hashes": [
+          "755e088a93d130cdc77e59ef088ed7af776ef70a0c4e8b7702dc30af49546729",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp.json",
+        "source_hashes": [
+          "6a04430528af08e8c2b4c92cdf870f4b970776c4267f72d78a9742bde67b0db1",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 0,
+        "refused": 2,
+        "coingecko_calls": 14,
+        "file": "daily/2026-12-12-EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5.json",
+        "source_hashes": [
+          "ae79e4994861ec02d32301a06e7cd80aa9ee38611b8b7fddccf511abec5bde02",
+          "fc136f5be0151d663db978a4c6e07251c5c72144afa57e89c6e41414f91c1013"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "0",
+          "refused": "2",
+          "coingecko_calls": "14"
+        }
+      },
+      {
+        "wallet": "FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL.json",
+        "source_hashes": [
+          "856f078fece37e2c427503dd9f421ddb8d2244bc5451b10432f1eb2c029e4948",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh.json",
+        "source_hashes": [
+          "1e6f567fc9aa061bdcf5ad14df803ae72b79102c8e55126e6b5f9b29439b4e7e",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH.json",
+        "source_hashes": [
+          "501011102771c38aa81a9c39cebf801389caecda18eb6d75f40b45cfc47a096a",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 3,
+        "file": "daily/2026-12-12-FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL.json",
+        "source_hashes": [
+          "a43a6a50e55d0aff82e4416d76fb41f5e7f39a1a54b8c291da9e0a87ea875973",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "3"
+        }
+      },
+      {
+        "wallet": "GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT",
+        "discovered": 54,
+        "investigated": 20,
+        "priced": 18,
+        "refused": 0,
+        "coingecko_calls": 53,
+        "file": "daily/2026-12-12-GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT.json",
+        "source_hashes": [
+          "150185075c14818bfdf8000602976bd0b4a8347d06876a8c2a493848df7e7e90",
+          "7c95a82d6380c982458890d36ba1a1d635e99f70b059745752a3eb0e23d57c78"
+        ],
+        "display": {
+          "discovered": "54",
+          "investigated": "20",
+          "priced": "18",
+          "refused": "0",
+          "coingecko_calls": "53"
+        }
+      },
+      {
+        "wallet": "GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC.json",
+        "source_hashes": [
+          "95efba69a96d369911d2206ab8af50fa3df95a090db8ce96ea6264f4112cac50",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx.json",
+        "source_hashes": [
+          "ee558e89957f08d63fffdad2de556e634cd8675dee01cb0a76cd7a00952d65bf",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud.json",
+        "source_hashes": [
+          "4614742be662fc659130df8d7ea3480dc6a14014a0db105e8ab8a1c6a044f975",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum.json",
+        "source_hashes": [
+          "54317a7bac55dca372a3fbffad1218c40ed026934c1aad589dc27858a00198ae",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX.json",
+        "source_hashes": [
+          "882a2182fd6fa5dc34623c2ec495ff89b11a21da517c792327ffafbbb55d71dd",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p.json",
+        "source_hashes": [
+          "d5fcaf841f70830c15f875c3498a1d35b60f883d79c6768c07f096ec1517b8d6",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-12-yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF.json",
+        "source_hashes": [
+          "35ac57f17ed18fe8dd0f4dfdb2eab15315139943b93732121e608926b9678fbc",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      }
+    ],
+    "totals": {
+      "wallets": 38,
+      "discovered": 314,
+      "investigated": 85,
+      "priced": 63,
+      "refused": 20,
+      "coingecko_calls": 348
+    },
+    "display": {
+      "wallets": "38",
+      "discovered": "314",
+      "investigated": "85",
+      "priced": "63",
+      "refused": "20",
+      "coingecko_calls": "348"
+    }
+  },
+  {
+    "day": "2026-12-11",
+    "method_commit": "fea907e",
+    "planner": "fixed",
+    "seal": {
+      "kind": "run",
+      "file": "daily/pack-2026-12-11.json",
+      "sha256": "127f7ec8df1a0c6825e70b0521008fa1b39e024db0dac6733e1e5cf01513db93",
+      "memo": "unpriced:v1:run:127f7ec8df1a0c6825e70b0521008fa1b39e024db0dac6733e1e5cf01513db93",
+      "signature": "DsBoRYGu9EAXsitneRBrj1p1Szn9eiG4UGxdpf6g6vR5T5RxgUm17W9e4uvRDW1VSQjsqRRLkcYV5dLmXnSatCA",
+      "slot": 480473837,
+      "confirmed_at": "2026-12-12T04:39:10.030Z",
+      "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT",
+      "source_file": "eval/sched/2026-12-11/pack.json",
+      "label": "Daily run seal"
+    },
+    "wallets": [
+      {
+        "wallet": "27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 8,
+        "file": "daily/2026-12-11-27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK.json",
+        "source_hashes": [
+          "33dd3636416865d64f02b9caa7c531f1a2bae3d0c06568e874aa3ff784a02b05",
+          "acaaf2b8ba1510d5d74c4000eb130eb11874ee74b2e7226b9f39319b46a27b51"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "8"
+        }
+      },
+      {
+        "wallet": "2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4.json",
+        "source_hashes": [
+          "104ddd5ed921a29d647d99b60351b66527572a3cb30342e3d104890c35fcd8ed",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p",
+        "discovered": 3,
+        "investigated": 3,
+        "priced": 0,
+        "refused": 3,
+        "coingecko_calls": 23,
+        "file": "daily/2026-12-11-2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p.json",
+        "source_hashes": [
+          "a0fa1668e61701e6549ff7876ec0583550252aca2d71cb4ab65331c48ded77d7",
+          "47f0d40a05ac7896feaaf8346458497afba3f7023cd9245c60abfb543b3f12ea"
+        ],
+        "display": {
+          "discovered": "3",
+          "investigated": "3",
+          "priced": "0",
+          "refused": "3",
+          "coingecko_calls": "23"
+        }
+      },
+      {
+        "wallet": "3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U.json",
+        "source_hashes": [
+          "110f9230fa66547e91208eed284848eca4404d95b41e04a9b29680c143979175",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu",
+        "discovered": 6,
+        "investigated": 6,
+        "priced": 4,
+        "refused": 2,
+        "coingecko_calls": 18,
+        "file": "daily/2026-12-11-54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu.json",
+        "source_hashes": [
+          "96d94991dfd7f286e940d87c83426696977b0f5e2b4ed03efed17eddaad22e38",
+          "47541ac7f60ccce43702492a1c639f76feae59ee7c965640a847146f45706243"
+        ],
+        "display": {
+          "discovered": "6",
+          "investigated": "6",
+          "priced": "4",
+          "refused": "2",
+          "coingecko_calls": "18"
+        }
+      },
+      {
+        "wallet": "5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4.json",
+        "source_hashes": [
+          "97fd47ff1cc774382cd563c281e0f0d0958155e94bd71ce160ffbcf1c009a32d",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx",
+        "discovered": 4,
+        "investigated": 4,
+        "priced": 0,
+        "refused": 3,
+        "coingecko_calls": 12,
+        "file": "daily/2026-12-11-5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx.json",
+        "source_hashes": [
+          "597ed7111fa92760983990318397ecd63c0124bc50c3e9bf829ce55b6178c7ff",
+          "b715896ec891d4c09aa0b5f27a1739fb07b032b7717db1e723383d777bb98d05"
+        ],
+        "display": {
+          "discovered": "4",
+          "investigated": "4",
+          "priced": "0",
+          "refused": "3",
+          "coingecko_calls": "12"
+        }
+      },
+      {
+        "wallet": "5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16.json",
+        "source_hashes": [
+          "5081b7237bc22f495c72233ce945bf785690584072b1c9175e2fdd3727944b11",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB.json",
+        "source_hashes": [
+          "1a11636448fbb65fbb8c99569e65105d1c8760e3558be38eebeb377ec6bdfac9",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V.json",
+        "source_hashes": [
+          "1674a5873de8fc650a322afc3a0279f09a552e4d5f234b480595f0e0e9894277",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow.json",
+        "source_hashes": [
+          "5ef2e8014088b96765023ca610ed4fd8d280a4c3707e93d5d24a66df3f3d2df7",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6",
+        "discovered": 3,
+        "investigated": 3,
+        "priced": 0,
+        "refused": 3,
+        "coingecko_calls": 23,
+        "file": "daily/2026-12-11-8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6.json",
+        "source_hashes": [
+          "095db91abeaa55dbab8b1e9d9bf13b8ab1332ecd22f331967d054f5d3f48d55c",
+          "4b1a3d2b385652483d69f2b1bb02afe3e9e1111945f40c4e33e1c92eb6f27cd9"
+        ],
+        "display": {
+          "discovered": "3",
+          "investigated": "3",
+          "priced": "0",
+          "refused": "3",
+          "coingecko_calls": "23"
+        }
+      },
+      {
+        "wallet": "8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt.json",
+        "source_hashes": [
+          "73677b0d9c5196f2d6f8e8e5f26d1815ac0e2b3edee20a8eda0299de7abb277d",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe.json",
+        "source_hashes": [
+          "c213e2e3b505fa2e9a968c29c941600a3ea71c0357edff4bad71f1efd663e709",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8.json",
+        "source_hashes": [
+          "3c44ef7d8f865bc3fde18e788f2675a5f2ac94b7f455e3d327467d872bdd149d",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J.json",
+        "source_hashes": [
+          "ae3051e10dff95ff6e89ea5e13fe35996db967d53d707f31d488feb1e3eb642d",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 16,
+        "file": "daily/2026-12-11-9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL.json",
+        "source_hashes": [
+          "224045b2b14fc691ce417158a49252b3871e7abecebe26d85c66a7ba7a7eaa44",
+          "dc6a2e84e6219d7cba3ccbbb80f526667452bc242b9c061119bb02d9739c4aa1"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "16"
+        }
+      },
+      {
+        "wallet": "9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8",
+        "discovered": 118,
+        "investigated": 20,
+        "priced": 17,
+        "refused": 3,
+        "coingecko_calls": 48,
+        "file": "daily/2026-12-11-9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8.json",
+        "source_hashes": [
+          "87fef69bc135d046391492597c50933d1c623d9a464d37e7307e0c19e92efb44",
+          "8ec03877ca32664ea0430cb111ebc43106bd5799e1d045e00bf6deb2e22f9b5e"
+        ],
+        "display": {
+          "discovered": "118",
+          "investigated": "20",
+          "priced": "17",
+          "refused": "3",
+          "coingecko_calls": "48"
+        }
+      },
+      {
+        "wallet": "AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u",
+        "discovered": 14,
+        "investigated": 14,
+        "priced": 14,
+        "refused": 0,
+        "coingecko_calls": 60,
+        "file": "daily/2026-12-11-AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u.json",
+        "source_hashes": [
+          "c682539a72eaf7a376f2a6ad8d5bbb91004ee402bfbb0466852afa40201ff0fb",
+          "1cb395a134f4a6cf7d838e97102217a8c97a55f9bab75c0706956aa150696067"
+        ],
+        "display": {
+          "discovered": "14",
+          "investigated": "14",
+          "priced": "14",
+          "refused": "0",
+          "coingecko_calls": "60"
+        }
+      },
+      {
+        "wallet": "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc.json",
+        "source_hashes": [
+          "2f1a0a486df6b9b45486a918fa90090bfb85e7f8ba51500003632ce6d929a5e7",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA.json",
+        "source_hashes": [
+          "72e409b198a5095eebd74ab155b3de16f9876cc6421f78e7461de56bb8f11f04",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS",
+        "discovered": 34,
+        "investigated": 20,
+        "priced": 17,
+        "refused": 2,
+        "coingecko_calls": 86,
+        "file": "daily/2026-12-11-CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS.json",
+        "source_hashes": [
+          "d20702fd56bd75350fa70c4381ef126abdf12ba0d88e556e27c2df214b435231",
+          "c59afd0c1fb5c70fa4a42139eaa5515b49e025627e6642f16e0ac83d91bf99dc"
+        ],
+        "display": {
+          "discovered": "34",
+          "investigated": "20",
+          "priced": "17",
+          "refused": "2",
+          "coingecko_calls": "86"
+        }
+      },
+      {
+        "wallet": "DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w.json",
+        "source_hashes": [
+          "3d2f72e7479ed723bd6b96ae8ca71a6ea4e7d6790fa1810238fee843b7a03a1f",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3.json",
+        "source_hashes": [
+          "9dd1793e0b8dc993d6e634338e33188a799aa6abbf53ccfa702f3ec57d36a325",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp.json",
+        "source_hashes": [
+          "953c3b01fe63ea9c6f403f024de576be71abba0f3ebfea9ca9736a85799f3354",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 0,
+        "refused": 1,
+        "coingecko_calls": 9,
+        "file": "daily/2026-12-11-EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5.json",
+        "source_hashes": [
+          "0cd57039ab83e7085310af7fdeb1de4988601ef969cfaff7efab3e835cd79120",
+          "841a9763eccd1277b31263eaf4c0bacdce826f0a2c1c7ad81c2dc8ce8c9a58e7"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "0",
+          "refused": "1",
+          "coingecko_calls": "9"
+        }
+      },
+      {
+        "wallet": "FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL.json",
+        "source_hashes": [
+          "f31313dd19efa0728789065f17f24b89ae8e6885754791f6c4450db4d3ce7320",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh.json",
+        "source_hashes": [
+          "d998342504b896e4d94bad546c53550f8976232b1d697d70155e7bac3b2a9859",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH.json",
+        "source_hashes": [
+          "da83ea9f7bf43b82cc3ca9a1c8b594ea2bed24de3b13cdb1660b6849430ee870",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 3,
+        "file": "daily/2026-12-11-FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL.json",
+        "source_hashes": [
+          "06741253d0f1e6df31b2dbc8183a5050875e197f64ad7ad414b8a178d93b51bb",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "3"
+        }
+      },
+      {
+        "wallet": "GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT",
+        "discovered": 17,
+        "investigated": 17,
+        "priced": 14,
+        "refused": 1,
+        "coingecko_calls": 51,
+        "file": "daily/2026-12-11-GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT.json",
+        "source_hashes": [
+          "cf55a553a0e3eb9e654809f3730ae099becf917a8c899cdfe3a46eca4a573435",
+          "2caa3c66bf81521909203067dc9bc74727b8dfae48314c90079e302954b80426"
+        ],
+        "display": {
+          "discovered": "17",
+          "investigated": "17",
+          "priced": "14",
+          "refused": "1",
+          "coingecko_calls": "51"
+        }
+      },
+      {
+        "wallet": "GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC.json",
+        "source_hashes": [
+          "2efb8c6496b9952efd6b4bf9f99807e4065838cb8c7fae7f460ed3132483bd6a",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx.json",
+        "source_hashes": [
+          "e35540d4415d3555d3239b9d31d2d47944ac1b2fbe59d4da010606ece6de5d4a",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud.json",
+        "source_hashes": [
+          "53df71585e90af11a3f59bc6f3678e466ca54022019fc313dbf7d7321ea0b17b",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum.json",
+        "source_hashes": [
+          "4f9c154c5adea7b56873ebe82731b79dc08d83d6f224630c59e90a6cad7c583e",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX.json",
+        "source_hashes": [
+          "3c5fbc0e8c08cd1a51ce8992bcbec45d544da76e4d7829c73810b0b1c75cccfc",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p.json",
+        "source_hashes": [
+          "363e2c048b4b1fe4a7044a21551b7cecd8d7698ad77c7b6d3f183002854c0b03",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-11-yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF.json",
+        "source_hashes": [
+          "4ef5f1b49f696c4cd53abf52965511cf6a6117449ded140a862bad6a513bd965",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      }
+    ],
+    "totals": {
+      "wallets": 38,
+      "discovered": 202,
+      "investigated": 90,
+      "priced": 68,
+      "refused": 18,
+      "coingecko_calls": 409
+    },
+    "display": {
+      "wallets": "38",
+      "discovered": "202",
+      "investigated": "90",
+      "priced": "68",
+      "refused": "18",
+      "coingecko_calls": "409"
+    }
+  },
+  {
+    "day": "2026-12-10",
+    "method_commit": "fea907e",
+    "planner": "fixed",
+    "seal": {
+      "kind": "run",
+      "file": "daily/pack-2026-12-10.json",
+      "sha256": "a6c003c094efeae84ef7120704d25054351ed99f21cb0d0be77a5c00b02da8b2",
+      "memo": "unpriced:v1:run:a6c003c094efeae84ef7120704d25054351ed99f21cb0d0be77a5c00b02da8b2",
+      "signature": "3QRVXmR8o84LqeuMCcSkS1kfWC3BrooEp3FRxYA9Q8N6S1oAjMN5YYdFdYmhtzCB3qhuAkXEEXLgftSNuqAy19Hc",
+      "slot": 480071246,
+      "confirmed_at": "2026-12-11T04:39:38.774Z",
+      "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT",
+      "source_file": "eval/sched/2026-12-10/pack.json",
+      "label": "Daily run seal"
+    },
+    "wallets": [
+      {
+        "wallet": "27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 2,
+        "refused": 0,
+        "coingecko_calls": 10,
+        "file": "daily/2026-12-10-27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK.json",
+        "source_hashes": [
+          "bbfc46d37e04ea42a829d399bf1299b962d6e3cced10d3a78d891dc758d26a8f",
+          "3623cc58f50b9b9d8bfb68026773619139a6bf82fd13d888cd0f23f5f9ee958f"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "2",
+          "refused": "0",
+          "coingecko_calls": "10"
+        }
+      },
+      {
+        "wallet": "2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4.json",
+        "source_hashes": [
+          "e5651524d9a7a819ff2bfe154b61a6c476106dfe92fc9a520ab89f82d29cac56",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p",
+        "discovered": 6,
+        "investigated": 6,
+        "priced": 0,
+        "refused": 6,
+        "coingecko_calls": 38,
+        "file": "daily/2026-12-10-2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p.json",
+        "source_hashes": [
+          "9e04b4ae249a4b4c5155af83c5dd6c5ad4cf0847a28cf7503a8ef835da06fc26",
+          "257bce616669c3f387f45f7b45fb9da57576d8a76dd151855248a25017907351"
+        ],
+        "display": {
+          "discovered": "6",
+          "investigated": "6",
+          "priced": "0",
+          "refused": "6",
+          "coingecko_calls": "38"
+        }
+      },
+      {
+        "wallet": "3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U.json",
+        "source_hashes": [
+          "04fc9f1a8955e4a8eba794cfb8f7359a80a78622cd732c386fa58aa77481c5d1",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu",
+        "discovered": 8,
+        "investigated": 8,
+        "priced": 6,
+        "refused": 2,
+        "coingecko_calls": 33,
+        "file": "daily/2026-12-10-54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu.json",
+        "source_hashes": [
+          "ca1b914aeab80de238d6811e6fc258aa9a9f9fb28eefeeed34203d2f399008d7",
+          "6f5c8aecee93a1a9221a38d460533a166f507d1f791748cd126ed7776c38d2d4"
+        ],
+        "display": {
+          "discovered": "8",
+          "investigated": "8",
+          "priced": "6",
+          "refused": "2",
+          "coingecko_calls": "33"
+        }
+      },
+      {
+        "wallet": "5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4.json",
+        "source_hashes": [
+          "b7fae0e04f5436fa0de7e96a4f9ba94db1a03f8a61a297844a21653892fcca24",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx",
+        "discovered": 30,
+        "investigated": 20,
+        "priced": 3,
+        "refused": 14,
+        "coingecko_calls": 47,
+        "file": "daily/2026-12-10-5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx.json",
+        "source_hashes": [
+          "0caba4d1103549d863274383852dcdba90209b9ddf1942332529c3fc20f856f5",
+          "8eb95b55d4bbe88c98bb433b6a57c420d9eeb76a449089003509be49517602e7"
+        ],
+        "display": {
+          "discovered": "30",
+          "investigated": "20",
+          "priced": "3",
+          "refused": "14",
+          "coingecko_calls": "47"
+        }
+      },
+      {
+        "wallet": "5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16.json",
+        "source_hashes": [
+          "08edcfbf0a559b08e207d4792d7a2f74fe814cbec690e69d5c58fa11348dc0ed",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB.json",
+        "source_hashes": [
+          "a764058571b84a32d3e87ac6b369a8ef71b315d21bbbd10914503cc685449d56",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V.json",
+        "source_hashes": [
+          "8fd485c3bad139339c85dda02f3dabfab25e7c96e89074d776c7d1e5e5393cd8",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow.json",
+        "source_hashes": [
+          "e1277e2e1044737cc7e4e78e7e6e90eff90f8ac4aa2b319ae1f48ffd25990952",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6",
+        "discovered": 6,
+        "investigated": 6,
+        "priced": 0,
+        "refused": 6,
+        "coingecko_calls": 38,
+        "file": "daily/2026-12-10-8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6.json",
+        "source_hashes": [
+          "58a8b2589f0dc91d6cf4f3b8ced92b343889e90cba60bde0bfa495a5d585859f",
+          "6316846b99e5a94108cc62223b591905e814277f489c4a26248e43b9602f338f"
+        ],
+        "display": {
+          "discovered": "6",
+          "investigated": "6",
+          "priced": "0",
+          "refused": "6",
+          "coingecko_calls": "38"
+        }
+      },
+      {
+        "wallet": "8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt.json",
+        "source_hashes": [
+          "199e223a4b515fbee0ebafe94235c8d1e8ff5dee6549d6d9fa04a577a84d4b83",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe",
+        "discovered": 17,
+        "investigated": 17,
+        "priced": 17,
+        "refused": 0,
+        "coingecko_calls": 32,
+        "file": "daily/2026-12-10-98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe.json",
+        "source_hashes": [
+          "be2ff5433d60a7720642ce6616ec12f20b1a6d5e556ab443ef5ec71dbeb71ce6",
+          "84cc7483905bd4abac5adaefeda87cd871f27bdf8006b322bc0099f4084f9497"
+        ],
+        "display": {
+          "discovered": "17",
+          "investigated": "17",
+          "priced": "17",
+          "refused": "0",
+          "coingecko_calls": "32"
+        }
+      },
+      {
+        "wallet": "9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8.json",
+        "source_hashes": [
+          "97ef56785f8586d5427081cd10e1fc37eb88a1d782992f27a742716dee3a6869",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J.json",
+        "source_hashes": [
+          "d1533e0bd21982920797ad7be99798410ccb40402d8fab9b77381ca425167baa",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL",
+        "discovered": 4,
+        "investigated": 4,
+        "priced": 4,
+        "refused": 0,
+        "coingecko_calls": 25,
+        "file": "daily/2026-12-10-9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL.json",
+        "source_hashes": [
+          "fc69e4aa74707af7e509a47108fa0d9fd438c0394d7bf6c32e4b07cfe00bd3b1",
+          "8df6e6c0edb23e01606a6b0ae54597e029455ac4590818d28bb1b52d91a2a716"
+        ],
+        "display": {
+          "discovered": "4",
+          "investigated": "4",
+          "priced": "4",
+          "refused": "0",
+          "coingecko_calls": "25"
+        }
+      },
+      {
+        "wallet": "9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8",
+        "discovered": 181,
+        "investigated": 20,
+        "priced": 20,
+        "refused": 0,
+        "coingecko_calls": 63,
+        "file": "daily/2026-12-10-9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8.json",
+        "source_hashes": [
+          "f14601c4b856ba08c58b9d9551044a18bb90d7b338ad817535b7237a967c4f61",
+          "5300dcbffd9b6cc2aece954535b5cd0346e02a785ba86cb47ff1e6b29b5ce9ec"
+        ],
+        "display": {
+          "discovered": "181",
+          "investigated": "20",
+          "priced": "20",
+          "refused": "0",
+          "coingecko_calls": "63"
+        }
+      },
+      {
+        "wallet": "AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u",
+        "discovered": 4,
+        "investigated": 4,
+        "priced": 4,
+        "refused": 0,
+        "coingecko_calls": 15,
+        "file": "daily/2026-12-10-AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u.json",
+        "source_hashes": [
+          "c93846024d4698b2de560ed78d1b40344ebaaf7ad814aeba0a04213d6507ab3b",
+          "dee2e5d096ff018106debf8077483036599662c97003fb7e798043f8196e0e20"
+        ],
+        "display": {
+          "discovered": "4",
+          "investigated": "4",
+          "priced": "4",
+          "refused": "0",
+          "coingecko_calls": "15"
+        }
+      },
+      {
+        "wallet": "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc.json",
+        "source_hashes": [
+          "b03675267e19740e86e3a360159079eac9b9153fc4bb4bc9d740dbfadf9af96c",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA.json",
+        "source_hashes": [
+          "865873424204c28593f39021efd6aee25c15d677e8dc043f4c418ad367b7d1d0",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS",
+        "discovered": 24,
+        "investigated": 20,
+        "priced": 20,
+        "refused": 0,
+        "coingecko_calls": 49,
+        "file": "daily/2026-12-10-CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS.json",
+        "source_hashes": [
+          "63dc2b3bfd6b9e8869afb8ff4efb577891edc26cc5c467dd793957d30526307b",
+          "8a33bad2ba7eb7b307c5fbc65e99afe2c1b9e46629b62a55b8f23e4bed255263"
+        ],
+        "display": {
+          "discovered": "24",
+          "investigated": "20",
+          "priced": "20",
+          "refused": "0",
+          "coingecko_calls": "49"
+        }
+      },
+      {
+        "wallet": "DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w.json",
+        "source_hashes": [
+          "e1c3ae77aa5fb0d0aa3d60baa1c92b9b8be4700784c475fb5d92159f02331757",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3.json",
+        "source_hashes": [
+          "b1ce0c9ea4ce4b75afc75743767ceb0506d368c70dd100ee089bfdc7a21a96e3",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp.json",
+        "source_hashes": [
+          "97bd63e9602667eac51153609fc1cef1ecc68c4989a54ee9164a1603ca25a153",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 0,
+        "refused": 2,
+        "coingecko_calls": 14,
+        "file": "daily/2026-12-10-EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5.json",
+        "source_hashes": [
+          "4407e142436ecb656544fc50732b6095277e254bece80aa493b5ee11477f0f73",
+          "9f5d932c885d11a2a885bb15970a4e70cc6dcbc1060536f48018b8931a285afc"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "0",
+          "refused": "2",
+          "coingecko_calls": "14"
+        }
+      },
+      {
+        "wallet": "FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL.json",
+        "source_hashes": [
+          "a98f3aa2e20c8df0ced9b6e5c880b9be39920bd6b753bd72072d4e4d572aa4d6",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh.json",
+        "source_hashes": [
+          "8ae684dbcd2043c7a58e74826a09f5af906b79c30f6602deccb25e01c3aa3e40",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH.json",
+        "source_hashes": [
+          "43d8413429ebd7408fe2566f74b871bdc471b30e7ee8971348c351fc085e2f73",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 3,
+        "file": "daily/2026-12-10-FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL.json",
+        "source_hashes": [
+          "e33e7b66f162763189f64bb97ca298f1f9eeb31bc63d57639b1f2571e4b91dca",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "3"
+        }
+      },
+      {
+        "wallet": "GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT",
+        "discovered": 69,
+        "investigated": 20,
+        "priced": 18,
+        "refused": 0,
+        "coingecko_calls": 63,
+        "file": "daily/2026-12-10-GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT.json",
+        "source_hashes": [
+          "f3c0ea5470d7c019705dded6f384fc78a80e20fcd4b1ae6b5153c41ce8eb9a63",
+          "8e52643bf20ec2a1249a8c8279379368f28f448fbf55f30f6afead45d4d2f287"
+        ],
+        "display": {
+          "discovered": "69",
+          "investigated": "20",
+          "priced": "18",
+          "refused": "0",
+          "coingecko_calls": "63"
+        }
+      },
+      {
+        "wallet": "GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC.json",
+        "source_hashes": [
+          "072d1f143832ac49399ae8a4729f3e052d7731f0b7215c4a10b526443f030747",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx.json",
+        "source_hashes": [
+          "7ecbd3c61b649ac9aec16bdc0740abc2e4c469cc45c830229336614347d821cd",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud.json",
+        "source_hashes": [
+          "71ccce1ee279116a9d048946b300c8c86988f74dc4615f445d5af4646c07130c",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum.json",
+        "source_hashes": [
+          "fa83756e12e25e36824a14a9c4bd44d4c4eeeb9be39487a27b0f25f9c09b401e",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX.json",
+        "source_hashes": [
+          "1d9477a231fe7e480aa66b9b1a801153d8b0509bdee9ebc43265b2698b6c485c",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p.json",
+        "source_hashes": [
+          "4abb2105676e17a4805c9b0e1aba1384f0422f3ec4d80a72ada3946831264b7f",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-10-yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF.json",
+        "source_hashes": [
+          "e034631629381dec5d278e54225a0b5d2571826651b7788b56a898c6eb41e212",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      }
+    ],
+    "totals": {
+      "wallets": 38,
+      "discovered": 353,
+      "investigated": 129,
+      "priced": 94,
+      "refused": 30,
+      "coingecko_calls": 480
+    },
+    "display": {
+      "wallets": "38",
+      "discovered": "353",
+      "investigated": "129",
+      "priced": "94",
+      "refused": "30",
+      "coingecko_calls": "480"
+    }
+  },
+  {
+    "day": "2026-12-09",
+    "method_commit": "fea907e",
+    "planner": "fixed",
+    "seal": {
+      "kind": "run",
+      "file": "daily/pack-2026-12-09.json",
+      "sha256": "e048db1f68d668d08056172045942736b601cbee79fb4daa6722a06f07ad4f4a",
+      "memo": "unpriced:v1:run:e048db1f68d668d08056172045942736b601cbee79fb4daa6722a06f07ad4f4a",
+      "signature": "5pvscEUzu2mLBd53y7TiQaet7QPpiEVwy8qPJuK1DrndqGiQeyMrw55BmX4r5JAdqyrWhHTCz3RySsrroZRbK396",
+      "slot": 479668040,
+      "confirmed_at": "2026-12-10T04:38:54.724Z",
+      "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT",
+      "source_file": "eval/sched/2026-12-09/pack.json",
+      "label": "Daily run seal"
+    },
+    "wallets": [
+      {
+        "wallet": "27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 16,
+        "file": "daily/2026-12-09-27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK.json",
+        "source_hashes": [
+          "dfa1c1cbc0bf6cd58fffae7114cbbeede1f063232835d1ffdf22309584ce5de8",
+          "46120e1d3eded9074ccc48fda3eca23f036677437c0046bdf50a74fd15d88a1d"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "16"
+        }
+      },
+      {
+        "wallet": "2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4.json",
+        "source_hashes": [
+          "46e4b1480c4ff0ad20d2f6fc180dbfbf51a411508b2c308363bdcd3618b103d4",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p",
+        "discovered": 3,
+        "investigated": 3,
+        "priced": 0,
+        "refused": 3,
+        "coingecko_calls": 23,
+        "file": "daily/2026-12-09-2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p.json",
+        "source_hashes": [
+          "baa2cb9f496770af39671fa6692e62833552034a867c792981a8664b0f30804d",
+          "dda326b4aa9f611d0663762458022b05e09bc3aa244cc94bb55bc06388d1181b"
+        ],
+        "display": {
+          "discovered": "3",
+          "investigated": "3",
+          "priced": "0",
+          "refused": "3",
+          "coingecko_calls": "23"
+        }
+      },
+      {
+        "wallet": "3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U.json",
+        "source_hashes": [
+          "7856004b8fcae2f2f4e9ba850ef0bde33f3ae896cd2ea6c8f38ed5f889cfcba7",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu",
+        "discovered": 24,
+        "investigated": 20,
+        "priced": 20,
+        "refused": 0,
+        "coingecko_calls": 55,
+        "file": "daily/2026-12-09-54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu.json",
+        "source_hashes": [
+          "5e2ac1b5a319cbcbb14a8eaf97f761c86138f437e6659be14f5694cbcc307704",
+          "fd6293084e107f5ac11b849f4b87996a90d760391bc459fd61bcc43e330cd722"
+        ],
+        "display": {
+          "discovered": "24",
+          "investigated": "20",
+          "priced": "20",
+          "refused": "0",
+          "coingecko_calls": "55"
+        }
+      },
+      {
+        "wallet": "5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4.json",
+        "source_hashes": [
+          "e54fee9bcccfc63e0c78222b0c7218a45127f2c0fbb6d1361b91a1001db8c9a8",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx.json",
+        "source_hashes": [
+          "2670feffe4083ac6d95b0dc243ce43f79d482f6212167498e22173e80f61e4aa",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16.json",
+        "source_hashes": [
+          "bb65329c8cec998eb5360109307833666deeb46f4d281340f5fc1912ea3ced06",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB.json",
+        "source_hashes": [
+          "4c1ba0de431dc564b0fc0f25b4337d75f133c2e2945a3bd4d7c9bdbb78496208",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V.json",
+        "source_hashes": [
+          "b2fb75c701fdbf0e072495054f0f16ad63a21c1f4e9270567e33a827c17a5f23",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow.json",
+        "source_hashes": [
+          "8c5d994948624ff71c87accf6ebb7628ffe2151653999f2a4d32ac6640b6e91c",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6",
+        "discovered": 3,
+        "investigated": 3,
+        "priced": 0,
+        "refused": 3,
+        "coingecko_calls": 23,
+        "file": "daily/2026-12-09-8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6.json",
+        "source_hashes": [
+          "cd08205dfaf42c2b011e67740402bbfd076898f158be7b2ff5e59c22c0f7eeef",
+          "e8a2a1a9d2a503f359afb0a1b3559bc070948f3e1f21a36e414cfd48655d91fa"
+        ],
+        "display": {
+          "discovered": "3",
+          "investigated": "3",
+          "priced": "0",
+          "refused": "3",
+          "coingecko_calls": "23"
+        }
+      },
+      {
+        "wallet": "8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt.json",
+        "source_hashes": [
+          "94da9db1bc8813831283e9fa2745656b03f3b4bbe0cfc9d1234eb6ed720cdea2",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe",
+        "discovered": 7,
+        "investigated": 7,
+        "priced": 5,
+        "refused": 2,
+        "coingecko_calls": 32,
+        "file": "daily/2026-12-09-98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe.json",
+        "source_hashes": [
+          "d1957d105e9a9b391cc40a8a28406e6381a87356e21e309f40a71352549f7e8b",
+          "ae694ebd302601b20eec0615424baa65aa28282f9bd6e0d3a452a06984bc50c2"
+        ],
+        "display": {
+          "discovered": "7",
+          "investigated": "7",
+          "priced": "5",
+          "refused": "2",
+          "coingecko_calls": "32"
+        }
+      },
+      {
+        "wallet": "9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 0,
+        "refused": 1,
+        "coingecko_calls": 3,
+        "file": "daily/2026-12-09-9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8.json",
+        "source_hashes": [
+          "1417cc5f5e993eae8bd93a197398535516f723b6380ceee51782b473bf41a08a",
+          "418ec18220a72dee507113665c4504b03f621382d0deac588aea46fbf2883d91"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "0",
+          "refused": "1",
+          "coingecko_calls": "3"
+        }
+      },
+      {
+        "wallet": "9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J.json",
+        "source_hashes": [
+          "e5a8f80665b42491bcf23c5b64fabe9b08d08fb32acc60b45760a1fcd2de9b54",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 2,
+        "refused": 0,
+        "coingecko_calls": 19,
+        "file": "daily/2026-12-09-9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL.json",
+        "source_hashes": [
+          "7cea406a538d37edbb19e640f692f1aed4f2671e785fa2a52907b5f4dcb00df0",
+          "3fa6a52ccbbf48a586f83c05a1533e7e2397dec0eac3fc9709c6620c092fa0fa"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "2",
+          "refused": "0",
+          "coingecko_calls": "19"
+        }
+      },
+      {
+        "wallet": "9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8",
+        "discovered": 246,
+        "investigated": 20,
+        "priced": 20,
+        "refused": 0,
+        "coingecko_calls": 80,
+        "file": "daily/2026-12-09-9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8.json",
+        "source_hashes": [
+          "b943bd8d866416a7289ece18f42fbcae967ff65b4fbb7fdfd971d74bb9e1db30",
+          "c4eb9c2982b56756f5475547a9ae4bed1fc99f223fb0987d01c34afb3bcf5265"
+        ],
+        "display": {
+          "discovered": "246",
+          "investigated": "20",
+          "priced": "20",
+          "refused": "0",
+          "coingecko_calls": "80"
+        }
+      },
+      {
+        "wallet": "AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u.json",
+        "source_hashes": [
+          "adb30a6445f7021354a669d8d7423712529f0853e1b7efda89d642e1ba51b46d",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc.json",
+        "source_hashes": [
+          "fab0963f1f58abe886c66f2c1a49ac3ea6561769abba0b55acfb1f21a16fe131",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA.json",
+        "source_hashes": [
+          "758579ab399c091d328b31a0291556697aad88589c3da7fc7074b14b4bfebcf1",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS",
+        "discovered": 9,
+        "investigated": 9,
+        "priced": 4,
+        "refused": 5,
+        "coingecko_calls": 22,
+        "file": "daily/2026-12-09-CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS.json",
+        "source_hashes": [
+          "926c5f9a553fd6b0538cfaff5f60769e167f23a0cd967c7cdc2b43c3855a7715",
+          "0ad8e05ca7771b91ccad6a701a19f26d5ef00e1fb0cc3641f0f08ca0bdd14d1a"
+        ],
+        "display": {
+          "discovered": "9",
+          "investigated": "9",
+          "priced": "4",
+          "refused": "5",
+          "coingecko_calls": "22"
+        }
+      },
+      {
+        "wallet": "DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w.json",
+        "source_hashes": [
+          "706d00dd4683268763d4112c348ccbd211d952cf31bc0d1d321bfe60611920c6",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3.json",
+        "source_hashes": [
+          "79cced9184f00bb85f5839292d5d69a5864994785f1553aea7404da0b7334ec1",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 0,
+        "refused": 1,
+        "coingecko_calls": 3,
+        "file": "daily/2026-12-09-EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp.json",
+        "source_hashes": [
+          "9a37a88278fd9294627dd829319d1ac33d7b876efb96dd15bd437faa44ee9dbe",
+          "309f7c597a68333646881ff25a2095851b4894b7aac167571aaf634a3439170e"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "0",
+          "refused": "1",
+          "coingecko_calls": "3"
+        }
+      },
+      {
+        "wallet": "EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 0,
+        "refused": 1,
+        "coingecko_calls": 9,
+        "file": "daily/2026-12-09-EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5.json",
+        "source_hashes": [
+          "68cf5fd4e57d9ac0959c257b6c0152c2c98ff68f4cd618c7a8770418454e2c10",
+          "027bd4c5cb91b641ae154d171490e16e5006d16ef1cede0b14aa831b878ac00b"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "0",
+          "refused": "1",
+          "coingecko_calls": "9"
+        }
+      },
+      {
+        "wallet": "FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL.json",
+        "source_hashes": [
+          "b57aeeec04b29c84d5562c37f2535be4036c19a42e7a23646d5d507285289338",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh.json",
+        "source_hashes": [
+          "8cf82bd85733d2cdd695a2793635b81f7a64eba32a76020f0668019ab488edb4",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 5,
+        "file": "daily/2026-12-09-FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH.json",
+        "source_hashes": [
+          "c4ee076df96d2afb2ca6cf67d977672467d4a170da4bd599a622d10c5e549863",
+          "74736c715c178088d683d033e698a97b2bbef9cf09e29117174c0fdfb6d17ba9"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "5"
+        }
+      },
+      {
+        "wallet": "FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 3,
+        "file": "daily/2026-12-09-FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL.json",
+        "source_hashes": [
+          "be70d9a783346e9a6c42c471e28fee0e9aa578ece70f0b2ae781f7196f5d9db7",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "3"
+        }
+      },
+      {
+        "wallet": "GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT",
+        "discovered": 52,
+        "investigated": 20,
+        "priced": 19,
+        "refused": 1,
+        "coingecko_calls": 51,
+        "file": "daily/2026-12-09-GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT.json",
+        "source_hashes": [
+          "35ba148546bbfc619aee6163d1891e6420ad2e644eddc24e87a06ad368124644",
+          "9c2c369d4c1bb2d8aad737c4b0c837fb19725d4c534c73bf746b01b00c023853"
+        ],
+        "display": {
+          "discovered": "52",
+          "investigated": "20",
+          "priced": "19",
+          "refused": "1",
+          "coingecko_calls": "51"
+        }
+      },
+      {
+        "wallet": "GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC.json",
+        "source_hashes": [
+          "751d16bb8321a33a2b34961796b120659304743a395bfe0103f8ab52a566b7f5",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx.json",
+        "source_hashes": [
+          "9d14a498a289be8ee4b5ad678357f710941dc5fc7a2cc9f7808427830dadfd48",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 11,
+        "file": "daily/2026-12-09-HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud.json",
+        "source_hashes": [
+          "155c200d4fd264496b554884f827c0e83383336788efc83bf57ca9595e90e596",
+          "801cd25af45fa87bed272340c3e3ea790b411244595a34c2a6d1083c50bd5749"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "11"
+        }
+      },
+      {
+        "wallet": "HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum.json",
+        "source_hashes": [
+          "ff162f2bada776ad903c32ce6d58f2ee8b35da226c9c175f6884a726b08c7a6c",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX.json",
+        "source_hashes": [
+          "64cab3677488b2aca53e75d47d361a9939e3b47feb69a25d5b73b766b77c8ff1",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-09-ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p.json",
+        "source_hashes": [
+          "d0e7042d614f040946875cc084b8cb895e9a22d19d2f9f387666d747371a7a51",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 7,
+        "file": "daily/2026-12-09-yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF.json",
+        "source_hashes": [
+          "462655e0bb7f8a2f71af5f1457c7e0588fca1ce2187d83947b1a202d8b15bc1c",
+          "53a5ee4b3ac6a51c10fe895719883c3d5b8d25a544aa7e9ddc3a5e6d2d288a71"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "7"
+        }
+      }
+    ],
+    "totals": {
+      "wallets": 38,
+      "discovered": 353,
+      "investigated": 91,
+      "priced": 74,
+      "refused": 17,
+      "coingecko_calls": 406
+    },
+    "display": {
+      "wallets": "38",
+      "discovered": "353",
+      "investigated": "91",
+      "priced": "74",
+      "refused": "17",
+      "coingecko_calls": "406"
+    }
+  },
+  {
+    "day": "2026-12-08",
+    "method_commit": "fea907e",
+    "planner": "fixed",
+    "seal": {
+      "kind": "run",
+      "file": "daily/pack-2026-12-08.json",
+      "sha256": "88ed3567829984fbfc771748f98248a5b71e939ed66c63c9c186326b66febbca",
+      "memo": "unpriced:v1:run:88ed3567829984fbfc771748f98248a5b71e939ed66c63c9c186326b66febbca",
+      "signature": "nsnA7jYEpgrTfJgvFfobEhy3We2qEknSRfKYGCrieafJDDazczy7ZtJKRehiTkoZLg8vCgeNNbacH8qWGFGHzaM",
+      "slot": 479264346,
+      "confirmed_at": "2026-12-09T04:38:39.166Z",
+      "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT",
+      "source_file": "eval/sched/2026-12-08/pack.json",
+      "label": "Daily run seal"
+    },
+    "wallets": [
+      {
+        "wallet": "27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK.json",
+        "source_hashes": [
+          "71530897bf4308d01505e7ba1c6db98eeb92d0471b1617d52e6dac1fab67fae4",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4.json",
+        "source_hashes": [
+          "beaed16051f718c1ab95e825cb35887dacd22b70273c7344c6b3fad2c5df2ce2",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p",
+        "discovered": 6,
+        "investigated": 6,
+        "priced": 0,
+        "refused": 6,
+        "coingecko_calls": 38,
+        "file": "daily/2026-12-08-2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p.json",
+        "source_hashes": [
+          "23fc8677c64b8bc1e6d67ac9beb7db57b65f64621695f7ae10dcc03158faac52",
+          "a52aaad2ab3828d974f97c3038762265f7936499a45c1a875aa71be09bd5b7ed"
+        ],
+        "display": {
+          "discovered": "6",
+          "investigated": "6",
+          "priced": "0",
+          "refused": "6",
+          "coingecko_calls": "38"
+        }
+      },
+      {
+        "wallet": "3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U.json",
+        "source_hashes": [
+          "9a75d97ea66cda0170aa28ef50b7304765b1959cb749387d6ca8b0d6982c8bc8",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 0,
+        "refused": 2,
+        "coingecko_calls": 14,
+        "file": "daily/2026-12-08-54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu.json",
+        "source_hashes": [
+          "fa48a898730685bda8250d628345b878666262ec85fc3a5714bc84b45bc9834b",
+          "df5915071a49021469c57327e88a080cf6b144bbd8fba8944c1c469a1ee13449"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "0",
+          "refused": "2",
+          "coingecko_calls": "14"
+        }
+      },
+      {
+        "wallet": "5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4.json",
+        "source_hashes": [
+          "b8afa1ca6222a2dc1f78be1d164fccc8023a49634793e0c1b5908c4d0739cd65",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx.json",
+        "source_hashes": [
+          "8a10b54f6d8bd1b8bc6daa6591c2a1eae1863826bfb617738f0a35d3e3ae4b37",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16.json",
+        "source_hashes": [
+          "df36cbf1a4a1794605ba6e51a11f39013bd2494ad7e8046aa88153b7268e7d02",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB.json",
+        "source_hashes": [
+          "64fba8d9a915d47a8a39520d2120a7025b3f86aa68496d0bf3f52ab91590fa1a",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V.json",
+        "source_hashes": [
+          "1381efa1907ddca74a4f1d8b06883e67791a54b3e9d53742dbb4260691899c9a",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow.json",
+        "source_hashes": [
+          "dbc53a5ca81413270490ba764d55d0ec292cf64e41a1510d907c39ca3572843e",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6",
+        "discovered": 6,
+        "investigated": 6,
+        "priced": 0,
+        "refused": 6,
+        "coingecko_calls": 38,
+        "file": "daily/2026-12-08-8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6.json",
+        "source_hashes": [
+          "b0e82ea9f584f1d23d4c4fc7c8ff84a73655705ac800e666611d6151e3f34135",
+          "11706f5e2bc2d3138ba654f18f9b06ec47b19ada27de11c740c940f29f6d2080"
+        ],
+        "display": {
+          "discovered": "6",
+          "investigated": "6",
+          "priced": "0",
+          "refused": "6",
+          "coingecko_calls": "38"
+        }
+      },
+      {
+        "wallet": "8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt.json",
+        "source_hashes": [
+          "871eed2cf19c8c3f014e11a9f6c072f9c61f4c7412c3b894b4c241789a0ec136",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe",
+        "discovered": 12,
+        "investigated": 12,
+        "priced": 12,
+        "refused": 0,
+        "coingecko_calls": 14,
+        "file": "daily/2026-12-08-98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe.json",
+        "source_hashes": [
+          "2bac64c757e44094205b59eb528be48d53d1a87e732e10a89b6e282ffe5fed93",
+          "0697f81321c16651165095fe46e022cb243540bd04ef86b16f31158e1db9ea32"
+        ],
+        "display": {
+          "discovered": "12",
+          "investigated": "12",
+          "priced": "12",
+          "refused": "0",
+          "coingecko_calls": "14"
+        }
+      },
+      {
+        "wallet": "9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8.json",
+        "source_hashes": [
+          "1b68522190dfc6d7d97e25757954ad990ad53b21f7e897f41f390a21a8c64fe3",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J.json",
+        "source_hashes": [
+          "ccedd6c22463844da037381d9bd822f603cf567db2f7267bba43fbe98a22927a",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 16,
+        "file": "daily/2026-12-08-9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL.json",
+        "source_hashes": [
+          "9f55c09d85dbb4754fb68f79c8050f3824d7abad2b95cb1f722bbdb43bea5efb",
+          "7d5a21a0413c34dc13d9b5312ea16c1bb66d2be51d069988ebdc43ccdd78ebc9"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "16"
+        }
+      },
+      {
+        "wallet": "9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8",
+        "discovered": 117,
+        "investigated": 20,
+        "priced": 17,
+        "refused": 3,
+        "coingecko_calls": 88,
+        "file": "daily/2026-12-08-9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8.json",
+        "source_hashes": [
+          "fff5ee3f448fa48aff20b9d2dce38d116cfeef991c600bc8c7cd8c7eb177e19c",
+          "2f831898c6850f4d3cd0231a42a67232a04957ca06d8af97f7b15a8373c94688"
+        ],
+        "display": {
+          "discovered": "117",
+          "investigated": "20",
+          "priced": "17",
+          "refused": "3",
+          "coingecko_calls": "88"
+        }
+      },
+      {
+        "wallet": "AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u.json",
+        "source_hashes": [
+          "cb40f9310160b264f93a965205749262fbc888628583d91dff02b55304ab835d",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc.json",
+        "source_hashes": [
+          "82ba1a373e423c86d50268c880ff1b3f96351c08faee7956caab3a75890b737d",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA.json",
+        "source_hashes": [
+          "227522ce0999d8b477c593f84b9503e629aa45e3b7558a5d66a1a2e77792641e",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS",
+        "discovered": 8,
+        "investigated": 8,
+        "priced": 8,
+        "refused": 0,
+        "coingecko_calls": 14,
+        "file": "daily/2026-12-08-CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS.json",
+        "source_hashes": [
+          "567efbcd7bef0bd2b2e3ca9de2983a5fe3aa73b8097c2a31deea83e78f99383f",
+          "6b48044b5a100aefa2e89f90158234dc7ac0c322b5e6a75e9135714a9fe817c6"
+        ],
+        "display": {
+          "discovered": "8",
+          "investigated": "8",
+          "priced": "8",
+          "refused": "0",
+          "coingecko_calls": "14"
+        }
+      },
+      {
+        "wallet": "DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w.json",
+        "source_hashes": [
+          "763031d2198bdbe510da3cb9e018e385ad4f2e7f30c02c8703bdfc0dddc7ad17",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3.json",
+        "source_hashes": [
+          "6ff6ff57e66e114274873d9a4ba85a65620d78630d3d68192a93a72a1f595260",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp.json",
+        "source_hashes": [
+          "ecd7f1362079343243837224e5f06be166f4882ac2482d931ef0bfc76670f580",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5",
+        "discovered": 3,
+        "investigated": 3,
+        "priced": 0,
+        "refused": 3,
+        "coingecko_calls": 15,
+        "file": "daily/2026-12-08-EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5.json",
+        "source_hashes": [
+          "6dab94f3c3a9d8a4877fbf3c3dd7ab424e6d4156b15f488f230ff9b0904d5165",
+          "3d14d8ed17ab6845dd4031775dcebaaab95c49c7e8a316d1085ae44c5a991460"
+        ],
+        "display": {
+          "discovered": "3",
+          "investigated": "3",
+          "priced": "0",
+          "refused": "3",
+          "coingecko_calls": "15"
+        }
+      },
+      {
+        "wallet": "FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL.json",
+        "source_hashes": [
+          "19f70df2d8312276db6cc94a85cac16a5caa0661d667f41b17207fcc4b54abb3",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh.json",
+        "source_hashes": [
+          "7ab94a49d87129eb6ea2e49b361f6bb76abcf59833785c924a8e882f65a00ee6",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH.json",
+        "source_hashes": [
+          "a704e50d32f1a892d41aeff154c8f33e4015e0285fbb5526fd96d25620074c4c",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 3,
+        "file": "daily/2026-12-08-FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL.json",
+        "source_hashes": [
+          "9cf1f4119025ac0300a2241e3dc727a20197f31609aab28b20c119369c8261d6",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "3"
+        }
+      },
+      {
+        "wallet": "GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT",
+        "discovered": 9,
+        "investigated": 9,
+        "priced": 5,
+        "refused": 3,
+        "coingecko_calls": 48,
+        "file": "daily/2026-12-08-GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT.json",
+        "source_hashes": [
+          "7ab873bf1549ffd1866e31719755007a3247b71d37b202317f31347b9f97bc86",
+          "5d64d20df56aa8ae45b5932234765591b4350f4dedf1d8401084660000e60c47"
+        ],
+        "display": {
+          "discovered": "9",
+          "investigated": "9",
+          "priced": "5",
+          "refused": "3",
+          "coingecko_calls": "48"
+        }
+      },
+      {
+        "wallet": "GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC.json",
+        "source_hashes": [
+          "424553a0adce5bfb43846d2e2ef74f8e59ecdb458bd89b3af01b35920b00f913",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx.json",
+        "source_hashes": [
+          "62bbea828f2228894ec9f73bbefabf43c8a7d18bb3dcccbd016eaf40596fb9fa",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 7,
+        "file": "daily/2026-12-08-HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud.json",
+        "source_hashes": [
+          "c1e168068e3abd5bb1b05701afe789c01058c076c3e8153b6d0ccac2fa98b2df",
+          "6f6675d53d0d411bf6189503db35fdec0ef1d746b78b6ae5eb1e709b361a3056"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "7"
+        }
+      },
+      {
+        "wallet": "HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum.json",
+        "source_hashes": [
+          "79052c13a2a669bf681e72e91456db4c85d59650d4684e60065cb3fb06d5f101",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX.json",
+        "source_hashes": [
+          "6c73169cbc9d11de266c4ca49b93add3b964aa7058864d0706f15cdeb1aa4a94",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-08-ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p.json",
+        "source_hashes": [
+          "4a541d77b6dc1d4ef1dce9a9ed9cb7ab6070bac0440032f110b6d92194de989f",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF",
+        "discovered": 5,
+        "investigated": 5,
+        "priced": 4,
+        "refused": 1,
+        "coingecko_calls": 21,
+        "file": "daily/2026-12-08-yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF.json",
+        "source_hashes": [
+          "d4bc984f67b4112bb73398523169d5c8161fcc7c4fe6f2aba946d050d26c3212",
+          "fb6e3326f5407f55419816ca0b021497908e7ab8cde89e249fea1dbb9bd4b763"
+        ],
+        "display": {
+          "discovered": "5",
+          "investigated": "5",
+          "priced": "4",
+          "refused": "1",
+          "coingecko_calls": "21"
+        }
+      }
+    ],
+    "totals": {
+      "wallets": 38,
+      "discovered": 170,
+      "investigated": 73,
+      "priced": 48,
+      "refused": 24,
+      "coingecko_calls": 368
+    },
+    "display": {
+      "wallets": "38",
+      "discovered": "170",
+      "investigated": "73",
+      "priced": "48",
+      "refused": "24",
+      "coingecko_calls": "368"
+    }
+  },
+  {
     "day": "2026-12-07",
     "method_commit": "fea907e",
     "planner": "fixed",
@@ -792,6 +5562,801 @@
       "priced": "49",
       "refused": "39",
       "coingecko_calls": "320"
+    }
+  },
+  {
+    "day": "2026-12-06",
+    "method_commit": "fea907e",
+    "planner": "fixed",
+    "seal": {
+      "kind": "run",
+      "file": "daily/pack-2026-12-06.json",
+      "sha256": "02e88250da664f830417e8c8c40eb75ba2d67672919005136c17410723f14988",
+      "memo": "unpriced:v1:run:02e88250da664f830417e8c8c40eb75ba2d67672919005136c17410723f14988",
+      "signature": "3nB3hTpJ3Mp8vxHEWdyVRfDWSSuhieMDbQBe46ErK5hhT29in4jay8TmT4QG6inwFjLFkNotYFJfHi1NH7pVF5fL",
+      "slot": 478454558,
+      "confirmed_at": "2026-12-07T04:39:08.674Z",
+      "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT",
+      "source_file": "eval/sched/2026-12-06/pack.json",
+      "label": "Daily run seal"
+    },
+    "wallets": [
+      {
+        "wallet": "27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK.json",
+        "source_hashes": [
+          "bfc18d8f5c5ff89a400e8f81b30a41909f787fbdb3adb2b825553955d5c02e78",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4.json",
+        "source_hashes": [
+          "de8a97e817153ce27a76f52bdb3e3bc7e9bfc51044322a09b7bf3d64ba6f8f1a",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p",
+        "discovered": 6,
+        "investigated": 6,
+        "priced": 0,
+        "refused": 6,
+        "coingecko_calls": 38,
+        "file": "daily/2026-12-06-2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p.json",
+        "source_hashes": [
+          "ec2c6de1b5e062ae03ef231210dad9d7e89628e343e5f5d75111f2741aa3d4f3",
+          "26917529b31906f7b6c35fbe0679f4acf5c28259e67141a73b0fa65959ae087b"
+        ],
+        "display": {
+          "discovered": "6",
+          "investigated": "6",
+          "priced": "0",
+          "refused": "6",
+          "coingecko_calls": "38"
+        }
+      },
+      {
+        "wallet": "3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U.json",
+        "source_hashes": [
+          "b3765e23d27efcb41c6642a425957f131ab13ac81138761accb3c548f445bdb1",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 0,
+        "refused": 2,
+        "coingecko_calls": 14,
+        "file": "daily/2026-12-06-54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu.json",
+        "source_hashes": [
+          "20abdc9bff2ec9d1e2cf8a634634b1c324ed1dfbabbb013435d86a42b15f2c73",
+          "f95461a582e940f5cf5f263f44e8a1670ade84e2389dcc15e40cabd1c1e31c2d"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "0",
+          "refused": "2",
+          "coingecko_calls": "14"
+        }
+      },
+      {
+        "wallet": "5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4.json",
+        "source_hashes": [
+          "040b724c4774119a1938a4a2faf16d8c0768ca2a69b52658284960bbd598306e",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx.json",
+        "source_hashes": [
+          "8c6f2349e1ef681e6a5a89dc69a7933ddef0b20b143cc2f00812660ba832d9cd",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16.json",
+        "source_hashes": [
+          "d28bc69bf76566cd0291f4a541a7595d85ae1e3abf9bce42848ff8701b0afe2f",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB.json",
+        "source_hashes": [
+          "3109aae9e8c9c692898fd52ad36e2c1b3416c3c7dff277dfa7f9d3bac82be168",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V.json",
+        "source_hashes": [
+          "1e29effaa4f4fddb8a4c3592e053d79fc9147d6beb02147794f0fcb330a6fe60",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 4,
+        "file": "daily/2026-12-06-8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow.json",
+        "source_hashes": [
+          "ccceca6a802a7a641a6bf46a5c608ceffa7e7a5d51c30f34dbbc80ea3a80f8a4",
+          "8b87bb43381141f07060a39bc45e8491a64bbd729e8b8b5e77d9cf69a5470c15"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "4"
+        }
+      },
+      {
+        "wallet": "8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6",
+        "discovered": 6,
+        "investigated": 6,
+        "priced": 0,
+        "refused": 6,
+        "coingecko_calls": 38,
+        "file": "daily/2026-12-06-8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6.json",
+        "source_hashes": [
+          "f83b7ac6333c7c73c951ca91706cbe36a31bcade4cf1a7ceef72f4303797903c",
+          "7a539178f142a7f3d22982b22477a9c380cff7deced60852148b04fdac1f11fb"
+        ],
+        "display": {
+          "discovered": "6",
+          "investigated": "6",
+          "priced": "0",
+          "refused": "6",
+          "coingecko_calls": "38"
+        }
+      },
+      {
+        "wallet": "8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt.json",
+        "source_hashes": [
+          "e293ce1740bdfe9d2a6bab40ff60f006ca6adba20dcf33dcc3d58138eae625da",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe",
+        "discovered": 87,
+        "investigated": 20,
+        "priced": 20,
+        "refused": 0,
+        "coingecko_calls": 46,
+        "file": "daily/2026-12-06-98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe.json",
+        "source_hashes": [
+          "346eb98494ea5a684f6b47edb0c04aa3e2fe7224d5733e5f2d34ce0ac14b1abd",
+          "18e2c1d07d908d5836ada72c01a14f440ffc5277019a2846a444c29083a59e5b"
+        ],
+        "display": {
+          "discovered": "87",
+          "investigated": "20",
+          "priced": "20",
+          "refused": "0",
+          "coingecko_calls": "46"
+        }
+      },
+      {
+        "wallet": "9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8.json",
+        "source_hashes": [
+          "6bc78ebf503d0aa861e335864800c5a9b99e7ffbd8771a5a5efd1ef32da46f56",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 3,
+        "file": "daily/2026-12-06-9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J.json",
+        "source_hashes": [
+          "d2bea8003365ecbc29fd35e5bbacf5f19ae31052c962dc30fa4a6903350c6ffc",
+          "cc82c7c1b8bfdf97ce6097f2d236c11e53e922bef88faac1865f8c24283bea58"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "3"
+        }
+      },
+      {
+        "wallet": "9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 2,
+        "refused": 0,
+        "coingecko_calls": 19,
+        "file": "daily/2026-12-06-9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL.json",
+        "source_hashes": [
+          "cb60fef221b63c6140315717d88152d404ac1e8b12f3814a08e55c4824a2093a",
+          "1c07b969e14e49e5aea876a538c2513a216a65dae0fd858965194d1c2bbeabd7"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "2",
+          "refused": "0",
+          "coingecko_calls": "19"
+        }
+      },
+      {
+        "wallet": "9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8",
+        "discovered": 186,
+        "investigated": 20,
+        "priced": 20,
+        "refused": 0,
+        "coingecko_calls": 54,
+        "file": "daily/2026-12-06-9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8.json",
+        "source_hashes": [
+          "f956a72becad380d4f669f3ee66a67fc65b796cc041d1d352118e312fd6630e5",
+          "427766e2ed192e072bf08aea76633391f398ae70a13eab64cce9b7501015dbbf"
+        ],
+        "display": {
+          "discovered": "186",
+          "investigated": "20",
+          "priced": "20",
+          "refused": "0",
+          "coingecko_calls": "54"
+        }
+      },
+      {
+        "wallet": "AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u.json",
+        "source_hashes": [
+          "671a2fc27fe2e4f5c5be25f8b2d23d651365f51a067f72304a519e793cc0c8ec",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
+        "discovered": 3,
+        "investigated": 3,
+        "priced": 1,
+        "refused": 1,
+        "coingecko_calls": 15,
+        "file": "daily/2026-12-06-Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc.json",
+        "source_hashes": [
+          "b92549f39c4be5d10e431997bcc7da5168443a8165bc262901356932c1ac3b6c",
+          "593afbaf7358c16cd0bc1b081fc9801ec3e4caf23dabf56373faa1d4f83491cd"
+        ],
+        "display": {
+          "discovered": "3",
+          "investigated": "3",
+          "priced": "1",
+          "refused": "1",
+          "coingecko_calls": "15"
+        }
+      },
+      {
+        "wallet": "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 1,
+        "refused": 0,
+        "coingecko_calls": 4,
+        "file": "daily/2026-12-06-CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA.json",
+        "source_hashes": [
+          "97dd070f797d18d8bf3b987e1970d83c0cd2c3732a50efd2748fe854895841df",
+          "c199dadb28f324f2c03804ec905ec6de43a1c0a75eb274f0f9d42624be5c10ba"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "1",
+          "refused": "0",
+          "coingecko_calls": "4"
+        }
+      },
+      {
+        "wallet": "CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS",
+        "discovered": 11,
+        "investigated": 11,
+        "priced": 8,
+        "refused": 3,
+        "coingecko_calls": 27,
+        "file": "daily/2026-12-06-CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS.json",
+        "source_hashes": [
+          "b3811af2263711291ad3dc1ee93917cc0c61c5d577f5fb54f11790b4cf3d404f",
+          "4c9e59fb9a78d51ef0ee10098a369a14ffe06ba20184c7f68f9daf3d272b2f7c"
+        ],
+        "display": {
+          "discovered": "11",
+          "investigated": "11",
+          "priced": "8",
+          "refused": "3",
+          "coingecko_calls": "27"
+        }
+      },
+      {
+        "wallet": "DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w.json",
+        "source_hashes": [
+          "a244ee5173ab218210cc45e6fc519a3d04a03b2bb4c960d16b2720538938f9d8",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3.json",
+        "source_hashes": [
+          "4092ccc050f8184833ee052b681f1dab481fbdcfbcef03659f808501bdb2a42c",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp.json",
+        "source_hashes": [
+          "b98d462f64af1836c574c9089ce8141283d8115f60d233c468ad8e91ad25423a",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 0,
+        "refused": 2,
+        "coingecko_calls": 14,
+        "file": "daily/2026-12-06-EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5.json",
+        "source_hashes": [
+          "382a730939b754dac6321b60239357b3bb9d7c2ae90de488fe53a6e731a5ef4f",
+          "4dd477ae7dbd33e74eabf52de095efdac033b3f82d541d02f7bff5c05ae58a69"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "0",
+          "refused": "2",
+          "coingecko_calls": "14"
+        }
+      },
+      {
+        "wallet": "FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL.json",
+        "source_hashes": [
+          "be3df36816f9e754be8c4cbcaa7d22fc72a75cecb88dc446da116ca67f36ad84",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh.json",
+        "source_hashes": [
+          "27bd83cc76ff99caa8eee05addc186105230330ce82b4febcf3e41f19f32ca6f",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+        "discovered": 1,
+        "investigated": 1,
+        "priced": 0,
+        "refused": 1,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH.json",
+        "source_hashes": [
+          "dda98385ddeaea1303a3264338884a82be09d637ab72eafa0a128ee4c678836d",
+          "574cf061a3589fb5c1b72d9e161ab11f0fa59749e71d4b3e62485d008fc136a5"
+        ],
+        "display": {
+          "discovered": "1",
+          "investigated": "1",
+          "priced": "0",
+          "refused": "1",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL.json",
+        "source_hashes": [
+          "cf48dd98acd9c2392e930e5c95f9e2ed3a167dcedc8852b50dabc73ebf6ab570",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT",
+        "discovered": 10,
+        "investigated": 10,
+        "priced": 9,
+        "refused": 1,
+        "coingecko_calls": 43,
+        "file": "daily/2026-12-06-GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT.json",
+        "source_hashes": [
+          "267f33c87dadeb0f0cd5e73a6701698c169eeed761928247f208d162827c8614",
+          "bd3b47198cf318e3c9c0e1faa39bd58de8269608a4709992d15547b9bd0ec2e4"
+        ],
+        "display": {
+          "discovered": "10",
+          "investigated": "10",
+          "priced": "9",
+          "refused": "1",
+          "coingecko_calls": "43"
+        }
+      },
+      {
+        "wallet": "GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC.json",
+        "source_hashes": [
+          "ab041855f3ea8ea3ff7ad9f939c7b14dcc7e68ac0881d50f30794b8423c395e7",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx.json",
+        "source_hashes": [
+          "f9b95af3b16a7cd34bada4c07a39ef096be417f644f02046be0dfd2e8fa5deb1",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud.json",
+        "source_hashes": [
+          "f30b8d8b5db70769adfe8d8c82896d3687c3cacf3010be34d59422244d641525",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum",
+        "discovered": 2,
+        "investigated": 2,
+        "priced": 2,
+        "refused": 0,
+        "coingecko_calls": 4,
+        "file": "daily/2026-12-06-HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum.json",
+        "source_hashes": [
+          "3fc6190c8f2983b73c6eaefcf52ee491ab27c7b9072b1c11d5f24e1797903c5e",
+          "b5f112f0e642a23662625a2cd36775875fbe09a6d52a9636abcc71b65195191a"
+        ],
+        "display": {
+          "discovered": "2",
+          "investigated": "2",
+          "priced": "2",
+          "refused": "0",
+          "coingecko_calls": "4"
+        }
+      },
+      {
+        "wallet": "ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX",
+        "discovered": 0,
+        "investigated": 0,
+        "priced": 0,
+        "refused": 0,
+        "coingecko_calls": 2,
+        "file": "daily/2026-12-06-ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX.json",
+        "source_hashes": [
+          "518df623185ee7a9cac0c15e22ee5394dcbe71a30fc5d6df1e53d7e3e0a700f4",
+          "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+        ],
+        "display": {
+          "discovered": "0",
+          "investigated": "0",
+          "priced": "0",
+          "refused": "0",
+          "coingecko_calls": "2"
+        }
+      },
+      {
+        "wallet": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
+        "discovered": 16,
+        "investigated": 16,
+        "priced": 1,
+        "refused": 15,
+        "coingecko_calls": 18,
+        "file": "daily/2026-12-06-ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p.json",
+        "source_hashes": [
+          "22e7d276b3b0350daeb1279a15b69344e0a165ac0f2ad6df4e1b0104b28ba867",
+          "0081def526b1d0cfab1c339cc37b9d775dec291c16a4c4dce9541b38e5753430"
+        ],
+        "display": {
+          "discovered": "16",
+          "investigated": "16",
+          "priced": "1",
+          "refused": "15",
+          "coingecko_calls": "18"
+        }
+      },
+      {
+        "wallet": "yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF",
+        "discovered": 3,
+        "investigated": 3,
+        "priced": 3,
+        "refused": 0,
+        "coingecko_calls": 22,
+        "file": "daily/2026-12-06-yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF.json",
+        "source_hashes": [
+          "45afc2f7a799e0da4f4a2aa20f27495c36ed12e277ea6d0a3c699d41af58692a",
+          "867d250bb8042669f2c858632ec07f5ba75cfed7ef6404a4caf07d333d25f731"
+        ],
+        "display": {
+          "discovered": "3",
+          "investigated": "3",
+          "priced": "3",
+          "refused": "0",
+          "coingecko_calls": "22"
+        }
+      }
+    ],
+    "totals": {
+      "wallets": 38,
+      "discovered": 340,
+      "investigated": 107,
+      "priced": 69,
+      "refused": 37,
+      "coingecko_calls": 407
+    },
+    "display": {
+      "wallets": "38",
+      "discovered": "340",
+      "investigated": "107",
+      "priced": "69",
+      "refused": "37",
+      "coingecko_calls": "407"
     }
   },
   {

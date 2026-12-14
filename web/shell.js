@@ -440,6 +440,7 @@ function initShell() {
       ? `The quote uses the raw unit and is ${ratio} the per-display-unit price.`
       : decision.verdict === 'consistent' ? 'The quote agrees with nearby trades per display unit.'
       : receipt?.refusal?.cause === 'pre_coverage' ? 'This event predates coverage, which starts May 1, 2026 UTC.'
+      : receipt?.refusal?.cause === 'no_api_key' ? 'This server has no CoinGecko key; the hosted site does.'
       : [words(decision.explanation), ratio].filter(Boolean).join(' · ') || receipt?.refusal?.reason || '');
     put('#quote-hash', receipt?.sha256 ?? '—');
     $('.quote-result').hidden = false;

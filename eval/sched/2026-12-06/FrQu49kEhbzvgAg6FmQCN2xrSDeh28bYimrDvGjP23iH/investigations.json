@@ -1,0 +1,215 @@
+[
+  {
+    "event": {
+      "id": "receipt:solana_478164357_5vab22sxPqQDMcx87qwaiKnk69Ymc59yfaaKRDMSzGK2wfxfifQZKME7LHRB2s7Krd2YSyzvW6DALFesYQjpNzi3_2_14_in",
+      "kind": "receipt",
+      "time": "2026-12-06T11:26:31Z",
+      "mint": "7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM",
+      "symbol": "7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM",
+      "amount": "1.0",
+      "counterparty": null,
+      "tx_hash": "5vab22sxPqQDMcx87qwaiKnk69Ymc59yfaaKRDMSzGK2wfxfifQZKME7LHRB2s7Krd2YSyzvW6DALFesYQjpNzi3",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH/transfers?direction=in&from=2026-12-06T00%3A00&per_page=300&to=2026-12-07T00%3A00",
+      "source_fetched_at": "2026-12-07T04:37:31.620Z"
+    },
+    "tier": {
+      "confidence": 0,
+      "tier": "could_not_determine",
+      "result_type": "refusal",
+      "price_usd": null,
+      "cause": "evidence_unavailable",
+      "context": [],
+      "reason": "Could not determine: evidence_unavailable (scaled amount could not be verified).",
+      "evidence": [
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH/transfers?direction=in&from=2026-12-06T00%3A00&per_page=300&to=2026-12-07T00%3A00",
+          "fetched_at": "2026-12-07T04:37:31.620Z"
+        },
+        {
+          "url": "https://solscan.io/token/7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM",
+          "fetched_at": "2026-12-07T04:37:32.518Z"
+        },
+        {
+          "url": "https://solscan.io/tx/5vab22sxPqQDMcx87qwaiKnk69Ymc59yfaaKRDMSzGK2wfxfifQZKME7LHRB2s7Krd2YSyzvW6DALFesYQjpNzi3",
+          "fetched_at": "2026-12-07T04:37:32.008Z"
+        }
+      ],
+      "evidence_urls": [
+        "https://solscan.io/tx/5vab22sxPqQDMcx87qwaiKnk69Ymc59yfaaKRDMSzGK2wfxfifQZKME7LHRB2s7Krd2YSyzvW6DALFesYQjpNzi3",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH/transfers?direction=in&from=2026-12-06T00%3A00&per_page=300&to=2026-12-07T00%3A00",
+        "https://solscan.io/token/7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM"
+      ]
+    },
+    "decision": {
+      "category": "unknown",
+      "price_usd": null,
+      "tier_used": "could_not_determine",
+      "confidence": 0,
+      "escalate": true,
+      "reason": "Could not determine: evidence_unavailable (scaled amount could not be verified).",
+      "evidence_urls": [
+        "https://solscan.io/tx/5vab22sxPqQDMcx87qwaiKnk69Ymc59yfaaKRDMSzGK2wfxfifQZKME7LHRB2s7Krd2YSyzvW6DALFesYQjpNzi3",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH/transfers?direction=in&from=2026-12-06T00%3A00&per_page=300&to=2026-12-07T00%3A00",
+        "https://solscan.io/token/7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM"
+      ]
+    },
+    "classification": {
+      "category": "unknown",
+      "status": "confirmed",
+      "wallet_signed": true,
+      "wallet_token_changes": [
+        {
+          "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+          "amount": "-0.913736424"
+        },
+        {
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "amount": "-8.177312"
+        },
+        {
+          "mint": "7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM",
+          "amount": "1"
+        },
+        {
+          "mint": "So11111111111111111111111111111111111111111",
+          "amount": "-0.005166360"
+        }
+      ],
+      "programs": [
+        {
+          "id": "ComputeBudget111111111111111111111111111111",
+          "label": "Compute Budget"
+        },
+        {
+          "id": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+          "label": "Raydium CLMM"
+        },
+        {
+          "id": "11111111111111111111111111111111",
+          "label": "System Program"
+        },
+        {
+          "id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "label": "Token-2022"
+        },
+        {
+          "id": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+          "label": "Associated Token Account"
+        },
+        {
+          "id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+          "label": "SPL Token"
+        }
+      ],
+      "block_time": 1796556391,
+      "token_programs": {
+        "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+      },
+      "source_urls": [
+        "https://solscan.io/tx/5vab22sxPqQDMcx87qwaiKnk69Ymc59yfaaKRDMSzGK2wfxfifQZKME7LHRB2s7Krd2YSyzvW6DALFesYQjpNzi3"
+      ],
+      "evidence": [
+        {
+          "url": "https://solscan.io/tx/5vab22sxPqQDMcx87qwaiKnk69Ymc59yfaaKRDMSzGK2wfxfifQZKME7LHRB2s7Krd2YSyzvW6DALFesYQjpNzi3",
+          "fetched_at": "2026-12-07T04:37:32.008Z"
+        }
+      ]
+    },
+    "trace": [
+      {
+        "tool": "tx_details",
+        "input": {
+          "signature": "5vab22sxPqQDMcx87qwaiKnk69Ymc59yfaaKRDMSzGK2wfxfifQZKME7LHRB2s7Krd2YSyzvW6DALFesYQjpNzi3"
+        },
+        "result": {
+          "category": "unknown",
+          "status": "confirmed",
+          "wallet_signed": true,
+          "wallet_token_changes": [
+            {
+              "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+              "amount": "-0.913736424"
+            },
+            {
+              "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+              "amount": "-8.177312"
+            },
+            {
+              "mint": "7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM",
+              "amount": "1"
+            },
+            {
+              "mint": "So11111111111111111111111111111111111111111",
+              "amount": "-0.005166360"
+            }
+          ],
+          "programs": [
+            {
+              "id": "ComputeBudget111111111111111111111111111111",
+              "label": "Compute Budget"
+            },
+            {
+              "id": "CAMMCzo5YL8w4VFF8KVHrK22GGUsp5VTaW7grrKgrWqK",
+              "label": "Raydium CLMM"
+            },
+            {
+              "id": "11111111111111111111111111111111",
+              "label": "System Program"
+            },
+            {
+              "id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+              "label": "Token-2022"
+            },
+            {
+              "id": "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+              "label": "Associated Token Account"
+            },
+            {
+              "id": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+              "label": "SPL Token"
+            }
+          ],
+          "block_time": 1796556391,
+          "token_programs": {
+            "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+          },
+          "source_urls": [
+            "https://solscan.io/tx/5vab22sxPqQDMcx87qwaiKnk69Ymc59yfaaKRDMSzGK2wfxfifQZKME7LHRB2s7Krd2YSyzvW6DALFesYQjpNzi3"
+          ],
+          "evidence": [
+            {
+              "url": "https://solscan.io/tx/5vab22sxPqQDMcx87qwaiKnk69Ymc59yfaaKRDMSzGK2wfxfifQZKME7LHRB2s7Krd2YSyzvW6DALFesYQjpNzi3",
+              "fetched_at": "2026-12-07T04:37:32.008Z"
+            }
+          ]
+        }
+      },
+      {
+        "tool": "scaled_amount_check",
+        "input": {
+          "mint": "7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM",
+          "time": "2026-12-06T11:26:31Z"
+        },
+        "result": {
+          "mint": "7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM",
+          "time": "2026-12-06T11:26:31Z",
+          "status": "unknown",
+          "multiplier": null,
+          "evidence": [
+            {
+              "url": "https://solscan.io/token/7DVqrp7ocRKjZ4zUUR64hnJ4NrDhnqcqtKnE44NwHwJM",
+              "fetched_at": "2026-12-07T04:37:32.518Z"
+            }
+          ]
+        }
+      }
+    ],
+    "wallet": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+    "coingecko_calls": 0,
+    "indicative_usd": null
+  }
+]

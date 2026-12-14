@@ -20,6 +20,26 @@
     "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
   },
   {
+    "kind": "recovery",
+    "file": "eval/sched/2026-12-05/pack_recovery.json",
+    "sha256": "1069b903f951dc53ebcbb0651842a10adc3e346d88e16821040d521052c88f49",
+    "memo": "unpriced:v1:recovery:1069b903f951dc53ebcbb0651842a10adc3e346d88e16821040d521052c88f49",
+    "signature": "3i1gzZEQB2ZvZZqGXRjbWHB1M1axUBQ9TJV6pmqy6zTc9xWZC5kvj5zY9quBC56madJGrieZbNNBZnGYPYQAJKct",
+    "slot": 478327048,
+    "confirmed_at": "2026-12-06T21:05:54.310Z",
+    "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+  },
+  {
+    "kind": "run",
+    "file": "eval/sched/2026-12-06/pack.json",
+    "sha256": "02e88250da664f830417e8c8c40eb75ba2d67672919005136c17410723f14988",
+    "memo": "unpriced:v1:run:02e88250da664f830417e8c8c40eb75ba2d67672919005136c17410723f14988",
+    "signature": "3nB3hTpJ3Mp8vxHEWdyVRfDWSSuhieMDbQBe46ErK5hhT29in4jay8TmT4QG6inwFjLFkNotYFJfHi1NH7pVF5fL",
+    "slot": 478454558,
+    "confirmed_at": "2026-12-07T04:39:08.674Z",
+    "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+  },
+  {
     "kind": "run",
     "file": "eval/sched/2026-12-07/pack.json",
     "sha256": "1bf87f8989a67f5d12364e0ec6a9c2fb1d28f4274bd0e5c392d2535f0347d09d",
@@ -27,6 +47,66 @@
     "signature": "2ABUdbcUZWGq2JEQj9J3V5rH5p9zvuKUS5x9V3Y2s6gcJVaEtDBaK6tHosPQYf38ksrEkkVkZagLJAZcUsy9fYw5",
     "slot": 478859692,
     "confirmed_at": "2026-12-08T04:38:21.844Z",
+    "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+  },
+  {
+    "kind": "run",
+    "file": "eval/sched/2026-12-08/pack.json",
+    "sha256": "88ed3567829984fbfc771748f98248a5b71e939ed66c63c9c186326b66febbca",
+    "memo": "unpriced:v1:run:88ed3567829984fbfc771748f98248a5b71e939ed66c63c9c186326b66febbca",
+    "signature": "nsnA7jYEpgrTfJgvFfobEhy3We2qEknSRfKYGCrieafJDDazczy7ZtJKRehiTkoZLg8vCgeNNbacH8qWGFGHzaM",
+    "slot": 479264346,
+    "confirmed_at": "2026-12-09T04:38:39.166Z",
+    "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+  },
+  {
+    "kind": "run",
+    "file": "eval/sched/2026-12-09/pack.json",
+    "sha256": "e048db1f68d668d08056172045942736b601cbee79fb4daa6722a06f07ad4f4a",
+    "memo": "unpriced:v1:run:e048db1f68d668d08056172045942736b601cbee79fb4daa6722a06f07ad4f4a",
+    "signature": "5pvscEUzu2mLBd53y7TiQaet7QPpiEVwy8qPJuK1DrndqGiQeyMrw55BmX4r5JAdqyrWhHTCz3RySsrroZRbK396",
+    "slot": 479668040,
+    "confirmed_at": "2026-12-10T04:38:54.724Z",
+    "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+  },
+  {
+    "kind": "run",
+    "file": "eval/sched/2026-12-10/pack.json",
+    "sha256": "a6c003c094efeae84ef7120704d25054351ed99f21cb0d0be77a5c00b02da8b2",
+    "memo": "unpriced:v1:run:a6c003c094efeae84ef7120704d25054351ed99f21cb0d0be77a5c00b02da8b2",
+    "signature": "3QRVXmR8o84LqeuMCcSkS1kfWC3BrooEp3FRxYA9Q8N6S1oAjMN5YYdFdYmhtzCB3qhuAkXEEXLgftSNuqAy19Hc",
+    "slot": 480071246,
+    "confirmed_at": "2026-12-11T04:39:38.774Z",
+    "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+  },
+  {
+    "kind": "run",
+    "file": "eval/sched/2026-12-11/pack.json",
+    "sha256": "127f7ec8df1a0c6825e70b0521008fa1b39e024db0dac6733e1e5cf01513db93",
+    "memo": "unpriced:v1:run:127f7ec8df1a0c6825e70b0521008fa1b39e024db0dac6733e1e5cf01513db93",
+    "signature": "DsBoRYGu9EAXsitneRBrj1p1Szn9eiG4UGxdpf6g6vR5T5RxgUm17W9e4uvRDW1VSQjsqRRLkcYV5dLmXnSatCA",
+    "slot": 480473837,
+    "confirmed_at": "2026-12-12T04:39:10.030Z",
+    "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+  },
+  {
+    "kind": "run",
+    "file": "eval/sched/2026-12-12/pack.json",
+    "sha256": "37649b8af0f62cb96ad1117a89ce4d194417509ce98c278c3464ce5132af5285",
+    "memo": "unpriced:v1:run:37649b8af0f62cb96ad1117a89ce4d194417509ce98c278c3464ce5132af5285",
+    "signature": "5v9F11Np4akrbCuUY35r4g8oDBUGaNf1NJW6W68F3P6zimsLbSxMR1DpSrhGFRAi4Jvay81Bc1TeKT32XHdrEDk8",
+    "slot": 480876495,
+    "confirmed_at": "2026-12-13T04:38:34.296Z",
+    "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+  },
+  {
+    "kind": "run",
+    "file": "eval/sched/2026-12-13/pack.json",
+    "sha256": "bf0bfd4c68a7495af0d66e53602e08467ca9729cf695f25072c0bdf66cc01c50",
+    "memo": "unpriced:v1:run:bf0bfd4c68a7495af0d66e53602e08467ca9729cf695f25072c0bdf66cc01c50",
+    "signature": "6796731AY849osgqLEAco3tR6whpA28xkEQsVTuLXoCdo9tX93BnwBRctfhWKrDxs7CyC87ZBRnwDP6NKJd5u4R9",
+    "slot": 481278933,
+    "confirmed_at": "2026-12-14T04:38:45.041Z",
     "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
   }
 ]

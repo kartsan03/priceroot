@@ -1,0 +1,3865 @@
+[
+  {
+    "event": {
+      "id": "receipt:solana_479501128_24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-09T18:41:19Z",
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "symbol": "P=NIS",
+      "amount": "308511.725596",
+      "counterparty": "4sDYu6hVDfYaP5ByJVrijYZDvS5V8C9kU3G9DQqYKeVY",
+      "tx_hash": "24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH/transfers?direction=in&from=2026-12-09T00%3A00&per_page=300&to=2026-12-10T00%3A00",
+      "source_fetched_at": "2026-12-10T04:37:07.926Z"
+    },
+    "tier": {
+      "confidence": 0.8494860662636851,
+      "tier": "nearest_trades",
+      "result_type": "point",
+      "price_usd": 0.00009200722338019038,
+      "reason": "Priced at $0.00009200722338019038: median of 5 trades within 44 s (pools HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB, CoinGecko trades/range), own transaction excluded.",
+      "details": {
+        "count": 5,
+        "max_offset_seconds": 44,
+        "spread": 1.0192363353482412,
+        "half_width_seconds": 60,
+        "pools": [
+          "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB"
+        ],
+        "dropped_pools": [],
+        "sampled": false,
+        "checks": [
+          {
+            "half_width_seconds": 60,
+            "failed_checks": [],
+            "count": 5
+          }
+        ]
+      },
+      "context": [
+        "pool_list_incomplete"
+      ],
+      "evidence": [
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH/transfers?direction=in&from=2026-12-09T00%3A00&per_page=300&to=2026-12-10T00%3A00",
+          "fetched_at": "2026-12-10T04:37:07.926Z"
+        },
+        {
+          "url": "https://solscan.io/token/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+          "fetched_at": "2026-12-10T04:36:33.318Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/info",
+          "fetched_at": "2026-12-10T04:36:33.556Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=1",
+          "fetched_at": "2026-12-10T04:36:34.058Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=2",
+          "fetched_at": "2026-12-10T04:36:34.390Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=3",
+          "fetched_at": "2026-12-10T04:36:34.784Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=4",
+          "fetched_at": "2026-12-10T04:36:35.194Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=5",
+          "fetched_at": "2026-12-10T04:36:35.604Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=6",
+          "fetched_at": "2026-12-10T04:36:36.000Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=7",
+          "fetched_at": "2026-12-10T04:36:36.414Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=8",
+          "fetched_at": "2026-12-10T04:36:36.855Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=9",
+          "fetched_at": "2026-12-10T04:36:37.227Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=10",
+          "fetched_at": "2026-12-10T04:36:37.688Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/minute?before_timestamp=1796845279&currency=usd&include_inactive_source=true&limit=120",
+          "fetched_at": "2026-12-10T04:37:08.404Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/hour?before_timestamp=1796863280&currency=usd&include_inactive_source=true&limit=48",
+          "fetched_at": "2026-12-10T04:37:08.797Z"
+        },
+        {
+          "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+          "fetched_at": "2026-12-10T04:37:09.170Z"
+        },
+        {
+          "url": "https://solscan.io/tx/24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6",
+          "fetched_at": "2026-12-10T04:37:08.102Z"
+        }
+      ],
+      "evidence_urls": [
+        "https://solscan.io/tx/24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH/transfers?direction=in&from=2026-12-09T00%3A00&per_page=300&to=2026-12-10T00%3A00",
+        "https://solscan.io/token/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=2",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=3",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=4",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=5",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=6",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=9",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=10",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/minute?before_timestamp=1796845279&currency=usd&include_inactive_source=true&limit=120",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/hour?before_timestamp=1796863280&currency=usd&include_inactive_source=true&limit=48",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43"
+      ]
+    },
+    "decision": {
+      "category": "claim",
+      "price_usd": 0.00009200722338019038,
+      "tier_used": "nearest_trades",
+      "confidence": 0.8494860662636851,
+      "escalate": false,
+      "reason": "Priced at $0.00009200722338019038: median of 5 trades within 44 s (pools HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB, CoinGecko trades/range), own transaction excluded.",
+      "evidence_urls": [
+        "https://solscan.io/tx/24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH/transfers?direction=in&from=2026-12-09T00%3A00&per_page=300&to=2026-12-10T00%3A00",
+        "https://solscan.io/token/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=2",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=3",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=4",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=5",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=6",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=7",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=9",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=10",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/minute?before_timestamp=1796845279&currency=usd&include_inactive_source=true&limit=120",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/hour?before_timestamp=1796863280&currency=usd&include_inactive_source=true&limit=48",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43"
+      ]
+    },
+    "classification": {
+      "category": "claim",
+      "status": "confirmed",
+      "wallet_signed": true,
+      "wallet_token_changes": [
+        {
+          "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+          "amount": "308511.725596"
+        },
+        {
+          "mint": "So11111111111111111111111111111111111111111",
+          "amount": "0.001488440"
+        }
+      ],
+      "programs": [
+        {
+          "id": "ComputeBudget111111111111111111111111111111",
+          "label": "Compute Budget"
+        },
+        {
+          "id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+          "label": "Token-2022"
+        }
+      ],
+      "block_time": 1796841679,
+      "token_programs": {
+        "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+      },
+      "source_urls": [
+        "https://solscan.io/tx/24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6"
+      ],
+      "evidence": [
+        {
+          "url": "https://solscan.io/tx/24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6",
+          "fetched_at": "2026-12-10T04:37:08.102Z"
+        }
+      ]
+    },
+    "trace": [
+      {
+        "tool": "tx_details",
+        "input": {
+          "signature": "24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6"
+        },
+        "result": {
+          "category": "claim",
+          "status": "confirmed",
+          "wallet_signed": true,
+          "wallet_token_changes": [
+            {
+              "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+              "amount": "308511.725596"
+            },
+            {
+              "mint": "So11111111111111111111111111111111111111111",
+              "amount": "0.001488440"
+            }
+          ],
+          "programs": [
+            {
+              "id": "ComputeBudget111111111111111111111111111111",
+              "label": "Compute Budget"
+            },
+            {
+              "id": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+              "label": "Token-2022"
+            }
+          ],
+          "block_time": 1796841679,
+          "token_programs": {
+            "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+          },
+          "source_urls": [
+            "https://solscan.io/tx/24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6"
+          ],
+          "evidence": [
+            {
+              "url": "https://solscan.io/tx/24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6",
+              "fetched_at": "2026-12-10T04:37:08.102Z"
+            }
+          ]
+        }
+      },
+      {
+        "tool": "scaled_amount_check",
+        "input": {
+          "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+          "time": "2026-12-09T18:41:19Z"
+        },
+        "result": {
+          "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+          "time": "2026-12-09T18:41:19Z",
+          "status": "ok",
+          "multiplier": 1,
+          "evidence": [
+            {
+              "url": "https://solscan.io/token/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+              "fetched_at": "2026-12-10T04:36:33.318Z"
+            }
+          ]
+        }
+      },
+      {
+        "tool": "counter_leg",
+        "input": {},
+        "result": {
+          "status": "unavailable"
+        }
+      },
+      {
+        "tool": "token_profile",
+        "input": {
+          "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump"
+        },
+        "result": {
+          "status": "indexed",
+          "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+          "name": "p=nis",
+          "symbol": "P=NIS",
+          "coingecko_coin_id": null,
+          "pools": [
+            {
+              "address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+              "reserve_usd": 22784.7023,
+              "created_at": "2026-12-05T00:35:16Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+              "name": "P=NIS / SOL",
+              "volume_24h_usd": 376217.76211657,
+              "price_usd": 0.00006667141937,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "MSsrUTyzrBtnAWyCd98ekjnEeTBcN7cKnAHGAkHkrNJ",
+              "reserve_usd": 1312.4713,
+              "created_at": "2026-12-05T00:49:20Z",
+              "url": "https://www.geckoterminal.com/solana/pools/MSsrUTyzrBtnAWyCd98ekjnEeTBcN7cKnAHGAkHkrNJ",
+              "name": "P=NIS / SOL",
+              "volume_24h_usd": 10134.9313063839,
+              "price_usd": 0.00006583500195,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "6yhx6yd4CPooSUz58ewWBzSzxxVvQGTfw1a2jR9qtDbk",
+              "reserve_usd": 223.4008,
+              "created_at": "2026-12-05T00:48:16Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6yhx6yd4CPooSUz58ewWBzSzxxVvQGTfw1a2jR9qtDbk",
+              "name": "P=NIS / SOL",
+              "volume_24h_usd": 8242.4351722671,
+              "price_usd": 0.0001612042704,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "38rybivG7oTqkUE2KgB1PnGnJxHHGiSFhpv8pG2L1iZv",
+              "reserve_usd": 411.8173,
+              "created_at": "2026-12-05T00:49:53Z",
+              "url": "https://www.geckoterminal.com/solana/pools/38rybivG7oTqkUE2KgB1PnGnJxHHGiSFhpv8pG2L1iZv",
+              "name": "v=gina / P=NIS",
+              "volume_24h_usd": 448.5117056641,
+              "price_usd": 0.00011253344577855817,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "G5pAaJCvdTq6UjhGGbSDhc1SkVoQ516hCB7489MYSoWT",
+              "reserve_usd": 583.3421,
+              "created_at": "2026-12-05T00:50:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/G5pAaJCvdTq6UjhGGbSDhc1SkVoQ516hCB7489MYSoWT",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 248.8631557938,
+              "price_usd": 0.00015870206334776054,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "21xnYtKMAz5AzdKkFPScGDid8DaBMCSSM8ALhmMNyN1g",
+              "reserve_usd": 149.2812,
+              "created_at": "2026-12-05T01:10:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/21xnYtKMAz5AzdKkFPScGDid8DaBMCSSM8ALhmMNyN1g",
+              "name": "P=PE / P=NIS",
+              "volume_24h_usd": 139.360510903,
+              "price_usd": 0.000055245400108018295,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "8Uzaz2VHtQFZ2ptdmfyXVHC285v7URBFnu64ehcUaLt9",
+              "reserve_usd": 187.3693,
+              "created_at": "2026-12-05T01:57:44Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8Uzaz2VHtQFZ2ptdmfyXVHC285v7URBFnu64ehcUaLt9",
+              "name": "MICRO / P=NIS",
+              "volume_24h_usd": 104.0969119187,
+              "price_usd": 0.00018624712533461937,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "6wRynTtkokLEdRsy4rFjFQFUCCFvc7JsbWeFUe6Wmdef",
+              "reserve_usd": 248.331,
+              "created_at": "2026-12-05T01:40:04Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6wRynTtkokLEdRsy4rFjFQFUCCFvc7JsbWeFUe6Wmdef",
+              "name": "A=SS / P=NIS",
+              "volume_24h_usd": 49.0709652839,
+              "price_usd": 0.00020132780411741738,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "H9xvgZK9xyf44eqqRuEDQaZwCm3ETKjZs7rghUpV1Wte",
+              "reserve_usd": 27.0902,
+              "created_at": "2026-12-05T02:12:43Z",
+              "url": "https://www.geckoterminal.com/solana/pools/H9xvgZK9xyf44eqqRuEDQaZwCm3ETKjZs7rghUpV1Wte",
+              "name": "P=NIS / SOL",
+              "volume_24h_usd": 204.0721599185,
+              "price_usd": 0.00006723849219,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "FCRJMLY9dukwB77Qe6sR2vHrFKzBd8AGhkpUR3ZuTZvH",
+              "reserve_usd": 950.7388,
+              "created_at": "2026-12-10T00:42:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FCRJMLY9dukwB77Qe6sR2vHrFKzBd8AGhkpUR3ZuTZvH",
+              "name": "QEPE ON ETCHY / P=NIS",
+              "volume_24h_usd": 0.06013848004,
+              "price_usd": 0.00007395816523544682,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "6gRhTndQ6oFD1bRuDCPLvryMNaFPNMVezrqx79Ch7Nbh",
+              "reserve_usd": 950.751,
+              "created_at": "2026-12-10T00:42:33Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6gRhTndQ6oFD1bRuDCPLvryMNaFPNMVezrqx79Ch7Nbh",
+              "name": "QEPE ON ETCHY / P=NIS",
+              "volume_24h_usd": 0.06013669057,
+              "price_usd": 0.00007395669080129755,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "2trF3fMwese1v7VLGkyi7T5PFboC2TDf5nYymWjpAm24",
+              "reserve_usd": 939.7203,
+              "created_at": "2026-12-10T00:43:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2trF3fMwese1v7VLGkyi7T5PFboC2TDf5nYymWjpAm24",
+              "name": "QEPE ON ETCHY / P=NIS",
+              "volume_24h_usd": 0.05990499507,
+              "price_usd": 0.0000740854914760136,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "7W4PJNRkkEs7qyFC3iLrbB7BgmNpDP2xLAfocx8fpe5W",
+              "reserve_usd": 939.7203,
+              "created_at": "2026-12-10T00:43:16Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7W4PJNRkkEs7qyFC3iLrbB7BgmNpDP2xLAfocx8fpe5W",
+              "name": "QEPE ON ETCHY / P=NIS",
+              "volume_24h_usd": 0.05940296234,
+              "price_usd": 0.00007408549116491526,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "AjEd85mxmK2UUKejxzaQiici7nvxajdU9sPj8BSEcZ51",
+              "reserve_usd": 937.53,
+              "created_at": "2026-12-10T00:42:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AjEd85mxmK2UUKejxzaQiici7nvxajdU9sPj8BSEcZ51",
+              "name": "QEPE ON ETCHY / P=NIS",
+              "volume_24h_usd": 0.05930319808,
+              "price_usd": 0.00007293022130680129,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "ArvC24QRvZnSTZEPnMfrttEmui2MYi6XfHF1azZqckEg",
+              "reserve_usd": 41.3867,
+              "created_at": "2026-12-05T01:37:59Z",
+              "url": "https://www.geckoterminal.com/solana/pools/ArvC24QRvZnSTZEPnMfrttEmui2MYi6XfHF1azZqckEg",
+              "name": "I=nu / P=NIS",
+              "volume_24h_usd": 1.2096265119,
+              "price_usd": 0.00003709017682011475,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "99L1rVVUYNtrmftau3WQ3vzVu2XZ58RviPsiVQfJkrx3",
+              "reserve_usd": 4560.8414,
+              "created_at": "2026-12-05T00:47:29Z",
+              "url": "https://www.geckoterminal.com/solana/pools/99L1rVVUYNtrmftau3WQ3vzVu2XZ58RviPsiVQfJkrx3",
+              "name": "MRPENIS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0007929553703897393,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "7rDfnzQpXvhC9sgC3UW8NxPhEi8iQkSZuGwiZc3ZpPPu",
+              "reserve_usd": 4020.8661,
+              "created_at": "2026-12-05T00:55:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7rDfnzQpXvhC9sgC3UW8NxPhEi8iQkSZuGwiZc3ZpPPu",
+              "name": "MURTIN / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001427475414,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "D5zMSRRdMM4RJFvc1BgVSimZnvaWF9ZuAqRMkVgf6neN",
+              "reserve_usd": 3889.1291,
+              "created_at": "2026-12-05T00:48:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/D5zMSRRdMM4RJFvc1BgVSimZnvaWF9ZuAqRMkVgf6neN",
+              "name": "SGI / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009665068858,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "AUWVHqcfs1AiyzuYGdStro9ahoGtB3y9MqLoREq7GQUo",
+              "reserve_usd": 3770.4434,
+              "created_at": "2026-12-05T00:44:10Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AUWVHqcfs1AiyzuYGdStro9ahoGtB3y9MqLoREq7GQUo",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.00027881551153062907,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "4yjm96PSZwCYsRYDowAZ4rBBBvyg4kkeUZDdUaLrBwfS",
+              "reserve_usd": 3166.1885,
+              "created_at": "2026-12-05T00:47:01Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4yjm96PSZwCYsRYDowAZ4rBBBvyg4kkeUZDdUaLrBwfS",
+              "name": "PUSSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005107336137,
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "address": "4ACLkUL1NYJ9pomDhcqua37TG7nHarkCmnCmwSkH3nuC",
+              "reserve_usd": 2955.5504,
+              "created_at": "2026-12-05T00:56:16Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4ACLkUL1NYJ9pomDhcqua37TG7nHarkCmnCmwSkH3nuC",
+              "name": "P=COIN / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.00112139708,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "EZMXPHootTTSEhwf3SpNvQdRa8XAQFX8FhzsiJ2EVuAW",
+              "reserve_usd": 2754.0281,
+              "created_at": "2026-12-05T00:47:58Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EZMXPHootTTSEhwf3SpNvQdRa8XAQFX8FhzsiJ2EVuAW",
+              "name": "FARTCOIN / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005289173049,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "D51UZ7KFHoBCcufDNDaKdLY6BoF5mMNeDyC7KLbFHzBD",
+              "reserve_usd": 2852.1135,
+              "created_at": "2026-12-05T07:10:43Z",
+              "url": "https://www.geckoterminal.com/solana/pools/D51UZ7KFHoBCcufDNDaKdLY6BoF5mMNeDyC7KLbFHzBD",
+              "name": "D33P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001158668781,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "BR1uPfL2rD8RYRUrpxJfrDGbB7JTPWUbMey6TqksFT2X",
+              "reserve_usd": 2478.1549,
+              "created_at": "2026-12-05T00:53:22Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BR1uPfL2rD8RYRUrpxJfrDGbB7JTPWUbMey6TqksFT2X",
+              "name": "B=OOBS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009041204627,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "DzFtCQcPFnd8QWDdPtgRzb6zu5eG2LfLhaeYhsQnN7yn",
+              "reserve_usd": 2435.2295,
+              "created_at": "2026-12-05T01:15:52Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DzFtCQcPFnd8QWDdPtgRzb6zu5eG2LfLhaeYhsQnN7yn",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001209549595,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "FB6XEFk5jdR6iZBx3a54i968AbRzMRCTPGuTMQFDGFY",
+              "reserve_usd": 2367.7035,
+              "created_at": "2026-12-05T01:15:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FB6XEFk5jdR6iZBx3a54i968AbRzMRCTPGuTMQFDGFY",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001216654323,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "3LmbbjUMPrpXH6XA7KhesipTrAFm17DcZ2aZBZcyPTxQ",
+              "reserve_usd": 2359.8993,
+              "created_at": "2026-12-05T01:03:31Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3LmbbjUMPrpXH6XA7KhesipTrAFm17DcZ2aZBZcyPTxQ",
+              "name": "BBC / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001308402458,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "3vYTPSrPhXeBsv3pxC2wZPPTLHLBUDXYVjrrd6ymwvCi",
+              "reserve_usd": 2324.5242,
+              "created_at": "2026-12-05T01:17:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3vYTPSrPhXeBsv3pxC2wZPPTLHLBUDXYVjrrd6ymwvCi",
+              "name": "QP / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001307965383,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "8dZjCLMLt2q27RLzXAnmxTi5upGvMdoJZ7AbiSUmzAvA",
+              "reserve_usd": 2300.7521,
+              "created_at": "2026-12-05T01:05:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8dZjCLMLt2q27RLzXAnmxTi5upGvMdoJZ7AbiSUmzAvA",
+              "name": "S=EX / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001148821663,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "AZZc9WHZeunnWp5VTWwHRkFtrMGA22KiFK2RNpJ9Qqrd",
+              "reserve_usd": 2185.8964,
+              "created_at": "2026-12-05T00:58:26Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AZZc9WHZeunnWp5VTWwHRkFtrMGA22KiFK2RNpJ9Qqrd",
+              "name": "80085 / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0008959410502,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "7zda79fVRJGqChfTsCeJk6g12gnc25sJQkDBqwxkWWtu",
+              "reserve_usd": 2185.3467,
+              "created_at": "2026-12-05T01:13:35Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7zda79fVRJGqChfTsCeJk6g12gnc25sJQkDBqwxkWWtu",
+              "name": "P-ocalypse / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001091407148,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "ChDfpK4sraaR2dMvU6JfpiQM92zvX9PyL63RJt4LCdrd",
+              "reserve_usd": 2046.0429,
+              "created_at": "2026-12-05T00:51:26Z",
+              "url": "https://www.geckoterminal.com/solana/pools/ChDfpK4sraaR2dMvU6JfpiQM92zvX9PyL63RJt4LCdrd",
+              "name": "v=agina / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005288108918,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "1p3stzoKo1w6WXm3iNPxta6ykgdvkmHi1QA2TUFAfR1",
+              "reserve_usd": 2101.0229,
+              "created_at": "2026-12-05T01:02:47Z",
+              "url": "https://www.geckoterminal.com/solana/pools/1p3stzoKo1w6WXm3iNPxta6ykgdvkmHi1QA2TUFAfR1",
+              "name": "P=NP / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001217693275,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "rxV1EHwgZ25yfqb9GWR21e2WwHJUZGdT4tiFZAPxndz",
+              "reserve_usd": 1960.449,
+              "created_at": "2026-12-05T00:48:43Z",
+              "url": "https://www.geckoterminal.com/solana/pools/rxV1EHwgZ25yfqb9GWR21e2WwHJUZGdT4tiFZAPxndz",
+              "name": "GOONER / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005155623186,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "8s3etogdvprh13n6MSUj3bVLHwVeJAZfruDt97XXXVm2",
+              "reserve_usd": 1962.1422,
+              "created_at": "2026-12-05T01:08:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8s3etogdvprh13n6MSUj3bVLHwVeJAZfruDt97XXXVm2",
+              "name": "8=D / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001179521109,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "9ibHmqNNTemcE8zvPpxw3KpKC1KfBoTxceLYX4iCuWJV",
+              "reserve_usd": 1901.0649,
+              "created_at": "2026-12-05T00:50:21Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9ibHmqNNTemcE8zvPpxw3KpKC1KfBoTxceLYX4iCuWJV",
+              "name": "QPenis / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005155980403,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "957RLGhvhivqiB9fLH9zdzo5DKdrpm4CiA9VzoP3e3qQ",
+              "reserve_usd": 1953.1846,
+              "created_at": "2026-12-05T07:37:42Z",
+              "url": "https://www.geckoterminal.com/solana/pools/957RLGhvhivqiB9fLH9zdzo5DKdrpm4CiA9VzoP3e3qQ",
+              "name": "P=$$Y / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0007962501627,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "FaduZwzXxYLEQ4BpUYbMANAaNjMXr5CwA6g3T5myB9Sv",
+              "reserve_usd": 1872.7247,
+              "created_at": "2026-12-05T00:49:43Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FaduZwzXxYLEQ4BpUYbMANAaNjMXr5CwA6g3T5myB9Sv",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005155623186,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "APgJLj2Beh8Rg16fb6nxpub5JJZLhrJyRhFxw5HG6KHx",
+              "reserve_usd": 1896.9847,
+              "created_at": "2026-12-05T02:56:06Z",
+              "url": "https://www.geckoterminal.com/solana/pools/APgJLj2Beh8Rg16fb6nxpub5JJZLhrJyRhFxw5HG6KHx",
+              "name": "why / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0008050795495,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "9fR8y1NBJTPsptJ3diyR9vNGmkuGk3qKhDqACkphqB5M",
+              "reserve_usd": 1826.1196,
+              "created_at": "2026-12-05T00:50:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9fR8y1NBJTPsptJ3diyR9vNGmkuGk3qKhDqACkphqB5M",
+              "name": "QP / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005120646787,
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "address": "56idGH9zJr26h982xK1DvMq71cT6xDqgbcLrm787iADN",
+              "reserve_usd": 1798.0158,
+              "created_at": "2026-12-05T00:48:34Z",
+              "url": "https://www.geckoterminal.com/solana/pools/56idGH9zJr26h982xK1DvMq71cT6xDqgbcLrm787iADN",
+              "name": "Mr. Penis / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004939998515,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "7CnmTMu2EShkMEvUTamDoSsia7i8m1P2zvgCvpZXr5zd",
+              "reserve_usd": 1793.9724,
+              "created_at": "2026-12-05T00:52:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7CnmTMu2EShkMEvUTamDoSsia7i8m1P2zvgCvpZXr5zd",
+              "name": "Super Inu / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005120646787,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "7LVoK5ZMEFjpydyK1Xgw8oTgcwFRfzNoywoMDKGVZB9p",
+              "reserve_usd": 1801.0296,
+              "created_at": "2026-12-05T01:18:14Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7LVoK5ZMEFjpydyK1Xgw8oTgcwFRfzNoywoMDKGVZB9p",
+              "name": "P=BQP / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001122358728,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "4kbmSmZFEbtw5AAtDoHqwEgztEuLokT3ZY5PQNrBacAw",
+              "reserve_usd": 1705.5306,
+              "created_at": "2026-12-05T01:15:18Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4kbmSmZFEbtw5AAtDoHqwEgztEuLokT3ZY5PQNrBacAw",
+              "name": "$dick / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009179238753,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "2fDEevTJo869FtdRXHbAqm3XK6YX95NurYubzPLZR3rB",
+              "reserve_usd": 1714.5334,
+              "created_at": "2026-12-05T00:51:40Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2fDEevTJo869FtdRXHbAqm3XK6YX95NurYubzPLZR3rB",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004711864307,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "D8vuGdXX2B8S9ugiW5cteHtvV6etX5LB6chqjTCUqRUa",
+              "reserve_usd": 1671.6549,
+              "created_at": "2026-12-05T01:05:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/D8vuGdXX2B8S9ugiW5cteHtvV6etX5LB6chqjTCUqRUa",
+              "name": "Ass / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0008881723187,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "FfR1XtH1cRGC4tYSWshoEs7rfeYonjMk8npE9DVXHenk",
+              "reserve_usd": 1599.8472,
+              "created_at": "2026-12-05T00:56:37Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FfR1XtH1cRGC4tYSWshoEs7rfeYonjMk8npE9DVXHenk",
+              "name": "a=nus / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006699843384,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "CwM9kM4pPTCLAE6Rd2GMHiaKt5Ctsc9h2MeygDcTZKSt",
+              "reserve_usd": 1628.6362,
+              "created_at": "2026-12-05T01:17:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CwM9kM4pPTCLAE6Rd2GMHiaKt5Ctsc9h2MeygDcTZKSt",
+              "name": "shitcoin / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001005590419,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "AgRpXH2GioZeqrtc37Mszy7mMMdYrLJmBG5H8ht23Y7t",
+              "reserve_usd": 1637.8165,
+              "created_at": "2026-12-05T10:24:26Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AgRpXH2GioZeqrtc37Mszy7mMMdYrLJmBG5H8ht23Y7t",
+              "name": "α  ∫² / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001134320954,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "vYorYqqfoKN8929tK6bE73DL7RwWfn6LKA7foSmkKaP",
+              "reserve_usd": 1605.8806,
+              "created_at": "2026-12-05T01:41:34Z",
+              "url": "https://www.geckoterminal.com/solana/pools/vYorYqqfoKN8929tK6bE73DL7RwWfn6LKA7foSmkKaP",
+              "name": "B@LLS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001399307966,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "2C8S9a5PnwjLesp7Bmfz4swcL3WcoMtk47kVmWdXbCwH",
+              "reserve_usd": 1574.9377,
+              "created_at": "2026-12-05T00:48:33Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2C8S9a5PnwjLesp7Bmfz4swcL3WcoMtk47kVmWdXbCwH",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004562584411,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "CkmboHUJEyhZrUot4siHCKuhSxjc9FoqRrVQsobQhhLE",
+              "reserve_usd": 1569.2926,
+              "created_at": "2026-12-05T07:01:01Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CkmboHUJEyhZrUot4siHCKuhSxjc9FoqRrVQsobQhhLE",
+              "name": "P=U55Y / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005385953245,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "3ZDdb1uJuDdST61fqFMo4fQM8Y6Cp6RTW9KAWqJ25Lch",
+              "reserve_usd": 1548.4666,
+              "created_at": "2026-12-05T01:21:29Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3ZDdb1uJuDdST61fqFMo4fQM8Y6Cp6RTW9KAWqJ25Lch",
+              "name": "F=RT / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001391141711,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "Bm46fb7294xXD4mPhg8GtQ211NH1JWfaVh4asnZCt2YB",
+              "reserve_usd": 1503.2113,
+              "created_at": "2026-12-05T00:53:34Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Bm46fb7294xXD4mPhg8GtQ211NH1JWfaVh4asnZCt2YB",
+              "name": "P=BES / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0003895601972,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "Hmo9ToozjUzArKAzewSKRKFCD313x4gDkArJbyrTCDNc",
+              "reserve_usd": 1498.9622,
+              "created_at": "2026-12-05T01:23:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Hmo9ToozjUzArKAzewSKRKFCD313x4gDkArJbyrTCDNc",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001064325453,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "FU67Eun6an8GJq5g7yC6Numek4J4mKRDfBNJquXkWZov",
+              "reserve_usd": 1489.8065,
+              "created_at": "2026-12-05T01:19:16Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FU67Eun6an8GJq5g7yC6Numek4J4mKRDfBNJquXkWZov",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001032371332,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "C4zdZG4FXmshjYSpoS5eqebHVzhaJmsocdf4uCvdSpBN",
+              "reserve_usd": 1480.565,
+              "created_at": "2026-12-05T01:39:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/C4zdZG4FXmshjYSpoS5eqebHVzhaJmsocdf4uCvdSpBN",
+              "name": "V=AGRA / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009665068858,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "7SRA2anVtqyFuyAzzEQv2ur6wz8Pa1SKTF8Hk3ESbsig",
+              "reserve_usd": 1489.2156,
+              "created_at": "2026-12-05T02:26:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7SRA2anVtqyFuyAzzEQv2ur6wz8Pa1SKTF8Hk3ESbsig",
+              "name": "HEAD / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0007613020253,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "GAiqBLG8uSTHq1PpM7Q6vk8gKcdnvKbQoXZ9sxaXkPZR",
+              "reserve_usd": 1465.1476,
+              "created_at": "2026-12-05T00:58:39Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GAiqBLG8uSTHq1PpM7Q6vk8gKcdnvKbQoXZ9sxaXkPZR",
+              "name": "$VGNA / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006105153929,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "3jAb9vExeP52KRdkkCQzxUxRf5Gpv6vRh1PVD1WSXBtD",
+              "reserve_usd": 1453.5497,
+              "created_at": "2026-12-05T01:23:53Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3jAb9vExeP52KRdkkCQzxUxRf5Gpv6vRh1PVD1WSXBtD",
+              "name": "P!=NP / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001257477337,
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "address": "6nssDwgi6356Hs8WJw72JFxS4TYL8ixNN4XSyFaksQDV",
+              "reserve_usd": 1477.0043,
+              "created_at": "2026-12-05T07:00:23Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6nssDwgi6356Hs8WJw72JFxS4TYL8ixNN4XSyFaksQDV",
+              "name": "P=U55Y / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005033526456,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "6FCJUZpgRQBB91fuaR6oWukpFkVfRigvw2PYsBkKzBNQ",
+              "reserve_usd": 1464.4126,
+              "created_at": "2026-12-05T02:04:34Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6FCJUZpgRQBB91fuaR6oWukpFkVfRigvw2PYsBkKzBNQ",
+              "name": "B=ALLS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.00140206202,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "2XcCjFKoWghEV6YSVBCSW6utGiXZyLaiupAsTYrd8ErE",
+              "reserve_usd": 1433.7582,
+              "created_at": "2026-12-05T00:51:55Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2XcCjFKoWghEV6YSVBCSW6utGiXZyLaiupAsTYrd8ErE",
+              "name": "Q-Penis / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004229882595,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "FwPHqNWdbrnfFw5qEJuzvg85eP8TiDCg8mKBLRa1sUSy",
+              "reserve_usd": 1447.8643,
+              "created_at": "2026-12-05T02:18:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FwPHqNWdbrnfFw5qEJuzvg85eP8TiDCg8mKBLRa1sUSy",
+              "name": "F=ART / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.00111326238,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "u1wnEhecFd1RDzuBg8ehvKmqDtgPgKQd2BNdzwQaL2Z",
+              "reserve_usd": 1427.9234,
+              "created_at": "2026-12-05T01:46:53Z",
+              "url": "https://www.geckoterminal.com/solana/pools/u1wnEhecFd1RDzuBg8ehvKmqDtgPgKQd2BNdzwQaL2Z",
+              "name": "P=NIS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001217027547,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "7LkcEQz9jDGavxdJHLEt12Dt6DHaJgHKE2Bf8pyzmAmK",
+              "reserve_usd": 1419.2516,
+              "created_at": "2026-12-05T01:47:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7LkcEQz9jDGavxdJHLEt12Dt6DHaJgHKE2Bf8pyzmAmK",
+              "name": "P-ocalyps / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001363565531,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "aVQztFqLqYwSZ1c7GrueS8K2dg5Z4gfKw1ts84c3ded",
+              "reserve_usd": 1418.3517,
+              "created_at": "2026-12-05T01:41:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/aVQztFqLqYwSZ1c7GrueS8K2dg5Z4gfKw1ts84c3ded",
+              "name": "v=gina / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001033737479,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "ARJFWeguTbDdtbS2MVUkJp4RsTFFp1YRio7219LV2UrQ",
+              "reserve_usd": 1378.2824,
+              "created_at": "2026-12-05T21:10:36Z",
+              "url": "https://www.geckoterminal.com/solana/pools/ARJFWeguTbDdtbS2MVUkJp4RsTFFp1YRio7219LV2UrQ",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005788361297,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "CUM2RyWRYXyGH8LFydfJUSeLQQiPW3Hbbd6M9Git7keQ",
+              "reserve_usd": 1419.0118,
+              "created_at": "2026-12-05T01:15:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CUM2RyWRYXyGH8LFydfJUSeLQQiPW3Hbbd6M9Git7keQ",
+              "name": "s=x / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0007316728136,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "Gewt5UVdhqai5uc3NtFPkr9n5u1BkRouBAgA7aCnQu3F",
+              "reserve_usd": 1412.5154,
+              "created_at": "2026-12-05T10:45:25Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Gewt5UVdhqai5uc3NtFPkr9n5u1BkRouBAgA7aCnQu3F",
+              "name": "P=USSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0008849782213,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "EFKb6HMhf9C9uxF5u6NWee3k2k9Vt7UkMJ1HLL1qJzW7",
+              "reserve_usd": 1391.373,
+              "created_at": "2026-12-05T01:33:18Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EFKb6HMhf9C9uxF5u6NWee3k2k9Vt7UkMJ1HLL1qJzW7",
+              "name": "80085 / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001286042819,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "4yutVJNPPKwxDXPq2dgukw9h5TziCDcmSp5yVEWA2G8Z",
+              "reserve_usd": 1387.7641,
+              "created_at": "2026-12-05T01:23:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4yutVJNPPKwxDXPq2dgukw9h5TziCDcmSp5yVEWA2G8Z",
+              "name": "I=nu / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001187122637,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "4R3am8SvAhHWiqYRfunWGkRJZuT5Y3gcoUhU6TJphpQm",
+              "reserve_usd": 1410.0158,
+              "created_at": "2026-12-05T07:10:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4R3am8SvAhHWiqYRfunWGkRJZuT5Y3gcoUhU6TJphpQm",
+              "name": "TBF / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005379344755,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "BEHr18q28itS3pmfc6oXNbYFoQPk2oRTN1NSJW6gN6NR",
+              "reserve_usd": 1384.2467,
+              "created_at": "2026-12-05T01:35:42Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BEHr18q28itS3pmfc6oXNbYFoQPk2oRTN1NSJW6gN6NR",
+              "name": "S=X / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001296745869,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "Aux1xyFdf6kHJLKUHVJvxn1UpF93ySFkukKcMHThDqdz",
+              "reserve_usd": 1393.8258,
+              "created_at": "2026-12-05T01:59:58Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Aux1xyFdf6kHJLKUHVJvxn1UpF93ySFkukKcMHThDqdz",
+              "name": "sp=rm / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001262523156,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "4CERqN6mata7tMX8ELvyyJPMLJw31AhJ5TRrk9i9cF8x",
+              "reserve_usd": 1386.0176,
+              "created_at": "2026-12-05T02:27:16Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4CERqN6mata7tMX8ELvyyJPMLJw31AhJ5TRrk9i9cF8x",
+              "name": "t=sticles / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006881980798,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "2j1HtnoDqGgmBzcob6xEaMoDM4XwjeBRktvgr9xxuLNF",
+              "reserve_usd": 1350.7646,
+              "created_at": "2026-12-05T01:38:52Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2j1HtnoDqGgmBzcob6xEaMoDM4XwjeBRktvgr9xxuLNF",
+              "name": "VIAGRA / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009323954967,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "JXB7cwoY3G3vnCAMmeY6QnucZ4P7M6TvKe86pcDsXPE",
+              "reserve_usd": 1350.0501,
+              "created_at": "2026-12-05T01:29:22Z",
+              "url": "https://www.geckoterminal.com/solana/pools/JXB7cwoY3G3vnCAMmeY6QnucZ4P7M6TvKe86pcDsXPE",
+              "name": "T=TS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001275711847,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "8iakK9KjYmgHZ5b3oky8zz4mTbVGSVCHeK2bFB4GZXna",
+              "reserve_usd": 1346.1969,
+              "created_at": "2026-12-05T01:43:34Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8iakK9KjYmgHZ5b3oky8zz4mTbVGSVCHeK2bFB4GZXna",
+              "name": "P=PE / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001240311925,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "36DbK8WXyckJ5uzmVHgY22JNhSoswHPU7kDGT3fohjtf",
+              "reserve_usd": 1344.7147,
+              "created_at": "2026-12-05T01:42:06Z",
+              "url": "https://www.geckoterminal.com/solana/pools/36DbK8WXyckJ5uzmVHgY22JNhSoswHPU7kDGT3fohjtf",
+              "name": "=3 / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001183208054,
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "address": "98rxgPSEaTAHDgMfcLSf1HnF3voi8nBfh4KnDt1ic7Pe",
+              "reserve_usd": 1331.1464,
+              "created_at": "2026-12-05T01:17:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/98rxgPSEaTAHDgMfcLSf1HnF3voi8nBfh4KnDt1ic7Pe",
+              "name": "8=D / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006746967589,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "B4NTUpMJiGP4Pi5a18UbbcoGjgzFTTCDX5SZggGipsTB",
+              "reserve_usd": 1353.7889,
+              "created_at": "2026-12-05T01:59:31Z",
+              "url": "https://www.geckoterminal.com/solana/pools/B4NTUpMJiGP4Pi5a18UbbcoGjgzFTTCDX5SZggGipsTB",
+              "name": "sp=rm / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001267042189,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "4Cj7eynwkPEk7n5gLJytnGCye3K1dPWdjvKsyR9oKWs8",
+              "reserve_usd": 1357.8585,
+              "created_at": "2026-12-05T07:15:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4Cj7eynwkPEk7n5gLJytnGCye3K1dPWdjvKsyR9oKWs8",
+              "name": "D33P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005097947917,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "Dn7bNNjwtva7E5NeRXAwQ5z13KbhE4K9gyimmrtfCJjG",
+              "reserve_usd": 1314.2202,
+              "created_at": "2026-12-05T00:52:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Dn7bNNjwtva7E5NeRXAwQ5z13KbhE4K9gyimmrtfCJjG",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004601923844,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "HjEgP19GuujFsHhfzy12Xipkdx4f89X9aU2i4teWX59t",
+              "reserve_usd": 1321.325,
+              "created_at": "2026-12-05T01:37:38Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HjEgP19GuujFsHhfzy12Xipkdx4f89X9aU2i4teWX59t",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001123994641,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "4tUYpyvA4E6ZdxDwYxGmkbhmGDatc9ANEZNYCuidsQKP",
+              "reserve_usd": 1332.4225,
+              "created_at": "2026-12-05T07:20:50Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4tUYpyvA4E6ZdxDwYxGmkbhmGDatc9ANEZNYCuidsQKP",
+              "name": "P=U55Y / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004982998092,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "33PuPutsXh4Y6smeCwWhnZ94nxfG6jfocBzEdYuh2Cju",
+              "reserve_usd": 1307.6828,
+              "created_at": "2026-12-05T01:16:45Z",
+              "url": "https://www.geckoterminal.com/solana/pools/33PuPutsXh4Y6smeCwWhnZ94nxfG6jfocBzEdYuh2Cju",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0007352537427,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "4ftvZCP3DJP7yJnNti7bwdoGgFPZafyz5RKTW8SBXcSf",
+              "reserve_usd": 1304.7387,
+              "created_at": "2026-12-05T01:13:11Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4ftvZCP3DJP7yJnNti7bwdoGgFPZafyz5RKTW8SBXcSf",
+              "name": "8=D / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006791345194,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "77DwPfoXm12cWUuARaCJYZLBQvAPrKcn9Ks34a83Enno",
+              "reserve_usd": 1303.172,
+              "created_at": "2026-12-05T01:23:00Z",
+              "url": "https://www.geckoterminal.com/solana/pools/77DwPfoXm12cWUuARaCJYZLBQvAPrKcn9Ks34a83Enno",
+              "name": "PEN15 / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001161703909,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "wWjUow6cqtUrAC4fBDYVnopgLuAESir9oEe4SCzHsxy",
+              "reserve_usd": 1327.3618,
+              "created_at": "2026-12-05T02:05:39Z",
+              "url": "https://www.geckoterminal.com/solana/pools/wWjUow6cqtUrAC4fBDYVnopgLuAESir9oEe4SCzHsxy",
+              "name": "D=CK / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001200872985,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "Rv849fBCd1nJyzJCruJKY89MLpmEUFNcjYspCdX67cU",
+              "reserve_usd": 1308.4219,
+              "created_at": "2026-12-05T01:39:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Rv849fBCd1nJyzJCruJKY89MLpmEUFNcjYspCdX67cU",
+              "name": "V=AGI / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001044854325,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "bX1WaDBuWY6nH75ZPF8K2g5NydYUfRP2QGLD5kgmZ3o",
+              "reserve_usd": 1324.4255,
+              "created_at": "2026-12-05T05:38:24Z",
+              "url": "https://www.geckoterminal.com/solana/pools/bX1WaDBuWY6nH75ZPF8K2g5NydYUfRP2QGLD5kgmZ3o",
+              "name": "SAPNU / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005543544481,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "7kiUjDYggVVmPKevooZJWRrReySQb95FsGb585fUWodd",
+              "reserve_usd": 1303.7054,
+              "created_at": "2026-12-05T01:53:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7kiUjDYggVVmPKevooZJWRrReySQb95FsGb585fUWodd",
+              "name": "8=D / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001322226576,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "3pguHmeENgMAnV2bRwvihUnfFcvDn8PXzDTw3PTbaaLD",
+              "reserve_usd": 1335.8624,
+              "created_at": "2026-12-05T07:45:48Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3pguHmeENgMAnV2bRwvihUnfFcvDn8PXzDTw3PTbaaLD",
+              "name": "Balls / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005309038385,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "2ESyLP5YgAqEjL3k5Xs6J6PF9eQUT3QFWhkZjJ6HUtnt",
+              "reserve_usd": 1302.0528,
+              "created_at": "2026-12-05T01:32:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2ESyLP5YgAqEjL3k5Xs6J6PF9eQUT3QFWhkZjJ6HUtnt",
+              "name": "P=P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001242048494,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "7yt5pFVRyxpcTjXibEesBjy9etjesN6AxkhGWxPxrx9o",
+              "reserve_usd": 1300.9471,
+              "created_at": "2026-12-05T01:41:22Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7yt5pFVRyxpcTjXibEesBjy9etjesN6AxkhGWxPxrx9o",
+              "name": "N=GGA / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001154203508,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "9eHaXwkz7dRLeKpDddcgmvXDVBuEEPyMSLxmcUMcog44",
+              "reserve_usd": 1299.3665,
+              "created_at": "2026-12-05T01:46:59Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9eHaXwkz7dRLeKpDddcgmvXDVBuEEPyMSLxmcUMcog44",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001176858262,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "DiVMSERkegzvtm7y8rTveBsZFEJ6SjzPEQHgwAc2wie7",
+              "reserve_usd": 1298.2973,
+              "created_at": "2026-12-05T01:31:44Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DiVMSERkegzvtm7y8rTveBsZFEJ6SjzPEQHgwAc2wie7",
+              "name": "T=TTIES / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001264468254,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "GGsHHBiC9JZ3wNAvYWVReJ3mBjPe5GiU79Ybx5bbBaf",
+              "reserve_usd": 1261.8097,
+              "created_at": "2026-12-05T20:22:45Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GGsHHBiC9JZ3wNAvYWVReJ3mBjPe5GiU79Ybx5bbBaf",
+              "name": "Batman / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006363905092,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "2Nod9b9ZoYt7yuzExaaL4W9L13GJMDgRX74eDi1YJWoE",
+              "reserve_usd": 1305.8286,
+              "created_at": "2026-12-05T01:38:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2Nod9b9ZoYt7yuzExaaL4W9L13GJMDgRX74eDi1YJWoE",
+              "name": "V=GINA / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009676761559,
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "address": "B8VcuRWDHficXmdbwURRducc45AxwKLX9G9UPMDDvBzk",
+              "reserve_usd": 1316.8804,
+              "created_at": "2026-12-05T11:36:40Z",
+              "url": "https://www.geckoterminal.com/solana/pools/B8VcuRWDHficXmdbwURRducc45AxwKLX9G9UPMDDvBzk",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001164732893,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "F5tJtCwBh3VUkK8KiajDEfTXGHj2QDrYY1fB8UHzrn6Y",
+              "reserve_usd": 1279.6479,
+              "created_at": "2026-12-05T01:20:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/F5tJtCwBh3VUkK8KiajDEfTXGHj2QDrYY1fB8UHzrn6Y",
+              "name": "P=BQP / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001073602912,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "2rUTUuNCtnt7pErW6CDFgovyQeAzUG87GKUjZ9Dbu2RQ",
+              "reserve_usd": 1288.6978,
+              "created_at": "2026-12-05T01:29:23Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2rUTUuNCtnt7pErW6CDFgovyQeAzUG87GKUjZ9Dbu2RQ",
+              "name": "X=MAS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001232412065,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "CcRfcqACcZEy1zsFPjj5DWMZuTQkPWAVgi4iVkFf8VuZ",
+              "reserve_usd": 1275.4673,
+              "created_at": "2026-12-05T01:07:52Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CcRfcqACcZEy1zsFPjj5DWMZuTQkPWAVgi4iVkFf8VuZ",
+              "name": "P-22 / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.000643021424,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "F5z8PPnV5r4fKjEMPNWTE7T8r8KyGfRrhozeFEXdpmfU",
+              "reserve_usd": 1292.9682,
+              "created_at": "2026-12-05T02:28:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/F5z8PPnV5r4fKjEMPNWTE7T8r8KyGfRrhozeFEXdpmfU",
+              "name": "G=eny / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0007149071642,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "7UoScdEPu7MKCsAFNFHEFbtjMznkbdxaZc1GfpgvaNfX",
+              "reserve_usd": 1278.6422,
+              "created_at": "2026-12-05T01:49:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7UoScdEPu7MKCsAFNFHEFbtjMznkbdxaZc1GfpgvaNfX",
+              "name": "B=NER / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001432040158,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "8FY5bcaijCK5aYq2eaDB4SgQZiZY4u6DmSH819Fe27Xg",
+              "reserve_usd": 1267.623,
+              "created_at": "2026-12-05T01:27:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8FY5bcaijCK5aYq2eaDB4SgQZiZY4u6DmSH819Fe27Xg",
+              "name": "I=nu / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001168283154,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "k8mQeFnqASMAv2H5mh61PM9Zer8JKJouA5t9a2xDjVU",
+              "reserve_usd": 1276.6985,
+              "created_at": "2026-12-05T01:35:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/k8mQeFnqASMAv2H5mh61PM9Zer8JKJouA5t9a2xDjVU",
+              "name": "V=GINA / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001297448438,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "HQBicbFNRCqxdnYKMhjsj9TwGXRG2EuGtjYb4wXYKBXh",
+              "reserve_usd": 1298.2941,
+              "created_at": "2026-12-05T04:02:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HQBicbFNRCqxdnYKMhjsj9TwGXRG2EuGtjYb4wXYKBXh",
+              "name": "f=ag / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.000745480379,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "BEw1iS9dojSqZpNW7kaNms56pujist2DQahdtiyATWEH",
+              "reserve_usd": 1288.6532,
+              "created_at": "2026-12-05T02:05:07Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BEw1iS9dojSqZpNW7kaNms56pujist2DQahdtiyATWEH",
+              "name": "Mr. p=nis / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0011155114,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "HbakjBGsMAR8ZxsA6VZtMYL6XmbYN5iyvC4gyhw3q1mB",
+              "reserve_usd": 1263.7812,
+              "created_at": "2026-12-05T01:25:16Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HbakjBGsMAR8ZxsA6VZtMYL6XmbYN5iyvC4gyhw3q1mB",
+              "name": "Big if true / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.00104415135,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "2whvcGd5sdB9WNQTi9J4ESMNyMsDcJten3gzSXjy1Au9",
+              "reserve_usd": 1263.8299,
+              "created_at": "2026-12-05T13:56:11Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2whvcGd5sdB9WNQTi9J4ESMNyMsDcJten3gzSXjy1Au9",
+              "name": "P=55Y / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001036025499,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "4N3aTJfVFHZk1AbACc86caBKp8rJP5TTqkYiZgtQHqzg",
+              "reserve_usd": 1257.1726,
+              "created_at": "2026-12-05T01:23:07Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4N3aTJfVFHZk1AbACc86caBKp8rJP5TTqkYiZgtQHqzg",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001060656203,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "Bzd3xuJa3unuqdBpSehCKpzi7pYbPWpia4Ppvo1zfMpw",
+              "reserve_usd": 1265.78,
+              "created_at": "2026-12-05T01:31:49Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Bzd3xuJa3unuqdBpSehCKpzi7pYbPWpia4Ppvo1zfMpw",
+              "name": "80085 / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001303739387,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "56w9PkQJsBRyr4Zmn6stQywUsN5GE6qbbGW3qwx88v2E",
+              "reserve_usd": 1264.4415,
+              "created_at": "2026-12-05T01:43:11Z",
+              "url": "https://www.geckoterminal.com/solana/pools/56w9PkQJsBRyr4Zmn6stQywUsN5GE6qbbGW3qwx88v2E",
+              "name": "MP=NIS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001202216772,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "E2G3TdEYs4vaxKgXMZFPGrhCnhpTH9P82Cgmt4Dj9yfV",
+              "reserve_usd": 1280.495,
+              "created_at": "2026-12-05T01:47:32Z",
+              "url": "https://www.geckoterminal.com/solana/pools/E2G3TdEYs4vaxKgXMZFPGrhCnhpTH9P82Cgmt4Dj9yfV",
+              "name": "B=LLS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001144653718,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "5PTBWipEHZKgMCD6R3avxBVdNwYBGfPHUaykHfqwCxzk",
+              "reserve_usd": 1264.6442,
+              "created_at": "2026-12-05T01:33:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5PTBWipEHZKgMCD6R3avxBVdNwYBGfPHUaykHfqwCxzk",
+              "name": "v@gina / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001296954302,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "JBVoHbJZFHKYUrBTrConXXsEG97V5e61EjFPw1ALK174",
+              "reserve_usd": 1261.7009,
+              "created_at": "2026-12-05T01:34:39Z",
+              "url": "https://www.geckoterminal.com/solana/pools/JBVoHbJZFHKYUrBTrConXXsEG97V5e61EjFPw1ALK174",
+              "name": "T=TTIES / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001330828329,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "GAzh2we88gq5t2qKW8cm55TwdHY887MEAebXcHk4xvsQ",
+              "reserve_usd": 1271.974,
+              "created_at": "2026-12-05T02:01:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GAzh2we88gq5t2qKW8cm55TwdHY887MEAebXcHk4xvsQ",
+              "name": "BABYP=NIS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.00116832523,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "F6Sih9WqCba865PzNHbKT8KkSUueJUikHvVKm42idGa2",
+              "reserve_usd": 1243.2218,
+              "created_at": "2026-12-05T01:27:37Z",
+              "url": "https://www.geckoterminal.com/solana/pools/F6Sih9WqCba865PzNHbKT8KkSUueJUikHvVKm42idGa2",
+              "name": "T=TTIES / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.00119409883,
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "address": "CpzxwH5MGrukEFrQJDr6iYWVHStJiv4X3zFN8qB1gCYX",
+              "reserve_usd": 1265.2073,
+              "created_at": "2026-12-05T02:15:17Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CpzxwH5MGrukEFrQJDr6iYWVHStJiv4X3zFN8qB1gCYX",
+              "name": "N=GGER / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001183886676,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "At3N3YtfZritQHZ43kr9PG3jdntJowS2NmtffwPaZrFC",
+              "reserve_usd": 1259.7635,
+              "created_at": "2026-12-05T02:24:54Z",
+              "url": "https://www.geckoterminal.com/solana/pools/At3N3YtfZritQHZ43kr9PG3jdntJowS2NmtffwPaZrFC",
+              "name": "C=M / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0007567003492,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "dYNXWcvLWavo3DzkdTARtX6Gb4oCPzpdV5h47aEBZth",
+              "reserve_usd": 1237.656,
+              "created_at": "2026-12-05T01:22:06Z",
+              "url": "https://www.geckoterminal.com/solana/pools/dYNXWcvLWavo3DzkdTARtX6Gb4oCPzpdV5h47aEBZth",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001061760095,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "6dG3k1hiZMqaKbmDeHQitY6ouS3wt8TMzz9itmcAWH2G",
+              "reserve_usd": 1259.3367,
+              "created_at": "2026-12-05T02:14:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6dG3k1hiZMqaKbmDeHQitY6ouS3wt8TMzz9itmcAWH2G",
+              "name": "C=M / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001137387473,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "CCDSYaDnLYvtmqo9b3wgFAXWa4JkxwJtrwR7CoZHoDL7",
+              "reserve_usd": 1241.9901,
+              "created_at": "2026-12-05T01:43:08Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CCDSYaDnLYvtmqo9b3wgFAXWa4JkxwJtrwR7CoZHoDL7",
+              "name": "C=UM / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001180968246,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "GtPbrQDkFw8vhgCxENjeRFrizdBLatVgYjcx7wXPDb4K",
+              "reserve_usd": 1255.8638,
+              "created_at": "2026-12-05T02:15:14Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GtPbrQDkFw8vhgCxENjeRFrizdBLatVgYjcx7wXPDb4K",
+              "name": "C=M / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001189835861,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "5qW1oh2LsZyUowCcgZDrjdwsU4QhyH2rRQFwAJ2wTLtx",
+              "reserve_usd": 1231.1626,
+              "created_at": "2026-12-05T01:24:57Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5qW1oh2LsZyUowCcgZDrjdwsU4QhyH2rRQFwAJ2wTLtx",
+              "name": "p / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009722970416,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "HsjfCXtyfMDmdYfuZv7jDS3DjYwmfgzE3kbjS2D7NRaF",
+              "reserve_usd": 1254.3332,
+              "created_at": "2026-12-05T02:04:26Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HsjfCXtyfMDmdYfuZv7jDS3DjYwmfgzE3kbjS2D7NRaF",
+              "name": "D=CK / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001166517411,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "F2P1kGDpMbvKoVnicXZRN3rcDQemHyWNmh67zytb5D8",
+              "reserve_usd": 1228.2177,
+              "created_at": "2026-12-05T00:59:44Z",
+              "url": "https://www.geckoterminal.com/solana/pools/F2P1kGDpMbvKoVnicXZRN3rcDQemHyWNmh67zytb5D8",
+              "name": "Q=NT / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.000504620724,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "C2hUWUWdHD9swcTRGHGk5kpF1gNctcNj9QLwSKCKQybo",
+              "reserve_usd": 1236.3025,
+              "created_at": "2026-12-05T01:51:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/C2hUWUWdHD9swcTRGHGk5kpF1gNctcNj9QLwSKCKQybo",
+              "name": "B=OOBS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001440593635,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "4rk9NitZrEyX7zctsgMFLD625fn8Y1EuBCpwM4NMi2WQ",
+              "reserve_usd": 1253.1054,
+              "created_at": "2026-12-05T11:18:48Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4rk9NitZrEyX7zctsgMFLD625fn8Y1EuBCpwM4NMi2WQ",
+              "name": "&amp;ALLS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001117255925,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "ADDvezN9SUXtqJTkQ9vSvAgFdrrfWaKPyoePbV12Jghq",
+              "reserve_usd": 1190.0374,
+              "created_at": "2026-12-06T01:09:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/ADDvezN9SUXtqJTkQ9vSvAgFdrrfWaKPyoePbV12Jghq",
+              "name": "Priv / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005315864387,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "Agx3hFsw1JPoQPaVYM7C8m4XVC9JwAjudFf8by3Z1sRk",
+              "reserve_usd": 1220.0339,
+              "created_at": "2026-12-05T00:55:38Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Agx3hFsw1JPoQPaVYM7C8m4XVC9JwAjudFf8by3Z1sRk",
+              "name": "P=ROFIT / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004491272132,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "8rdHjCkjzhpHVdjdGq7Fx3vFaxBqnFJDDn6o46jT6fZ4",
+              "reserve_usd": 1219.546,
+              "created_at": "2026-12-05T01:25:15Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8rdHjCkjzhpHVdjdGq7Fx3vFaxBqnFJDDn6o46jT6fZ4",
+              "name": "I=nu / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009617918954,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "56E2Ym5KyN95VAYZP1KUNH7j1wAEcc47QWTagx9aVoz6",
+              "reserve_usd": 1226.6848,
+              "created_at": "2026-12-05T01:47:56Z",
+              "url": "https://www.geckoterminal.com/solana/pools/56E2Ym5KyN95VAYZP1KUNH7j1wAEcc47QWTagx9aVoz6",
+              "name": "f=ck / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001337447021,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "A2tMprwcYidhG2ZGA24gBDMMWYWMHMrwWhH6SrEQnf3B",
+              "reserve_usd": 1217.2588,
+              "created_at": "2026-12-05T01:27:29Z",
+              "url": "https://www.geckoterminal.com/solana/pools/A2tMprwcYidhG2ZGA24gBDMMWYWMHMrwWhH6SrEQnf3B",
+              "name": "CL=T / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001142903207,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "5xdnMdRqQNX6qwktjKzfp753ojzYJMm32iSzv1X7wU5b",
+              "reserve_usd": 1216.664,
+              "created_at": "2026-12-05T01:06:12Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5xdnMdRqQNX6qwktjKzfp753ojzYJMm32iSzv1X7wU5b",
+              "name": "C=UM / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005891806902,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "8TWP4Aipgin9NpJJCdcq4ZxMaDXrwbvDfbCWS87tcqpx",
+              "reserve_usd": 1221.0314,
+              "created_at": "2026-12-05T01:31:55Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8TWP4Aipgin9NpJJCdcq4ZxMaDXrwbvDfbCWS87tcqpx",
+              "name": "80085 / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001291341342,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "58dNWA7SeTy4EQmXUgRHZE7swmCoPR49TszUgp61CJ9q",
+              "reserve_usd": 1220.6528,
+              "created_at": "2026-12-05T01:36:36Z",
+              "url": "https://www.geckoterminal.com/solana/pools/58dNWA7SeTy4EQmXUgRHZE7swmCoPR49TszUgp61CJ9q",
+              "name": "P=SS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001123287899,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "4zkQq8sqSaHQkqweGJR6T5yDMVcP84UTT4jnHt22P1nG",
+              "reserve_usd": 1216.3599,
+              "created_at": "2026-12-05T01:31:40Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4zkQq8sqSaHQkqweGJR6T5yDMVcP84UTT4jnHt22P1nG",
+              "name": "N=IGGER / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001381036847,
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "address": "DFfiv6s6zPGTzSQUh6ywvRgZzio3furq2JS1V5bvTUfx",
+              "reserve_usd": 1223.7662,
+              "created_at": "2026-12-05T15:47:39Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DFfiv6s6zPGTzSQUh6ywvRgZzio3furq2JS1V5bvTUfx",
+              "name": "B====D / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0007516331504,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "9NFSFZWTnWbeDp4Ftt7hTFmh9DrMLhai7gs42LmMU8mx",
+              "reserve_usd": 1198.0225,
+              "created_at": "2026-12-05T01:01:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9NFSFZWTnWbeDp4Ftt7hTFmh9DrMLhai7gs42LmMU8mx",
+              "name": "P=ACH / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006116417205,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "4yEysL7puaxDA3xgtzywr7eLRXbiWLCzhvXWo7r2XKwY",
+              "reserve_usd": 1197.9238,
+              "created_at": "2026-12-05T01:09:09Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4yEysL7puaxDA3xgtzywr7eLRXbiWLCzhvXWo7r2XKwY",
+              "name": "800B / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006843231812,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "JE1Y1zV5CJJdK4bFi6JiSXuCxXkivED6nf8cJYjcDTYM",
+              "reserve_usd": 1203.2448,
+              "created_at": "2026-12-05T01:46:44Z",
+              "url": "https://www.geckoterminal.com/solana/pools/JE1Y1zV5CJJdK4bFi6JiSXuCxXkivED6nf8cJYjcDTYM",
+              "name": "A=NUS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001120683875,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "6t71YtcNpdDWedeNizEM9P7gS55WLanZVmHWcfpSiJ9J",
+              "reserve_usd": 1162.9583,
+              "created_at": "2026-12-06T01:26:22Z",
+              "url": "https://www.geckoterminal.com/solana/pools/6t71YtcNpdDWedeNizEM9P7gS55WLanZVmHWcfpSiJ9J",
+              "name": "S=itty / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005238768176,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "G22qJqc8B3KVJyRaikapnAjfCKBevMgMGUfn8vHUP8EC",
+              "reserve_usd": 1191.9646,
+              "created_at": "2026-12-05T01:22:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/G22qJqc8B3KVJyRaikapnAjfCKBevMgMGUfn8vHUP8EC",
+              "name": "P=NP / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.00103336261,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "Hn9U9qnqbBxCRfenWhfeiy973ZwFJ8J4Jofe5Edg6dbY",
+              "reserve_usd": 1191.0745,
+              "created_at": "2026-12-05T01:19:37Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Hn9U9qnqbBxCRfenWhfeiy973ZwFJ8J4Jofe5Edg6dbY",
+              "name": "8=D / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0008745726526,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "3ByM53jBLAKjUadeSw5E1EWaP8tDfPaGL6kBdkbHdUa5",
+              "reserve_usd": 1210.3464,
+              "created_at": "2026-12-05T04:04:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3ByM53jBLAKjUadeSw5E1EWaP8tDfPaGL6kBdkbHdUa5",
+              "name": "PP / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006614838149,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "3Cjf8HoW5NHh5fMUzJbw3VqM53DBBMZd8BJMP4LyxJPg",
+              "reserve_usd": 1197.4052,
+              "created_at": "2026-12-05T01:37:26Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3Cjf8HoW5NHh5fMUzJbw3VqM53DBBMZd8BJMP4LyxJPg",
+              "name": "Condom / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001021765235,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "CJLoaRxgJj3jLxdng3vgC4diQep5VaSoTEBF5pvhYaHq",
+              "reserve_usd": 1185.3495,
+              "created_at": "2026-12-05T00:54:36Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CJLoaRxgJj3jLxdng3vgC4diQep5VaSoTEBF5pvhYaHq",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006148764339,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "9wHSL2chFVkgRYTuSLtQKpKWL4Fa7TBvscYpdeUUVRTi",
+              "reserve_usd": 1207.5225,
+              "created_at": "2026-12-05T01:55:45Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9wHSL2chFVkgRYTuSLtQKpKWL4Fa7TBvscYpdeUUVRTi",
+              "name": "Scro=tum / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001255648675,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "EX9hitGahobgTtjwHXUPJtKidwKcRUgwETNk6stA9Sic",
+              "reserve_usd": 1154.121,
+              "created_at": "2026-12-05T22:09:58Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EX9hitGahobgTtjwHXUPJtKidwKcRUgwETNk6stA9Sic",
+              "name": "TITS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005233965497,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "AGc9NsVkcEHcrBJjmF8ftSkWq7AyooJiQAqRkdE7KAGE",
+              "reserve_usd": 1190.8651,
+              "created_at": "2026-12-05T01:32:06Z",
+              "url": "https://www.geckoterminal.com/solana/pools/AGc9NsVkcEHcrBJjmF8ftSkWq7AyooJiQAqRkdE7KAGE",
+              "name": "N=IGGER / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001287227692,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "871rXvqvPQKU5Rgci6o6Vjr96jwKUgdxAS1VoA5xMZAi",
+              "reserve_usd": 1200.0915,
+              "created_at": "2026-12-05T15:45:50Z",
+              "url": "https://www.geckoterminal.com/solana/pools/871rXvqvPQKU5Rgci6o6Vjr96jwKUgdxAS1VoA5xMZAi",
+              "name": "B===D / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0007157483821,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "2p5B7MPKvVN4oLg1FHLsRQztgybcsoRB6ka7Qu8FAaEU",
+              "reserve_usd": 1182.3176,
+              "created_at": "2026-12-05T01:52:29Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2p5B7MPKvVN4oLg1FHLsRQztgybcsoRB6ka7Qu8FAaEU",
+              "name": "N=ON-BINAR / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001296174275,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "B4PQEsf6niEvkG4c66xfDooxUCkPZ1KsPZXFgCJGoxC2",
+              "reserve_usd": 1173.3344,
+              "created_at": "2026-12-05T01:24:51Z",
+              "url": "https://www.geckoterminal.com/solana/pools/B4PQEsf6niEvkG4c66xfDooxUCkPZ1KsPZXFgCJGoxC2",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009616954034,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "8X9wdfNAUDvovMgCGPRyciFXKK9otThqVtbASmafLQHE",
+              "reserve_usd": 1172.1992,
+              "created_at": "2026-12-05T01:05:32Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8X9wdfNAUDvovMgCGPRyciFXKK9otThqVtbASmafLQHE",
+              "name": "Q=UNT / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005821436187,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "EsCTJReX1oRw3FG9QLaRHvCUdABGbzcHNj7Uym9aRoLC",
+              "reserve_usd": 1193.1369,
+              "created_at": "2026-12-05T01:02:03Z",
+              "url": "https://www.geckoterminal.com/solana/pools/EsCTJReX1oRw3FG9QLaRHvCUdABGbzcHNj7Uym9aRoLC",
+              "name": "PENIS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006850713829,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "BR8WgpmU9qucdBSPkW3jpLbBjkm5Tkkn6i98EW8uWTYa",
+              "reserve_usd": 1171.9021,
+              "created_at": "2026-12-05T01:28:57Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BR8WgpmU9qucdBSPkW3jpLbBjkm5Tkkn6i98EW8uWTYa",
+              "name": "MATH / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001217990377,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "BrA1pdqDTw7thwFD9SzsGxbp9PoktR1NzEapD1aoyba3",
+              "reserve_usd": 1188.4676,
+              "created_at": "2026-12-05T03:39:36Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BrA1pdqDTw7thwFD9SzsGxbp9PoktR1NzEapD1aoyba3",
+              "name": "F=NTANYL / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0008108474563,
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "address": "FjnjjhoGhMAdv6kzqUCc5VP53jPjB54gs4X1XG8RtxbE",
+              "reserve_usd": 1169.289,
+              "created_at": "2026-12-05T01:14:11Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FjnjjhoGhMAdv6kzqUCc5VP53jPjB54gs4X1XG8RtxbE",
+              "name": "t=itties / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006106462127,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "DHk59sqxD1NhyTvh1XJxPC1eJG9ivfauYZ1dCE5Pn5wA",
+              "reserve_usd": 1167.9916,
+              "created_at": "2026-12-05T01:14:11Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DHk59sqxD1NhyTvh1XJxPC1eJG9ivfauYZ1dCE5Pn5wA",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006124088918,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "5VRJDSfNQDXHjQZUp6uhAqzbAq8FUFDDpjQ7g2UGu4ej",
+              "reserve_usd": 1193.8593,
+              "created_at": "2026-12-05T07:01:13Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5VRJDSfNQDXHjQZUp6uhAqzbAq8FUFDDpjQ7g2UGu4ej",
+              "name": "P=U55Y / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004688555843,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "FdCtxCk3aWTUgVc2nYPNPEF6nR3bpCP2ByHLXu9Qmrgc",
+              "reserve_usd": 1164.275,
+              "created_at": "2026-12-05T01:04:26Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FdCtxCk3aWTUgVc2nYPNPEF6nR3bpCP2ByHLXu9Qmrgc",
+              "name": "TRUE / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006129731171,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "1397pw6PHZGCFuWqdrG3p5eCg64t8hkYps5qqHFnJLGP",
+              "reserve_usd": 1180.3113,
+              "created_at": "2026-12-05T02:26:09Z",
+              "url": "https://www.geckoterminal.com/solana/pools/1397pw6PHZGCFuWqdrG3p5eCg64t8hkYps5qqHFnJLGP",
+              "name": "SP=RM / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006637291202,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "DLSnTp74hw5anmS3mP4k4QLTz2dPhDJbFyu2LfynXDJw",
+              "reserve_usd": 1161.5228,
+              "created_at": "2026-12-05T00:53:34Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DLSnTp74hw5anmS3mP4k4QLTz2dPhDJbFyu2LfynXDJw",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004246098568,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "E1asem1Z8GdqyffeMn3ftim5SbPm6R5t5NQSpZ9sNHuU",
+              "reserve_usd": 1167.1656,
+              "created_at": "2026-12-05T01:28:36Z",
+              "url": "https://www.geckoterminal.com/solana/pools/E1asem1Z8GdqyffeMn3ftim5SbPm6R5t5NQSpZ9sNHuU",
+              "name": "8==D / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001175988477,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "Azb2StTDX34DWRnqt7MzDh7wNeBP9gfxoJMyfr6WDEko",
+              "reserve_usd": 1166.6222,
+              "created_at": "2026-12-05T01:32:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Azb2StTDX34DWRnqt7MzDh7wNeBP9gfxoJMyfr6WDEko",
+              "name": "N=gger / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001216205874,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "DP8mnrCtXNLya3hQiDNDNnk99xoaB1i4DjByw6JqtZvc",
+              "reserve_usd": 1132.3787,
+              "created_at": "2026-12-06T03:20:06Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DP8mnrCtXNLya3hQiDNDNnk99xoaB1i4DjByw6JqtZvc",
+              "name": "SLOP / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0005116558841,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "5iEWhbn2cJYBnYqknvU3ZbMwT8t5bP1c2CL9E7Re9epj",
+              "reserve_usd": 1164.2101,
+              "created_at": "2026-12-05T01:44:35Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5iEWhbn2cJYBnYqknvU3ZbMwT8t5bP1c2CL9E7Re9epj",
+              "name": "p=pe / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001162991431,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "FPAUVeawi1xxPZpRN9Q34gWmM4fTd9xy31vpk8SkE1CX",
+              "reserve_usd": 1181.8268,
+              "created_at": "2026-12-05T07:01:01Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FPAUVeawi1xxPZpRN9Q34gWmM4fTd9xy31vpk8SkE1CX",
+              "name": "P=U55Y / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004923600957,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "4eH5UJuvhMNKsRGjPwC7vs9AcJNMVEWDagii22TdeK98",
+              "reserve_usd": 1171.5032,
+              "created_at": "2026-12-05T02:44:26Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4eH5UJuvhMNKsRGjPwC7vs9AcJNMVEWDagii22TdeK98",
+              "name": "V@GINA / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0007265724951,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "2Xithx5npUMXCPqRWN3yUdFg41tDPEhcBkdctsfxteUV",
+              "reserve_usd": 1174.6142,
+              "created_at": "2026-12-05T02:15:18Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2Xithx5npUMXCPqRWN3yUdFg41tDPEhcBkdctsfxteUV",
+              "name": "N=GGER / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001066410457,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "GfugZBDERMbqPEmEmyjztSS3cmohxqVp8gCkQET4pNT4",
+              "reserve_usd": 1174.3794,
+              "created_at": "2026-12-05T02:10:42Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GfugZBDERMbqPEmEmyjztSS3cmohxqVp8gCkQET4pNT4",
+              "name": "C=UM / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001176984096,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "BxYjv2RG5wmJDuzAF4mJBUGHuFZNX5oQjauehEyTMZLe",
+              "reserve_usd": 1149.7199,
+              "created_at": "2026-12-05T00:54:02Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BxYjv2RG5wmJDuzAF4mJBUGHuFZNX5oQjauehEyTMZLe",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0003888593187,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "9moqe23j1KvkMZeSgxrXKvkVqGy3KPteLDHFBWjLTpjm",
+              "reserve_usd": 1147.4992,
+              "created_at": "2026-12-05T01:13:44Z",
+              "url": "https://www.geckoterminal.com/solana/pools/9moqe23j1KvkMZeSgxrXKvkVqGy3KPteLDHFBWjLTpjm",
+              "name": "H=IR / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006336632482,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "BTsYfrcgjLbFGh1Sk4YTcgd6AxmnNRDmkgWjtVAVtDfo",
+              "reserve_usd": 1155.4472,
+              "created_at": "2026-12-05T01:29:01Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BTsYfrcgjLbFGh1Sk4YTcgd6AxmnNRDmkgWjtVAVtDfo",
+              "name": "T=TTIES / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001263785732,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "3EBi9JtLneKZztxV54RV4SiDAb13fyaMDrKtYgEmG8Y8",
+              "reserve_usd": 1164.6426,
+              "created_at": "2026-12-05T02:04:26Z",
+              "url": "https://www.geckoterminal.com/solana/pools/3EBi9JtLneKZztxV54RV4SiDAb13fyaMDrKtYgEmG8Y8",
+              "name": "MP=NIS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001114645459,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "HtvLkRXhqTVL2bGdFyb3ZsamMLV9Bqf1ahM1ruBc2XAt",
+              "reserve_usd": 1141.1482,
+              "created_at": "2026-12-05T00:54:29Z",
+              "url": "https://www.geckoterminal.com/solana/pools/HtvLkRXhqTVL2bGdFyb3ZsamMLV9Bqf1ahM1ruBc2XAt",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0003953203166,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "5J2FpDTUcPfEBoMkBnt6a8WyMu4qBoxLe5PRy5n1CDGe",
+              "reserve_usd": 1162.1828,
+              "created_at": "2026-12-05T01:59:32Z",
+              "url": "https://www.geckoterminal.com/solana/pools/5J2FpDTUcPfEBoMkBnt6a8WyMu4qBoxLe5PRy5n1CDGe",
+              "name": "A=HOLE / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001115183033,
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "address": "559wR8G1UAKSb3Cb6WybqvocMhHcetT4pgmgetrp7MaC",
+              "reserve_usd": 1139.2992,
+              "created_at": "2026-12-05T00:51:49Z",
+              "url": "https://www.geckoterminal.com/solana/pools/559wR8G1UAKSb3Cb6WybqvocMhHcetT4pgmgetrp7MaC",
+              "name": "P=SSY / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0003276398454,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "2e2cky7QF4CDePwXd5vYYMHrq3yCZc1FuBE94vgiJGdh",
+              "reserve_usd": 1154.294,
+              "created_at": "2026-12-05T03:12:04Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2e2cky7QF4CDePwXd5vYYMHrq3yCZc1FuBE94vgiJGdh",
+              "name": "WE=RAPED / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006886684081,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "GdzhhoWttWT15bdZZm1dh9wR6tmgcvfNxJAKpA9WUWUi",
+              "reserve_usd": 1152.2931,
+              "created_at": "2026-12-05T03:02:54Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GdzhhoWttWT15bdZZm1dh9wR6tmgcvfNxJAKpA9WUWUi",
+              "name": "BONERCOIN / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006158132282,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "BW1UMghvVZf2tofyY9GG56KHNKVVRLbcEyccbpNCgGgX",
+              "reserve_usd": 1143.9853,
+              "created_at": "2026-12-05T01:31:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/BW1UMghvVZf2tofyY9GG56KHNKVVRLbcEyccbpNCgGgX",
+              "name": "B=LLS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001289770276,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "iSEqQLkesAoGZU9owGLEYeYqTazQq7NjLpVbfc19qHo",
+              "reserve_usd": 1161.299,
+              "created_at": "2026-12-05T07:00:50Z",
+              "url": "https://www.geckoterminal.com/solana/pools/iSEqQLkesAoGZU9owGLEYeYqTazQq7NjLpVbfc19qHo",
+              "name": "P=U55Y / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004595694581,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "GS4iQRGNeYNULY8w6yNRQJcdU4oATJRtV8a6pvd3Yv16",
+              "reserve_usd": 1140.9128,
+              "created_at": "2026-12-05T01:52:41Z",
+              "url": "https://www.geckoterminal.com/solana/pools/GS4iQRGNeYNULY8w6yNRQJcdU4oATJRtV8a6pvd3Yv16",
+              "name": "F=ART / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001260631588,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "A4mKqv3AVb9K4f4JjHQoWpSA4PR4G3A3BWmJB4DV8CEP",
+              "reserve_usd": 1151.051,
+              "created_at": "2026-12-05T04:28:59Z",
+              "url": "https://www.geckoterminal.com/solana/pools/A4mKqv3AVb9K4f4JjHQoWpSA4PR4G3A3BWmJB4DV8CEP",
+              "name": "MCD / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006452603823,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "8ptGH6LTc5KVsivH2AScEAhRWTCHFADqgNSgYU8VBfrD",
+              "reserve_usd": 1137.1356,
+              "created_at": "2026-12-05T01:52:30Z",
+              "url": "https://www.geckoterminal.com/solana/pools/8ptGH6LTc5KVsivH2AScEAhRWTCHFADqgNSgYU8VBfrD",
+              "name": "8=D / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.00126651166,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "LEpMuiybP2Mfg2CDoFaoBVoj9vcKQAZFiqFpkp1vNV7",
+              "reserve_usd": 1128.5536,
+              "created_at": "2026-12-05T01:22:54Z",
+              "url": "https://www.geckoterminal.com/solana/pools/LEpMuiybP2Mfg2CDoFaoBVoj9vcKQAZFiqFpkp1vNV7",
+              "name": "P / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009630095951,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "4hoV9BsvBaxgvSvryDY1sWqYNocNTfsrZvXcKwoUuW9f",
+              "reserve_usd": 1145.9858,
+              "created_at": "2026-12-05T02:31:08Z",
+              "url": "https://www.geckoterminal.com/solana/pools/4hoV9BsvBaxgvSvryDY1sWqYNocNTfsrZvXcKwoUuW9f",
+              "name": "SP=RM / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006833970358,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "Fv9NDLZSUoEhw9wv8TwJDjdBQS6zJpdtu6fzfdEmhWSt",
+              "reserve_usd": 1153.6848,
+              "created_at": "2026-12-05T06:55:11Z",
+              "url": "https://www.geckoterminal.com/solana/pools/Fv9NDLZSUoEhw9wv8TwJDjdBQS6zJpdtu6fzfdEmhWSt",
+              "name": "&amp;ALLS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004012642455,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "DGwZo447f7TaJkZLseaAZsf5Lj9HZBGNxMnVCSMmMJqZ",
+              "reserve_usd": 1134.1393,
+              "created_at": "2026-12-05T01:41:27Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DGwZo447f7TaJkZLseaAZsf5Lj9HZBGNxMnVCSMmMJqZ",
+              "name": "C=UM / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001012908989,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "7S5wuHorUfv2GtMjvSYkt7JRsKcDjaTkDMR8KyEc2c58",
+              "reserve_usd": 1148.2397,
+              "created_at": "2026-12-05T02:28:14Z",
+              "url": "https://www.geckoterminal.com/solana/pools/7S5wuHorUfv2GtMjvSYkt7JRsKcDjaTkDMR8KyEc2c58",
+              "name": "B=LLS / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006623256162,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "FrgEWYNk2pHvazzcCVTkvyY7d2aSi5ZanUg1svUWnXwo",
+              "reserve_usd": 1098.7169,
+              "created_at": "2026-12-05T00:57:16Z",
+              "url": "https://www.geckoterminal.com/solana/pools/FrgEWYNk2pHvazzcCVTkvyY7d2aSi5ZanUg1svUWnXwo",
+              "name": "GodFthr / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004771798591,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "2Ua5fLKhqXWtcTdY1WnDb9oVxE9XTB2y5d5gNQbUyXcG",
+              "reserve_usd": 1141.2938,
+              "created_at": "2026-12-05T01:53:18Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2Ua5fLKhqXWtcTdY1WnDb9oVxE9XTB2y5d5gNQbUyXcG",
+              "name": "MICRO / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001229245277,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "96UmytGZ7iYBvbwsLj64FomuodtAotXoZUq5c49vr84B",
+              "reserve_usd": 1118.3669,
+              "created_at": "2026-12-05T01:04:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/96UmytGZ7iYBvbwsLj64FomuodtAotXoZUq5c49vr84B",
+              "name": "penisguy / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0006031964023,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "2E97nGGf9kPBYBKHs11TzjcShcwj7TeHQQZcZnKYHLxj",
+              "reserve_usd": 1135.8603,
+              "created_at": "2026-12-05T02:09:19Z",
+              "url": "https://www.geckoterminal.com/solana/pools/2E97nGGf9kPBYBKHs11TzjcShcwj7TeHQQZcZnKYHLxj",
+              "name": "P=Epe / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001167422271,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "DZnSMKTjf9c2ywVywparCXD8W4wNdGkxiFu1DMSoaACC",
+              "reserve_usd": 1133.4395,
+              "created_at": "2026-12-05T02:12:11Z",
+              "url": "https://www.geckoterminal.com/solana/pools/DZnSMKTjf9c2ywVywparCXD8W4wNdGkxiFu1DMSoaACC",
+              "name": "C=ONDOM / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.001030209077,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "CED8uCHw4QuRjdvsyP9x23G7SDhnNrocoTocVkT8viNN",
+              "reserve_usd": 1106.0488,
+              "created_at": "2026-12-05T00:53:37Z",
+              "url": "https://www.geckoterminal.com/solana/pools/CED8uCHw4QuRjdvsyP9x23G7SDhnNrocoTocVkT8viNN",
+              "name": "b=alls / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0004057249924,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            },
+            {
+              "address": "H1nTsJkwcULuaEykYPNA24QMagU4ijgWHLo1qgoPpLMq",
+              "reserve_usd": 1102.1071,
+              "created_at": "2026-12-05T01:23:14Z",
+              "url": "https://www.geckoterminal.com/solana/pools/H1nTsJkwcULuaEykYPNA24QMagU4ijgWHLo1qgoPpLMq",
+              "name": "d=ick / P=NIS",
+              "volume_24h_usd": 0,
+              "price_usd": 0.0009684406962,
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            }
+          ],
+          "pool_list_complete": false,
+          "pool_list_pages": 10,
+          "lookalike_of": [],
+          "evidence": [
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/info",
+              "fetched_at": "2026-12-10T04:36:33.556Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=1",
+              "fetched_at": "2026-12-10T04:36:34.058Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=2",
+              "fetched_at": "2026-12-10T04:36:34.390Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=3",
+              "fetched_at": "2026-12-10T04:36:34.784Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=4",
+              "fetched_at": "2026-12-10T04:36:35.194Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=5",
+              "fetched_at": "2026-12-10T04:36:35.604Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=6",
+              "fetched_at": "2026-12-10T04:36:36.000Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=7",
+              "fetched_at": "2026-12-10T04:36:36.414Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=8",
+              "fetched_at": "2026-12-10T04:36:36.855Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=9",
+              "fetched_at": "2026-12-10T04:36:37.227Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=10",
+              "fetched_at": "2026-12-10T04:36:37.688Z"
+            }
+          ],
+          "source_urls": [
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/info",
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/pools?page=1"
+          ]
+        }
+      },
+      {
+        "tool": "price_at",
+        "input": {
+          "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+          "time": "2026-12-09T18:41:19Z"
+        },
+        "result": {
+          "closes": [
+            {
+              "price_usd": 0.00009187120588502737,
+              "candle_time": 1796845260,
+              "closed_at": 1796845320,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009079802585111914,
+              "candle_time": 1796845200,
+              "closed_at": 1796845260,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009109549599372848,
+              "candle_time": 1796845140,
+              "closed_at": 1796845200,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008938969384744625,
+              "candle_time": 1796845080,
+              "closed_at": 1796845140,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008937627365627141,
+              "candle_time": 1796845020,
+              "closed_at": 1796845080,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008820607743015539,
+              "candle_time": 1796844960,
+              "closed_at": 1796845020,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008900288014618978,
+              "candle_time": 1796844900,
+              "closed_at": 1796844960,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008790287527856866,
+              "candle_time": 1796844840,
+              "closed_at": 1796844900,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008957175619989526,
+              "candle_time": 1796844780,
+              "closed_at": 1796844840,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008983572703485109,
+              "candle_time": 1796844720,
+              "closed_at": 1796844780,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008975629184358031,
+              "candle_time": 1796844660,
+              "closed_at": 1796844720,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.000090117434689586,
+              "candle_time": 1796844600,
+              "closed_at": 1796844660,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009033311454717885,
+              "candle_time": 1796844540,
+              "closed_at": 1796844600,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009046959056561958,
+              "candle_time": 1796844480,
+              "closed_at": 1796844540,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008599563404169884,
+              "candle_time": 1796844420,
+              "closed_at": 1796844480,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008680642812141062,
+              "candle_time": 1796844360,
+              "closed_at": 1796844420,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000855988144221111,
+              "candle_time": 1796844300,
+              "closed_at": 1796844360,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008394617430354916,
+              "candle_time": 1796844240,
+              "closed_at": 1796844300,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000832980207498975,
+              "candle_time": 1796844180,
+              "closed_at": 1796844240,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000811643914563477,
+              "candle_time": 1796844120,
+              "closed_at": 1796844180,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008135803560576254,
+              "candle_time": 1796844060,
+              "closed_at": 1796844120,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008376695253898379,
+              "candle_time": 1796844000,
+              "closed_at": 1796844060,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008277352825301902,
+              "candle_time": 1796843940,
+              "closed_at": 1796844000,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000822748629936499,
+              "candle_time": 1796843880,
+              "closed_at": 1796843940,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008662639659792791,
+              "candle_time": 1796843820,
+              "closed_at": 1796843880,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008754719642817895,
+              "candle_time": 1796843760,
+              "closed_at": 1796843820,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008835189258178298,
+              "candle_time": 1796843700,
+              "closed_at": 1796843760,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000902294139454141,
+              "candle_time": 1796843580,
+              "closed_at": 1796843640,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008853005651815509,
+              "candle_time": 1796843520,
+              "closed_at": 1796843580,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000885926490908701,
+              "candle_time": 1796843460,
+              "closed_at": 1796843520,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00008819655942471216,
+              "candle_time": 1796843400,
+              "closed_at": 1796843460,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009188621597086411,
+              "candle_time": 1796843340,
+              "closed_at": 1796843400,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000929483758845763,
+              "candle_time": 1796843280,
+              "closed_at": 1796843340,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000914025938445623,
+              "candle_time": 1796843220,
+              "closed_at": 1796843280,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010780941840631419,
+              "candle_time": 1796843160,
+              "closed_at": 1796843220,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010927818718610596,
+              "candle_time": 1796843100,
+              "closed_at": 1796843160,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010992923965654515,
+              "candle_time": 1796843040,
+              "closed_at": 1796843100,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010885340199042429,
+              "candle_time": 1796842980,
+              "closed_at": 1796843040,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010092379545998206,
+              "candle_time": 1796842860,
+              "closed_at": 1796842920,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010100224221178426,
+              "candle_time": 1796842800,
+              "closed_at": 1796842860,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010092590060370626,
+              "candle_time": 1796842740,
+              "closed_at": 1796842800,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010159772909292926,
+              "candle_time": 1796842680,
+              "closed_at": 1796842740,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010139477982061359,
+              "candle_time": 1796842620,
+              "closed_at": 1796842680,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009512300319645793,
+              "candle_time": 1796842560,
+              "closed_at": 1796842620,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009598925575749562,
+              "candle_time": 1796842500,
+              "closed_at": 1796842560,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009441855676091834,
+              "candle_time": 1796842440,
+              "closed_at": 1796842500,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009481692339794403,
+              "candle_time": 1796842380,
+              "closed_at": 1796842440,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009620722269008642,
+              "candle_time": 1796842320,
+              "closed_at": 1796842380,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009527520108066316,
+              "candle_time": 1796842260,
+              "closed_at": 1796842320,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000964817184410346,
+              "candle_time": 1796842200,
+              "closed_at": 1796842260,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009619535047142531,
+              "candle_time": 1796842080,
+              "closed_at": 1796842140,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009320028870143516,
+              "candle_time": 1796842020,
+              "closed_at": 1796842080,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009274419691052587,
+              "candle_time": 1796841960,
+              "closed_at": 1796842020,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009261605771591192,
+              "candle_time": 1796841900,
+              "closed_at": 1796841960,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009166161887827902,
+              "candle_time": 1796841840,
+              "closed_at": 1796841900,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009135695279507326,
+              "candle_time": 1796841780,
+              "closed_at": 1796841840,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009160931114589512,
+              "candle_time": 1796841720,
+              "closed_at": 1796841780,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009184922092389083,
+              "candle_time": 1796841660,
+              "closed_at": 1796841720,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009361606333905749,
+              "candle_time": 1796841600,
+              "closed_at": 1796841660,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009346423538218682,
+              "candle_time": 1796841540,
+              "closed_at": 1796841600,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009412951618479698,
+              "candle_time": 1796841480,
+              "closed_at": 1796841540,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009620520392316913,
+              "candle_time": 1796841420,
+              "closed_at": 1796841480,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000965565611493257,
+              "candle_time": 1796841360,
+              "closed_at": 1796841420,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009688259755548808,
+              "candle_time": 1796841300,
+              "closed_at": 1796841360,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009836776337188804,
+              "candle_time": 1796841240,
+              "closed_at": 1796841300,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009719912002395538,
+              "candle_time": 1796841120,
+              "closed_at": 1796841180,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000969387132748723,
+              "candle_time": 1796841060,
+              "closed_at": 1796841120,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00009601528660683342,
+              "candle_time": 1796841000,
+              "closed_at": 1796841060,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.000097294969890757,
+              "candle_time": 1796840940,
+              "closed_at": 1796841000,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000960168657729386,
+              "candle_time": 1796840880,
+              "closed_at": 1796840940,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010381214902816641,
+              "candle_time": 1796840820,
+              "closed_at": 1796840880,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010266915832882472,
+              "candle_time": 1796840760,
+              "closed_at": 1796840820,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010356782869289533,
+              "candle_time": 1796840700,
+              "closed_at": 1796840760,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010656522641531772,
+              "candle_time": 1796840640,
+              "closed_at": 1796840700,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010452398848283594,
+              "candle_time": 1796840580,
+              "closed_at": 1796840640,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010714857639756879,
+              "candle_time": 1796840460,
+              "closed_at": 1796840520,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010738321928092888,
+              "candle_time": 1796840400,
+              "closed_at": 1796840460,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010779670217655239,
+              "candle_time": 1796840340,
+              "closed_at": 1796840400,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010750714411342387,
+              "candle_time": 1796840280,
+              "closed_at": 1796840340,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010485744905269888,
+              "candle_time": 1796840220,
+              "closed_at": 1796840280,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010487184625306,
+              "candle_time": 1796840160,
+              "closed_at": 1796840220,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010546545399298698,
+              "candle_time": 1796840100,
+              "closed_at": 1796840160,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010719219767305312,
+              "candle_time": 1796840040,
+              "closed_at": 1796840100,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010672005297769005,
+              "candle_time": 1796839980,
+              "closed_at": 1796840040,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010532485503579134,
+              "candle_time": 1796839920,
+              "closed_at": 1796839980,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010383924739707901,
+              "candle_time": 1796839860,
+              "closed_at": 1796839920,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010499345636830276,
+              "candle_time": 1796839800,
+              "closed_at": 1796839860,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0001054475868333666,
+              "candle_time": 1796839740,
+              "closed_at": 1796839800,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010449270770328888,
+              "candle_time": 1796839680,
+              "closed_at": 1796839740,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00011622618592367405,
+              "candle_time": 1796839620,
+              "closed_at": 1796839680,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00011633541817441689,
+              "candle_time": 1796839560,
+              "closed_at": 1796839620,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00011637703474980198,
+              "candle_time": 1796839500,
+              "closed_at": 1796839560,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00011729459169901736,
+              "candle_time": 1796839440,
+              "closed_at": 1796839500,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00011791353919317442,
+              "candle_time": 1796839380,
+              "closed_at": 1796839440,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00011968163434626579,
+              "candle_time": 1796839320,
+              "closed_at": 1796839380,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00012029613817957533,
+              "candle_time": 1796839260,
+              "closed_at": 1796839320,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00011531474849125934,
+              "candle_time": 1796839200,
+              "closed_at": 1796839260,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010897044414333876,
+              "candle_time": 1796839140,
+              "closed_at": 1796839200,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00011075833537787475,
+              "candle_time": 1796839080,
+              "closed_at": 1796839140,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00011013664061750307,
+              "candle_time": 1796839020,
+              "closed_at": 1796839080,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010414392765803997,
+              "candle_time": 1796838960,
+              "closed_at": 1796839020,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010364119525033232,
+              "candle_time": 1796838900,
+              "closed_at": 1796838960,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00010376194379419267,
+              "candle_time": 1796838840,
+              "closed_at": 1796838900,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00011055138878829589,
+              "candle_time": 1796838780,
+              "closed_at": 1796838840,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00013322059216788854,
+              "candle_time": 1796838720,
+              "closed_at": 1796838780,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00013288985755655799,
+              "candle_time": 1796838660,
+              "closed_at": 1796838720,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00013242337870541723,
+              "candle_time": 1796838600,
+              "closed_at": 1796838660,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00013108331141818108,
+              "candle_time": 1796838540,
+              "closed_at": 1796838600,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0001293999426891776,
+              "candle_time": 1796838480,
+              "closed_at": 1796838540,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00013113699972851564,
+              "candle_time": 1796838420,
+              "closed_at": 1796838480,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00012858035031456175,
+              "candle_time": 1796838360,
+              "closed_at": 1796838420,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00012991326174856447,
+              "candle_time": 1796838300,
+              "closed_at": 1796838360,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00012847566946891373,
+              "candle_time": 1796838240,
+              "closed_at": 1796838300,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00012754167367364105,
+              "candle_time": 1796838180,
+              "closed_at": 1796838240,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00012255714898051073,
+              "candle_time": 1796838120,
+              "closed_at": 1796838180,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0001227795084941103,
+              "candle_time": 1796838060,
+              "closed_at": 1796838120,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00012337116207068792,
+              "candle_time": 1796838000,
+              "closed_at": 1796838060,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0001183211989828747,
+              "candle_time": 1796837940,
+              "closed_at": 1796838000,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00012044312267855725,
+              "candle_time": 1796837880,
+              "closed_at": 1796837940,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.00012067018432440449,
+              "candle_time": 1796837820,
+              "closed_at": 1796837880,
+              "interval": "minute"
+            },
+            {
+              "price_usd": 0.0000730748202949465,
+              "candle_time": 1796860800,
+              "closed_at": 1796864400,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00007143165968226892,
+              "candle_time": 1796857200,
+              "closed_at": 1796860800,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.0000761757530213064,
+              "candle_time": 1796853600,
+              "closed_at": 1796857200,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.0000732254880516307,
+              "candle_time": 1796850000,
+              "closed_at": 1796853600,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00007093120910287572,
+              "candle_time": 1796846400,
+              "closed_at": 1796850000,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.0000954361275511561,
+              "candle_time": 1796842800,
+              "closed_at": 1796846400,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00010092590060370626,
+              "candle_time": 1796839200,
+              "closed_at": 1796842800,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00010897044414333876,
+              "candle_time": 1796835600,
+              "closed_at": 1796839200,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.0001542224649516381,
+              "candle_time": 1796832000,
+              "closed_at": 1796835600,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00011009256399887537,
+              "candle_time": 1796828400,
+              "closed_at": 1796832000,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00013880919912267437,
+              "candle_time": 1796824800,
+              "closed_at": 1796828400,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00026190446364591266,
+              "candle_time": 1796821200,
+              "closed_at": 1796824800,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000043462162713582495,
+              "candle_time": 1796817600,
+              "closed_at": 1796821200,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000042221228892416984,
+              "candle_time": 1796814000,
+              "closed_at": 1796817600,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000040597324170443606,
+              "candle_time": 1796810400,
+              "closed_at": 1796814000,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004220578174988619,
+              "candle_time": 1796806800,
+              "closed_at": 1796810400,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00003801449704991008,
+              "candle_time": 1796803200,
+              "closed_at": 1796806800,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00003712371257643235,
+              "candle_time": 1796799600,
+              "closed_at": 1796803200,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004162576582346134,
+              "candle_time": 1796796000,
+              "closed_at": 1796799600,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004305281817586534,
+              "candle_time": 1796792400,
+              "closed_at": 1796796000,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.0000410709526972308,
+              "candle_time": 1796788800,
+              "closed_at": 1796792400,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00003696078312397409,
+              "candle_time": 1796785200,
+              "closed_at": 1796788800,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000038760227098220906,
+              "candle_time": 1796781600,
+              "closed_at": 1796785200,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000037655327190938423,
+              "candle_time": 1796778000,
+              "closed_at": 1796781600,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000043404220067394015,
+              "candle_time": 1796774400,
+              "closed_at": 1796778000,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004317392574750441,
+              "candle_time": 1796770800,
+              "closed_at": 1796774400,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00003948529422293504,
+              "candle_time": 1796767200,
+              "closed_at": 1796770800,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00003676712958865706,
+              "candle_time": 1796763600,
+              "closed_at": 1796767200,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000040801729794948504,
+              "candle_time": 1796760000,
+              "closed_at": 1796763600,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00003923380344708603,
+              "candle_time": 1796756400,
+              "closed_at": 1796760000,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004009125747302931,
+              "candle_time": 1796752800,
+              "closed_at": 1796756400,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00003835382190660255,
+              "candle_time": 1796749200,
+              "closed_at": 1796752800,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004277198038339562,
+              "candle_time": 1796745600,
+              "closed_at": 1796749200,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000040750185030522074,
+              "candle_time": 1796742000,
+              "closed_at": 1796745600,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004217815766714442,
+              "candle_time": 1796738400,
+              "closed_at": 1796742000,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.0000440575729434948,
+              "candle_time": 1796734800,
+              "closed_at": 1796738400,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004755373146457883,
+              "candle_time": 1796731200,
+              "closed_at": 1796734800,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004053782315359462,
+              "candle_time": 1796727600,
+              "closed_at": 1796731200,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000040276355548987406,
+              "candle_time": 1796724000,
+              "closed_at": 1796727600,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004015386713923718,
+              "candle_time": 1796720400,
+              "closed_at": 1796724000,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004311649280110442,
+              "candle_time": 1796716800,
+              "closed_at": 1796720400,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000040804972365551905,
+              "candle_time": 1796713200,
+              "closed_at": 1796716800,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004433625106013312,
+              "candle_time": 1796709600,
+              "closed_at": 1796713200,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004534181089311722,
+              "candle_time": 1796706000,
+              "closed_at": 1796709600,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00005253349822714956,
+              "candle_time": 1796702400,
+              "closed_at": 1796706000,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00004890808735693001,
+              "candle_time": 1796698800,
+              "closed_at": 1796702400,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.00005308267350325055,
+              "candle_time": 1796695200,
+              "closed_at": 1796698800,
+              "interval": "hour"
+            },
+            {
+              "price_usd": 0.000048780181463342146,
+              "candle_time": 1796691600,
+              "closed_at": 1796695200,
+              "interval": "hour"
+            }
+          ],
+          "low": 0.00009184922092389083,
+          "high": 0.00009361606333905749,
+          "mid_usd": 0.00009273264213147415,
+          "interval": "minute",
+          "candle_time": "2026-12-09T18:41:00.000Z",
+          "candle_times": [
+            1796845260,
+            1796845200,
+            1796845140,
+            1796845080,
+            1796845020,
+            1796844960,
+            1796844900,
+            1796844840,
+            1796844780,
+            1796844720,
+            1796844660,
+            1796844600,
+            1796844540,
+            1796844480,
+            1796844420,
+            1796844360,
+            1796844300,
+            1796844240,
+            1796844180,
+            1796844120,
+            1796844060,
+            1796844000,
+            1796843940,
+            1796843880,
+            1796843820,
+            1796843760,
+            1796843700,
+            1796843580,
+            1796843520,
+            1796843460,
+            1796843400,
+            1796843340,
+            1796843280,
+            1796843220,
+            1796843160,
+            1796843100,
+            1796843040,
+            1796842980,
+            1796842860,
+            1796842800,
+            1796842740,
+            1796842680,
+            1796842620,
+            1796842560,
+            1796842500,
+            1796842440,
+            1796842380,
+            1796842320,
+            1796842260,
+            1796842200,
+            1796842080,
+            1796842020,
+            1796841960,
+            1796841900,
+            1796841840,
+            1796841780,
+            1796841720,
+            1796841660,
+            1796841600,
+            1796841540,
+            1796841480,
+            1796841420,
+            1796841360,
+            1796841300,
+            1796841240,
+            1796841120,
+            1796841060,
+            1796841000,
+            1796840940,
+            1796840880,
+            1796840820,
+            1796840760,
+            1796840700,
+            1796840640,
+            1796840580,
+            1796840460,
+            1796840400,
+            1796840340,
+            1796840280,
+            1796840220,
+            1796840160,
+            1796840100,
+            1796840040,
+            1796839980,
+            1796839920,
+            1796839860,
+            1796839800,
+            1796839740,
+            1796839680,
+            1796839620,
+            1796839560,
+            1796839500,
+            1796839440,
+            1796839380,
+            1796839320,
+            1796839260,
+            1796839200,
+            1796839140,
+            1796839080,
+            1796839020,
+            1796838960,
+            1796838900,
+            1796838840,
+            1796838780,
+            1796838720,
+            1796838660,
+            1796838600,
+            1796838540,
+            1796838480,
+            1796838420,
+            1796838360,
+            1796838300,
+            1796838240,
+            1796838180,
+            1796838120,
+            1796838060,
+            1796838000,
+            1796837940,
+            1796837880,
+            1796837820,
+            1796860800,
+            1796857200,
+            1796853600,
+            1796850000,
+            1796846400,
+            1796842800,
+            1796839200,
+            1796835600,
+            1796832000,
+            1796828400,
+            1796824800,
+            1796821200,
+            1796817600,
+            1796814000,
+            1796810400,
+            1796806800,
+            1796803200,
+            1796799600,
+            1796796000,
+            1796792400,
+            1796788800,
+            1796785200,
+            1796781600,
+            1796778000,
+            1796774400,
+            1796770800,
+            1796767200,
+            1796763600,
+            1796760000,
+            1796756400,
+            1796752800,
+            1796749200,
+            1796745600,
+            1796742000,
+            1796738400,
+            1796734800,
+            1796731200,
+            1796727600,
+            1796724000,
+            1796720400,
+            1796716800,
+            1796713200,
+            1796709600,
+            1796706000,
+            1796702400,
+            1796698800,
+            1796695200,
+            1796691600
+          ],
+          "stale": false,
+          "latest_observed_candle": 1796860800,
+          "evidence": [
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/minute?before_timestamp=1796845279&currency=usd&include_inactive_source=true&limit=120",
+              "fetched_at": "2026-12-10T04:37:08.404Z"
+            },
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/hour?before_timestamp=1796863280&currency=usd&include_inactive_source=true&limit=48",
+              "fetched_at": "2026-12-10T04:37:08.797Z"
+            }
+          ],
+          "source_urls": [
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/minute?before_timestamp=1796845279&currency=usd&include_inactive_source=true&limit=120",
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/ohlcv/hour?before_timestamp=1796863280&currency=usd&include_inactive_source=true&limit=48"
+          ],
+          "pool_provenance": "Token OHLCV aggregates upstream sources, including inactive pools; individual source pools are not identified."
+        }
+      },
+      {
+        "tool": "trades_near",
+        "input": {
+          "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+          "time": "2026-12-09T18:41:19Z",
+          "half": 60
+        },
+        "result": {
+          "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+          "half_width_seconds": 60,
+          "raw_rows": [
+            {
+              "id": "solana_479501339_5UR1wTr9ViUcybh52mHpeywH7KS8GXxktN8He5XPQYhkL3RcrtyDsh4tSoFW4bAaKz7xJEhktqm6kRW4aDg2wM9D_31_1796841769",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479501339,
+                "block_timestamp": "2026-12-09T18:42:04Z",
+                "tx_hash": "5UR1wTr9ViUcybh52mHpeywH7KS8GXxktN8He5XPQYhkL3RcrtyDsh4tSoFW4bAaKz7xJEhktqm6kRW4aDg2wM9D",
+                "tx_from_address": "DRV1VVSpJMFjFv4Yrc83hubrN3tquEkARVg8bKvbw6Ta",
+                "kind": "sell",
+                "from_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "to_token_address": "So11111111111111111111111111111111111111112",
+                "from_token_amount": "225003.75166",
+                "to_token_amount": "0.331339139",
+                "price_from_in_usd": "0.000091609311145895134601023441956680929569047371945078190030038694",
+                "price_to_in_usd": "62.209489518878314311426608307800187019650866951",
+                "price_from_in_currency_token": "0.00000147259384146039",
+                "price_to_in_currency_token": "1.0",
+                "volume_in_usd": "20.61243869481465889417095171585946035461188569990602422880111424496673204",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            },
+            {
+              "id": "solana_479501284_4dAK7bo6iN6CGasxAm47JRCt56NQMH1q3CZF1U21nEMZf6ndJPDmuSjio1UZw9qs28JU3ALxx9e4ScZW2emQqkyX_30_1796841772",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479501284,
+                "block_timestamp": "2026-12-09T18:41:52Z",
+                "tx_hash": "4dAK7bo6iN6CGasxAm47JRCt56NQMH1q3CZF1U21nEMZf6ndJPDmuSjio1UZw9qs28JU3ALxx9e4ScZW2emQqkyX",
+                "tx_from_address": "6ngsY8gkCk2BEsXSr1bqw6cXxo2xenpqmBwZ7NGwyuKs",
+                "kind": "sell",
+                "from_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "to_token_address": "So11111111111111111111111111111111111111112",
+                "from_token_amount": "93193.775575",
+                "to_token_amount": "0.137526975",
+                "price_from_in_usd": "0.00009184922092389083344036850039071197158747268486050174425154068",
+                "price_to_in_usd": "62.24070355302786977653838784478321019427785012",
+                "price_from_in_currency_token": "0.00000147570987602409",
+                "price_to_in_currency_token": "1.0",
+                "volume_in_usd": "8.5597756815196774059336164096196456982737097814520156104009770849203335154068",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            },
+            {
+              "id": "solana_479501252_5Wkg6ctEFsHyVLQcXtpcVi2HVoKtmJPGjEub3BTvxK1HpoLWvrM6iwDEzpz2HhAeErFVj2J2sWfMV5vCTw9xuiYr_30_1796841763",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479501252,
+                "block_timestamp": "2026-12-09T18:41:46Z",
+                "tx_hash": "5Wkg6ctEFsHyVLQcXtpcVi2HVoKtmJPGjEub3BTvxK1HpoLWvrM6iwDEzpz2HhAeErFVj2J2sWfMV5vCTw9xuiYr",
+                "tx_from_address": "AQdmrWxVph26KL4brdFscqyoZToLye7Buvw6zhfk9hWG",
+                "kind": "sell",
+                "from_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "to_token_address": "So11111111111111111111111111111111111111112",
+                "from_token_amount": "7659.966338",
+                "to_token_amount": "0.011311471",
+                "price_from_in_usd": "0.000091850041166407398899810014407895256423469026542513690291993456",
+                "price_to_in_usd": "62.199533860679571936222844639095387809668355519",
+                "price_from_in_currency_token": "0.00000147669983141902",
+                "price_to_in_currency_token": "1.0",
+                "volume_in_usd": "0.703568223478594931966682944959772665633651016501283393540827263876284128",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            },
+            {
+              "id": "solana_479501251_4DoMh7CBJcQqLr7hDn22bMvf6N3soT6axCg8NgePd33DfasXswdVERi3huxanCxWUeeNMLbbh8xNvdR1jcysvpdV_10_1796841762",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479501251,
+                "block_timestamp": "2026-12-09T18:41:45Z",
+                "tx_hash": "4DoMh7CBJcQqLr7hDn22bMvf6N3soT6axCg8NgePd33DfasXswdVERi3huxanCxWUeeNMLbbh8xNvdR1jcysvpdV",
+                "tx_from_address": "3Az3Jvx6erbWNQ2cAD6bN8vpRAyieavMnEQCarGWRmVb",
+                "kind": "sell",
+                "from_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "to_token_address": "So11111111111111111111111111111111111111112",
+                "from_token_amount": "173865.390983",
+                "to_token_amount": "0.257056931",
+                "price_from_in_usd": "0.000092007223380190373624330663701889901425624524705609778795217414",
+                "price_to_in_usd": "62.230852146355937334400809262324790402100156491",
+                "price_from_in_currency_token": "0.00000147848246017595",
+                "price_to_in_currency_token": "1.0",
+                "volume_in_usd": "15.996871866257018167167101606204973867385537082894387163658618375600177962",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            },
+            {
+              "id": "solana_479501190_3N1UJvFVr6by7KTQQwJKYMUGocNEkq5krQkD1gSaGjbWX8wL7DnTmcD8JEtBKTZU7vHtgHKsMuCP2vVPvuxCvpML_20_1796841759",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479501190,
+                "block_timestamp": "2026-12-09T18:41:32Z",
+                "tx_hash": "3N1UJvFVr6by7KTQQwJKYMUGocNEkq5krQkD1gSaGjbWX8wL7DnTmcD8JEtBKTZU7vHtgHKsMuCP2vVPvuxCvpML",
+                "tx_from_address": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+                "kind": "sell",
+                "from_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "to_token_address": "So11111111111111111111111111111111111111112",
+                "from_token_amount": "308511.725596",
+                "to_token_amount": "0.457596123",
+                "price_from_in_usd": "0.00009228136911152026939706043883519328422125060041065293520694838",
+                "price_to_in_usd": "62.21618364750989116493179396943467801367025081",
+                "price_from_in_currency_token": "0.000001483237378145",
+                "price_to_in_currency_token": "1.0",
+                "volume_in_usd": "28.46988442495653167461790647495049236928850178584160326175802608309673448",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            },
+            {
+              "id": "solana_479500919_4Re8x5WGbnsJ4u78Nfxr6tJ7gahnGdfANhaNmZhDpRNkrJqzAq7xXuBMEHmPqzGhMM5X3vCkybBi2yjA2aLgtyUA_15_1796841743",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479500919,
+                "block_timestamp": "2026-12-09T18:40:35Z",
+                "tx_hash": "4Re8x5WGbnsJ4u78Nfxr6tJ7gahnGdfANhaNmZhDpRNkrJqzAq7xXuBMEHmPqzGhMM5X3vCkybBi2yjA2aLgtyUA",
+                "tx_from_address": "F1diYwusZpWnzZt41p45Q6hr7JbBqUX5PeAgmBgrU66k",
+                "kind": "buy",
+                "from_token_address": "So11111111111111111111111111111111111111112",
+                "to_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "from_token_amount": "0.295550394",
+                "to_token_amount": "196329.945904",
+                "price_from_in_usd": "62.187826591436012797509865633125359740757545186",
+                "price_to_in_usd": "0.000093616063339057487788365111826255910212746667751106455657440042",
+                "price_from_in_currency_token": "1.0",
+                "price_to_in_currency_token": "0.0000015053760272746",
+                "volume_in_usd": "18.379636651102590608093083006757259522772630338195103284",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            }
+          ],
+          "observed_count": 6,
+          "nearest": [
+            {
+              "id": "solana_479501190_3N1UJvFVr6by7KTQQwJKYMUGocNEkq5krQkD1gSaGjbWX8wL7DnTmcD8JEtBKTZU7vHtgHKsMuCP2vVPvuxCvpML_20_1796841759",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479501190,
+                "block_timestamp": "2026-12-09T18:41:32Z",
+                "tx_hash": "3N1UJvFVr6by7KTQQwJKYMUGocNEkq5krQkD1gSaGjbWX8wL7DnTmcD8JEtBKTZU7vHtgHKsMuCP2vVPvuxCvpML",
+                "tx_from_address": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+                "kind": "sell",
+                "from_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "to_token_address": "So11111111111111111111111111111111111111112",
+                "from_token_amount": "308511.725596",
+                "to_token_amount": "0.457596123",
+                "price_from_in_usd": "0.00009228136911152026939706043883519328422125060041065293520694838",
+                "price_to_in_usd": "62.21618364750989116493179396943467801367025081",
+                "price_from_in_currency_token": "0.000001483237378145",
+                "price_to_in_currency_token": "1.0",
+                "volume_in_usd": "28.46988442495653167461790647495049236928850178584160326175802608309673448",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            },
+            {
+              "id": "solana_479501251_4DoMh7CBJcQqLr7hDn22bMvf6N3soT6axCg8NgePd33DfasXswdVERi3huxanCxWUeeNMLbbh8xNvdR1jcysvpdV_10_1796841762",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479501251,
+                "block_timestamp": "2026-12-09T18:41:45Z",
+                "tx_hash": "4DoMh7CBJcQqLr7hDn22bMvf6N3soT6axCg8NgePd33DfasXswdVERi3huxanCxWUeeNMLbbh8xNvdR1jcysvpdV",
+                "tx_from_address": "3Az3Jvx6erbWNQ2cAD6bN8vpRAyieavMnEQCarGWRmVb",
+                "kind": "sell",
+                "from_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "to_token_address": "So11111111111111111111111111111111111111112",
+                "from_token_amount": "173865.390983",
+                "to_token_amount": "0.257056931",
+                "price_from_in_usd": "0.000092007223380190373624330663701889901425624524705609778795217414",
+                "price_to_in_usd": "62.230852146355937334400809262324790402100156491",
+                "price_from_in_currency_token": "0.00000147848246017595",
+                "price_to_in_currency_token": "1.0",
+                "volume_in_usd": "15.996871866257018167167101606204973867385537082894387163658618375600177962",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            },
+            {
+              "id": "solana_479501252_5Wkg6ctEFsHyVLQcXtpcVi2HVoKtmJPGjEub3BTvxK1HpoLWvrM6iwDEzpz2HhAeErFVj2J2sWfMV5vCTw9xuiYr_30_1796841763",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479501252,
+                "block_timestamp": "2026-12-09T18:41:46Z",
+                "tx_hash": "5Wkg6ctEFsHyVLQcXtpcVi2HVoKtmJPGjEub3BTvxK1HpoLWvrM6iwDEzpz2HhAeErFVj2J2sWfMV5vCTw9xuiYr",
+                "tx_from_address": "AQdmrWxVph26KL4brdFscqyoZToLye7Buvw6zhfk9hWG",
+                "kind": "sell",
+                "from_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "to_token_address": "So11111111111111111111111111111111111111112",
+                "from_token_amount": "7659.966338",
+                "to_token_amount": "0.011311471",
+                "price_from_in_usd": "0.000091850041166407398899810014407895256423469026542513690291993456",
+                "price_to_in_usd": "62.199533860679571936222844639095387809668355519",
+                "price_from_in_currency_token": "0.00000147669983141902",
+                "price_to_in_currency_token": "1.0",
+                "volume_in_usd": "0.703568223478594931966682944959772665633651016501283393540827263876284128",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            },
+            {
+              "id": "solana_479501284_4dAK7bo6iN6CGasxAm47JRCt56NQMH1q3CZF1U21nEMZf6ndJPDmuSjio1UZw9qs28JU3ALxx9e4ScZW2emQqkyX_30_1796841772",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479501284,
+                "block_timestamp": "2026-12-09T18:41:52Z",
+                "tx_hash": "4dAK7bo6iN6CGasxAm47JRCt56NQMH1q3CZF1U21nEMZf6ndJPDmuSjio1UZw9qs28JU3ALxx9e4ScZW2emQqkyX",
+                "tx_from_address": "6ngsY8gkCk2BEsXSr1bqw6cXxo2xenpqmBwZ7NGwyuKs",
+                "kind": "sell",
+                "from_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "to_token_address": "So11111111111111111111111111111111111111112",
+                "from_token_amount": "93193.775575",
+                "to_token_amount": "0.137526975",
+                "price_from_in_usd": "0.00009184922092389083344036850039071197158747268486050174425154068",
+                "price_to_in_usd": "62.24070355302786977653838784478321019427785012",
+                "price_from_in_currency_token": "0.00000147570987602409",
+                "price_to_in_currency_token": "1.0",
+                "volume_in_usd": "8.5597756815196774059336164096196456982737097814520156104009770849203335154068",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            },
+            {
+              "id": "solana_479500919_4Re8x5WGbnsJ4u78Nfxr6tJ7gahnGdfANhaNmZhDpRNkrJqzAq7xXuBMEHmPqzGhMM5X3vCkybBi2yjA2aLgtyUA_15_1796841743",
+              "type": "trade",
+              "attributes": {
+                "pool_address": "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB",
+                "pool_dex": "pumpswap",
+                "block_number": 479500919,
+                "block_timestamp": "2026-12-09T18:40:35Z",
+                "tx_hash": "4Re8x5WGbnsJ4u78Nfxr6tJ7gahnGdfANhaNmZhDpRNkrJqzAq7xXuBMEHmPqzGhMM5X3vCkybBi2yjA2aLgtyUA",
+                "tx_from_address": "F1diYwusZpWnzZt41p45Q6hr7JbBqUX5PeAgmBgrU66k",
+                "kind": "buy",
+                "from_token_address": "So11111111111111111111111111111111111111112",
+                "to_token_address": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+                "from_token_amount": "0.295550394",
+                "to_token_amount": "196329.945904",
+                "price_from_in_usd": "62.187826591436012797509865633125359740757545186",
+                "price_to_in_usd": "0.000093616063339057487788365111826255910212746667751106455657440042",
+                "price_from_in_currency_token": "1.0",
+                "price_to_in_currency_token": "0.0000015053760272746",
+                "volume_in_usd": "18.379636651102590608093083006757259522772630338195103284",
+                "is_anomalous": false
+              },
+              "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "source_fetched_at": "2026-12-10T04:37:09.170Z"
+            }
+          ],
+          "count": 5,
+          "median_usd": 0.00009200722338019038,
+          "spread": 1.0192363353482412,
+          "max_offset_seconds": 44,
+          "accepted": true,
+          "failed_checks": [],
+          "dropped_pools": [],
+          "pools": [
+            "HDdRBMyVg8BXH8Zwz3EYLhsBfssS3RDncM16xa16bypB"
+          ],
+          "sampled": false,
+          "excluded_tx": "24iSRNCLqyohJLzz6yXdzPFgpZWYbYWGJDnKwVnTrozF1gF96rY4vMJ3MUSSdGDhxsRQtU38o7EfiRZXZsJ8FUC6",
+          "evidence": [
+            {
+              "url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43",
+              "fetched_at": "2026-12-10T04:37:09.170Z"
+            }
+          ],
+          "source_urls": [
+            "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump/trades/range?from=2026-12-09T18%3A40&per_page=300&to=2026-12-09T18%3A43"
+          ]
+        }
+      }
+    ],
+    "wallet": "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH",
+    "coingecko_calls": 3,
+    "indicative_usd": 28.385307252319166
+  }
+]

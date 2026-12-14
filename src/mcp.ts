@@ -9,7 +9,7 @@ import { pathToFileURL } from 'node:url';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { envNumber } from './cli.ts';
-import { CallCapError, HttpClient, redact } from './http.ts';
+import { CallCapError, HttpClient, NoApiKeyError, redact } from './http.ts';
 import type { DataClient } from './http.ts';
 import { FixtureMiss } from './fixtures.ts';
 import { preCoverage } from './causes.ts';
@@ -93,9 +93,12 @@ async function priceAt(args: unknown, deps: Dependencies, trace: Trace[], mintSc
   } catch (error) {
     if (error instanceof FixtureMiss) throw error;
     const evidence = [...(http.evidence?.values() ?? [])];
+    const noKey = error instanceof NoApiKeyError;
     tier = { tier: 'could_not_determine', result_type: 'refusal', price_usd: null, confidence: 0,
-      cause: 'evidence_unavailable', context: [], evidence, evidence_urls: evidence.map(e => e.url),
-      reason: `Could not determine: evidence_unavailable (${error instanceof CallCapError ? 'CoinGecko call cap reached' : 'market evidence request failed'}).` };
+      cause: noKey ? 'no_api_key' : 'evidence_unavailable', context: [], evidence, evidence_urls: evidence.map(e => e.url),
+      reason: noKey
+        ? 'Could not determine: no_api_key (This server has no CoinGecko key; the hosted site does).'
+        : `Could not determine: evidence_unavailable (${error instanceof CallCapError ? 'CoinGecko call cap reached' : 'market evidence request failed'}).` };
   }
   // Mint/time calls have no wallet transaction to link to.
   tier.evidence_urls = tier.evidence_urls.filter(url => url !== solscan(''));
@@ -118,7 +121,7 @@ export async function checkQuote(args: any, deps: Dependencies = {}, budget?: Ca
 }
 // recover_swap: one pasted transaction, the same engine and recorded fallback as POST /api/recover.
 export const recoverTool = { name: 'recover_swap', title: 'Recover a $0 swap', annotations: readOnly,
-  description: 'Recover the exact-second USD price of a Solana transaction (a swap or an incoming transfer) from its signature or a Solscan/Explorer link, or a named refusal. Returns the evidence URLs, the CoinGecko call count, a SHA-256 receipt and a ready-to-import Koinly custom-price CSV. price_usd is per UI unit; quantity is the token amount in that same unit ({amount, unit: "UI", multiplier}: the unscaled balance change times a Token-2022 scaled-UI multiplier, null when the multiplier is unknown), so the row value is quantity.amount × price_usd; amount stays the unscaled balance change. Recorded sample transactions are replayed (mode: recorded, with a note saying why) when the server has no CoinGecko key or live Solana RPC/CoinGecko fails or is slow.',
+  description: 'Reads a mainnet Solana transaction (a swap or an incoming transfer) from its signature or a Solscan/Explorer link and prices it at its block time, from nearby trades or the swap\'s other leg (with any interpolation window stated), or returns a named refusal. Returns the evidence URLs, the CoinGecko call count, a SHA-256 receipt and a ready-to-import Koinly custom-price CSV. price_usd is per UI unit; quantity is the token amount in that same unit ({amount, unit: "UI", multiplier}: the unscaled balance change times a Token-2022 scaled-UI multiplier, null when the multiplier is unknown), so the row value is quantity.amount × price_usd; amount stays the unscaled balance change. Recorded sample transactions are replayed (mode: recorded, with a note saying why) when the server has no CoinGecko key or live Solana RPC/CoinGecko fails or is slow.',
   inputSchema: { type: 'object', additionalProperties: false, properties: {
     signature: { type: 'string', description: 'Solana transaction signature (base58), or a solscan.io / explorer.solana.com transaction link' } }, required: ['signature'] } };
 const outcome = (tier: any) => tier.result_type === 'refusal' ? 'refused' : tier.result_type === 'range' ? 'range' : 'priced';
@@ -206,7 +209,7 @@ export function serializeMcpResponse(response: any): string {
     return key === 'text' && content?.includes(this) ? value : redactStrings(key, value);
   });
 }
-export const PROTOCOL_VERSIONS = ['2025-06-18', '2025-03-26', '2024-11-05'];
+export const PROTOCOL_VERSIONS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
 export const DEFAULT_PROTOCOL = '2025-03-26';
 export const TOOLS = [priceTool, quoteTool, recoverTool, proofTool];
 const INSTRUCTIONS = 'PriceRoot prices Solana tokens at the exact second they moved, from CoinGecko and GeckoTerminal trades, or refuses and names the cause. Tools: defensible_price (mint + UTC time), check_quote (mint + time + quoted USD price, returns a SHA-256 receipt), recover_swap (a transaction signature, returns the price, evidence and a Koinly CSV row), verify_daily_proof (rehashes the newest sealed pack and reads its Solana memo).';

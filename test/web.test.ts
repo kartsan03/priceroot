@@ -110,7 +110,7 @@ test('studio landing has an evidence canvas, three proof windows, and links to t
   const origins = new Set([shell, js, css, config].flatMap(source =>
     [...source.matchAll(/https?:\/\/[^\s"'`<>]+/g)].map(match => new URL(match[0]).origin)));
   origins.delete('http://www.w3.org'); // Inline artwork namespace.
-  assert.deepEqual([...origins].sort(), ['https://cryptobebra.xyz', 'https://github.com', 'https://priceroot.cryptobebra.xyz', 'https://solscan.io']); // The MCP connect box falls back to the hosted origin. // Seal reads go through /api/seal-rpc.
+  assert.deepEqual([...origins].sort(), ['https://cryptobebra.xyz', 'https://github.com', 'https://priceroot.cryptobebra.xyz', 'https://solscan.io', 'https://youtu.be']); // The MCP connect box falls back to the hosted origin. // Seal reads go through /api/seal-rpc.
 });
 
 test('evidence scope reads actual verdicts, a predeclared pool, and the daily trade window', async () => {

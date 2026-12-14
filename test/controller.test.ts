@@ -30,7 +30,10 @@ async function controller(t:any,reduced=false,route?:(url:any,init:any)=>Promise
       // Headers are copied before any await: the page deletes the key header as soon as fetch() returns.
       if(url==='/api/ask'){
         requests.push({url,headers:{...init.headers},body:JSON.parse(init.body)});
-        return requests.at(-1).body.text==='fail'?Response.json({error:'Failed'},{status:400}):Response.json({input:'Mint',tier:{tier:'nearest_trades',result_type:'point',price_usd:2,confidence:1,context:[],reason:'Recorded rule.',evidence:[]},trace:[{tool:'parse_input',input:{text:'Mint'},result:{ok:true}}],rows:[]});
+        const text=requests.at(-1).body.text;
+        if(text==='fail')return Response.json({error:'Failed'},{status:400});
+        if(text==='nokey')return Response.json({error:'Set COINGECKO_API_KEY'},{status:503});
+        return Response.json({input:'Mint',tier:{tier:'nearest_trades',result_type:'point',price_usd:2,confidence:1,context:[],reason:'Recorded rule.',evidence:[]},trace:[{tool:'parse_input',input:{text:'Mint'},result:{ok:true}}],rows:[]});
       }
       const routed=await route?.(url,init);if(routed)return routed;
       if(url instanceof URL)return new Response(await readFile(url));
@@ -104,6 +107,7 @@ test('reduced motion reveals all steps; try-it defaults fixed, sends only the su
   assert.deepEqual(requests[2].body,{text:'Mint',planner:'llm',model:'llama3.1:8b',provider:'local',base_url:'http://localhost:11434/v1'});assert.equal(requests[2].headers['x-model-key'],undefined);
   node('ask-provider').value='openai';
   node('ask-key').value='';node('ask-text').value='fail';await submit();assert.match(node('screen').innerHTML,/Investigation unavailable/);assert.doesNotMatch(node('screen').innerHTML,/role="alert"/);
+  node('ask-text').value='nokey';await submit();assert.match(node('screen').innerHTML,/This server has no CoinGecko key; the hosted site does\./);
   assert.equal(node('ask-submit').disabled,false);
 });
 test('changing provider by click or keyboard empties the key, so an OpenAI key is never forwarded to Local',async t=>{

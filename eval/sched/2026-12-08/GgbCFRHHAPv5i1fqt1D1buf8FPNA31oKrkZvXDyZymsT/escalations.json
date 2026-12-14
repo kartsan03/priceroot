@@ -1,0 +1,138 @@
+[
+  {
+    "event": {
+      "id": "receipt:solana_478948528_2FHWrWW92CqWeFgVXifTZ7H7VbuVtjBJGkEB6F9LmYApfc3Sw7LscEPP2wfiiQVHp48RZA1emCPfTKpABKFuPEKu_3_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-08T09:54:28Z",
+      "mint": "DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump",
+      "symbol": "DeathStar",
+      "amount": "7648901.485012",
+      "counterparty": "29HF7dn8TTwAepRMWBDLca43i1yj7kCUdYKHFb3cYGHG",
+      "tx_hash": "2FHWrWW92CqWeFgVXifTZ7H7VbuVtjBJGkEB6F9LmYApfc3Sw7LscEPP2wfiiQVHp48RZA1emCPfTKpABKFuPEKu",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT/transfers?direction=in&from=2026-12-08T00%3A00&per_page=300&to=2026-12-09T00%3A00",
+      "source_fetched_at": "2026-12-09T04:38:11.462Z"
+    },
+    "decision": {
+      "category": "unsolicited_receipt",
+      "price_usd": null,
+      "tier_used": "could_not_determine",
+      "confidence": 0,
+      "escalate": true,
+      "reason": "Could not determine: thin_evidence (±60s: count < 3; ±300s: count < 3; ±1800s: count < 3).",
+      "evidence_urls": [
+        "https://solscan.io/tx/2FHWrWW92CqWeFgVXifTZ7H7VbuVtjBJGkEB6F9LmYApfc3Sw7LscEPP2wfiiQVHp48RZA1emCPfTKpABKFuPEKu",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT/transfers?direction=in&from=2026-12-08T00%3A00&per_page=300&to=2026-12-09T00%3A00",
+        "https://solscan.io/token/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/ohlcv/minute?before_timestamp=1796727268&currency=usd&include_inactive_source=true&limit=120",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/ohlcv/hour?before_timestamp=1796745269&currency=usd&include_inactive_source=true&limit=48",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/trades/range?from=2026-12-08T09%3A53&per_page=300&to=2026-12-08T09%3A56",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/trades/range?from=2026-12-08T09%3A49&per_page=300&to=2026-12-08T10%3A00",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/trades/range?from=2026-12-08T09%3A24&per_page=300&to=2026-12-08T10%3A25"
+      ]
+    }
+  },
+  {
+    "event": {
+      "id": "receipt:solana_478948536_3aVBXfbouGXqDJZEr8QeajfrgNJBGvGsgzgXQ8u7oY4X5B96Grnq4W8eWssP7L3w91gY45W5kpSZwCiG6h7BQWR8_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-08T09:54:30Z",
+      "mint": "DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump",
+      "symbol": "DeathStar",
+      "amount": "19592191.074994",
+      "counterparty": "BwPFmWgirMuf7RDyxxBg8eBHwFuqSTupSdtgG3DRNpDd",
+      "tx_hash": "3aVBXfbouGXqDJZEr8QeajfrgNJBGvGsgzgXQ8u7oY4X5B96Grnq4W8eWssP7L3w91gY45W5kpSZwCiG6h7BQWR8",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT/transfers?direction=in&from=2026-12-08T00%3A00&per_page=300&to=2026-12-09T00%3A00",
+      "source_fetched_at": "2026-12-09T04:38:11.462Z"
+    },
+    "decision": {
+      "category": "unsolicited_receipt",
+      "price_usd": null,
+      "tier_used": "could_not_determine",
+      "confidence": 0,
+      "escalate": true,
+      "reason": "Could not determine: thin_evidence (±60s: count < 3; ±300s: count < 3; ±1800s: count < 3).",
+      "evidence_urls": [
+        "https://solscan.io/tx/3aVBXfbouGXqDJZEr8QeajfrgNJBGvGsgzgXQ8u7oY4X5B96Grnq4W8eWssP7L3w91gY45W5kpSZwCiG6h7BQWR8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT/transfers?direction=in&from=2026-12-08T00%3A00&per_page=300&to=2026-12-09T00%3A00",
+        "https://solscan.io/token/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/ohlcv/minute?before_timestamp=1796727270&currency=usd&include_inactive_source=true&limit=120",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/ohlcv/hour?before_timestamp=1796745271&currency=usd&include_inactive_source=true&limit=48",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/trades/range?from=2026-12-08T09%3A53&per_page=300&to=2026-12-08T09%3A56",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/trades/range?from=2026-12-08T09%3A49&per_page=300&to=2026-12-08T10%3A00",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/trades/range?from=2026-12-08T09%3A24&per_page=300&to=2026-12-08T10%3A25"
+      ]
+    }
+  },
+  {
+    "event": {
+      "id": "receipt:solana_478948536_3aVBXfbouGXqDJZEr8QeajfrgNJBGvGsgzgXQ8u7oY4X5B96Grnq4W8eWssP7L3w91gY45W5kpSZwCiG6h7BQWR8_3_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-08T09:54:30Z",
+      "mint": "DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump",
+      "symbol": "DeathStar",
+      "amount": "10900185.44149",
+      "counterparty": "29HF7dn8TTwAepRMWBDLca43i1yj7kCUdYKHFb3cYGHG",
+      "tx_hash": "3aVBXfbouGXqDJZEr8QeajfrgNJBGvGsgzgXQ8u7oY4X5B96Grnq4W8eWssP7L3w91gY45W5kpSZwCiG6h7BQWR8",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT/transfers?direction=in&from=2026-12-08T00%3A00&per_page=300&to=2026-12-09T00%3A00",
+      "source_fetched_at": "2026-12-09T04:38:11.462Z"
+    },
+    "decision": {
+      "category": "unsolicited_receipt",
+      "price_usd": null,
+      "tier_used": "could_not_determine",
+      "confidence": 0,
+      "escalate": true,
+      "reason": "Could not determine: thin_evidence (±60s: count < 3; ±300s: count < 3; ±1800s: count < 3).",
+      "evidence_urls": [
+        "https://solscan.io/tx/3aVBXfbouGXqDJZEr8QeajfrgNJBGvGsgzgXQ8u7oY4X5B96Grnq4W8eWssP7L3w91gY45W5kpSZwCiG6h7BQWR8",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT/transfers?direction=in&from=2026-12-08T00%3A00&per_page=300&to=2026-12-09T00%3A00",
+        "https://solscan.io/token/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/ohlcv/minute?before_timestamp=1796727270&currency=usd&include_inactive_source=true&limit=120",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/ohlcv/hour?before_timestamp=1796745271&currency=usd&include_inactive_source=true&limit=48",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/trades/range?from=2026-12-08T09%3A53&per_page=300&to=2026-12-08T09%3A56",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/trades/range?from=2026-12-08T09%3A49&per_page=300&to=2026-12-08T10%3A00",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/DE1KN4A5wzxuQXPrBeDSwKRNCKiSPtZNJMto2yMmpump/trades/range?from=2026-12-08T09%3A24&per_page=300&to=2026-12-08T10%3A25"
+      ]
+    }
+  },
+  {
+    "event": {
+      "id": "receipt:solana_478948703_23tKsU9oH7MJBeNF3urP9wwLhXdCHbnTDfmGhKYdEQ7tWNykJeXRxM8uZxPxrLZ9NQfbAPWWC9S7wvTNjbocacCA_2_-1_in",
+      "kind": "receipt",
+      "time": "2026-12-08T09:55:05Z",
+      "mint": "6EwNzzQvABYdALT4LkRpUfNWazzhzbfedjYy5TDjW7J2",
+      "symbol": "PQC",
+      "amount": "28538684.007012",
+      "counterparty": "BwPFmWgirMuf7RDyxxBg8eBHwFuqSTupSdtgG3DRNpDd",
+      "tx_hash": "23tKsU9oH7MJBeNF3urP9wwLhXdCHbnTDfmGhKYdEQ7tWNykJeXRxM8uZxPxrLZ9NQfbAPWWC9S7wvTNjbocacCA",
+      "source_url": "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT/transfers?direction=in&from=2026-12-08T00%3A00&per_page=300&to=2026-12-09T00%3A00",
+      "source_fetched_at": "2026-12-09T04:38:11.462Z"
+    },
+    "decision": {
+      "category": "unsolicited_receipt",
+      "price_usd": null,
+      "tier_used": "candle_range",
+      "confidence": 0,
+      "escalate": true,
+      "reason": "Range $0.00000139934370587352–$0.0000016564247630766894 (mid $0.0000015278842344751046): minute candle containing the event at 2026-12-08T09:55:00.000Z; no point price accepted.",
+      "evidence_urls": [
+        "https://solscan.io/tx/23tKsU9oH7MJBeNF3urP9wwLhXdCHbnTDfmGhKYdEQ7tWNykJeXRxM8uZxPxrLZ9NQfbAPWWC9S7wvTNjbocacCA",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/wallets/GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT/transfers?direction=in&from=2026-12-08T00%3A00&per_page=300&to=2026-12-09T00%3A00",
+        "https://solscan.io/token/6EwNzzQvABYdALT4LkRpUfNWazzhzbfedjYy5TDjW7J2",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6EwNzzQvABYdALT4LkRpUfNWazzhzbfedjYy5TDjW7J2/info",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6EwNzzQvABYdALT4LkRpUfNWazzhzbfedjYy5TDjW7J2/pools?page=1",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6EwNzzQvABYdALT4LkRpUfNWazzhzbfedjYy5TDjW7J2/ohlcv/minute?before_timestamp=1796727305&currency=usd&include_inactive_source=true&limit=120",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6EwNzzQvABYdALT4LkRpUfNWazzhzbfedjYy5TDjW7J2/ohlcv/hour?before_timestamp=1796745306&currency=usd&include_inactive_source=true&limit=48",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6EwNzzQvABYdALT4LkRpUfNWazzhzbfedjYy5TDjW7J2/trades/range?from=2026-12-08T09%3A54&per_page=300&to=2026-12-08T09%3A57",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6EwNzzQvABYdALT4LkRpUfNWazzhzbfedjYy5TDjW7J2/trades/range?from=2026-12-08T09%3A50&per_page=300&to=2026-12-08T10%3A01",
+        "https://pro-api.coingecko.com/api/v3/onchain/networks/solana/tokens/6EwNzzQvABYdALT4LkRpUfNWazzhzbfedjYy5TDjW7J2/trades/range?from=2026-12-08T09%3A25&per_page=300&to=2026-12-08T10%3A26"
+      ]
+    }
+  }
+]

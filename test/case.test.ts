@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile, writeFile, mkdir, readdir} from 'node:fs/promises';
 import {join} from 'node:path';
 import {main as pack} from '../src/pack.ts';
-import {packCase, publicCaseJson, primaryMetric, renderCase, renderCasePicker, renderCaseDrawer, renderTask, caseKoinlyCsv} from '../web/case.js';
+import {packCase, publicCaseJson, primaryMetric, renderCase, renderCasePicker, renderCaseDrawer, renderTask, caseKoinlyCsv, tryMintInput} from '../web/case.js';
 import {koinlyCsv} from '../src/outputs.ts';
 import {packBaseline, usd, packedUsd, amount, number, escape as escapeHtml} from '../web/data.js';
 import {renderBaseline, renderMethod, renderRow} from '../web/app.js';
@@ -208,4 +208,20 @@ test('run cards have grouped amounts, rounded prices, one mint and a separate ca
   assert.match(html,/1\.948M tokens/);assert.ok(html.includes(usd(row.tier.price_usd)));
   for(const c of cases)assert.ok(copy.tier[c.tier.tier]);
   for(const group of Object.values(copy))for(const [,tip] of Object.values(group) as string[][])assert.doesNotMatch(tip,/\n/);
+});
+test('ambiguous ticker refusals render candidate mint buttons that rewrite quote inputs',()=>{
+  const mintA='SNDKbwMUp8g6nS56K9P3r8w7xY4z1Q2r3S4t5U6v7W8h', mintB='8t5C4AWDp8g6nS56K9P3r8w7xY4z1Q2r3S4t5U6v7W8h';
+  assert.equal(tryMintInput('SNDK at $829', mintA), `${mintA} at $829`);
+  assert.equal(tryMintInput('SNDK at $829 on 2026-12-04T17:00:00Z', mintA), `${mintA} at $829 on 2026-12-04T17:00:00Z`);
+  assert.equal(tryMintInput('SNDK', mintA), mintA);
+  const packed=packCase({id:'try',label:'Your input',kind:'live',planner:'fixed',input:'SNDK at $829'},{
+    input:'SNDK at $829',parsed:{ok:true,request:{kind:'quote',ticker:'SNDK',price_usd:829,time:'2026-12-04T17:00:00Z'}},
+    rows:[],wallet:null,mint:null,trace:[],messages:[],
+    candidates:[{mint:mintB,symbol:'SNDK',reserve_usd:5000},{mint:mintA,symbol:'SNDK',reserve_usd:257000}],
+    tier:{tier:'could_not_determine',result_type:'refusal',price_usd:null,confidence:0,cause:'ambiguous_input',context:[],evidence:[],evidence_urls:[],reason:'Could not determine: ambiguous_input.'},
+  });
+  const html=renderCase(packed);
+  assert.match(html,/Multiple tokens match that ticker/);
+  assert.ok(html.includes(`data-try-input="${mintA} at $829"`));
+  assert.ok(html.indexOf(mintA) < html.indexOf(mintB), 'highest-reserve candidate comes first');
 });

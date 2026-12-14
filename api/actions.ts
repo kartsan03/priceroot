@@ -75,7 +75,7 @@ export function createHandler(deps: Deps = {}) {
       send(res, 200, {
         type: 'action', icon: `${base}/action-icon.png`, label: 'Co-sign this PriceRoot pack',
         title: `PriceRoot · sealed daily proof ${pack.day}`,
-        description: `PriceRoot daily proof: ${pack.wallets} wallets, ${pack.priced} prices recovered, ${pack.refused} refusals with a reason. SHA-256 ${pack.sha256.slice(0, 12)}… was sealed on Solana by the run. Sign a Memo with your wallet to put your own attestation of the same digest on-chain. Price data: CoinGecko and GeckoTerminal.`,
+        description: `PriceRoot daily proof: ${pack.wallets} wallets, ${pack.priced} prices recovered, ${pack.refused} refusals with a reason. SHA-256 ${pack.sha256.slice(0, 12)}… was sealed on Solana by the run. Sign a Memo with your wallet after Verify on Solana shows match to put your own attestation of the same digest on-chain. Price data: CoinGecko and GeckoTerminal.`,
         links: { actions: [{ type: 'transaction', label: 'Co-sign pack digest', href }] },
       });
       return;

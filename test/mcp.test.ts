@@ -126,7 +126,7 @@ const liveRecover = () => createRecoverer({ client: () => liveClient('ket_premay
 
 test('MCP initialize negotiates 2025-03-26 and newer, falls back for unknown versions, answers ping and lists four read-only tools', async () => {
   const handler = createMcpHandler({ client });
-  for (const [asked, expected] of [['2025-03-26', '2025-03-26'], ['2025-06-18', '2025-06-18'], ['2024-11-05', '2024-11-05'], ['1999-01-01', '2025-03-26'], [undefined, '2025-03-26']]) {
+  for (const [asked, expected] of [['2025-11-25', '2025-11-25'], ['2025-03-26', '2025-03-26'], ['2025-06-18', '2025-06-18'], ['2024-11-05', '2024-11-05'], ['1999-01-01', '2025-03-26'], [undefined, '2025-03-26']]) {
     const reply = await handler(rpc(1, 'initialize', { protocolVersion: asked, capabilities: {}, clientInfo: { name: 't', version: '1' } }));
     assert.equal(reply.result.protocolVersion, expected, String(asked));
     assert.equal(reply.result.serverInfo.name, 'priceroot');
@@ -170,6 +170,7 @@ test('MCP HTTP speaks CORS: OPTIONS preflight 204, DELETE 204, GET 405, POST car
   assert.equal(get.status, 405); assert.equal(get.headers.allow, 'POST, OPTIONS, DELETE');
   const ok = await post(rpc(1, 'ping'), 'POST', { 'mcp-protocol-version': '2025-03-26' });
   assert.equal(ok.status, 200); assert.equal(ok.headers['access-control-allow-origin'], '*'); assert.deepEqual(ok.body.result, {});
+  assert.equal((await post(rpc(1, 'ping'), 'POST', { 'mcp-protocol-version': '2025-11-25' })).status, 200);
   assert.equal((await post(rpc(1, 'ping'), 'POST', { 'mcp-protocol-version': '1999-01-01' })).status, 400);
   assert.equal(MAX_BODY, 65_536);
   const padded = JSON.stringify({ ...rpc(2, 'ping'), params: { pad: 'x'.repeat(40_000) } });
@@ -280,7 +281,7 @@ test('MCP verify_daily_proof rehashes the newest pack, checks its Solana memo, a
   assert.ok(proof.latest_fresh_run.day);
   // A forged memo flips the verdict; an unreachable RPC still verifies the file hash and says it did not check the chain.
   const forged = (async () => new Response(JSON.stringify({ result: { meta: { err: null }, transaction: { message: {
-    accountKeys: [{ pubkey: seal.fee_payer, signer: true }], instructions: [{ programId: MEMO_PROGRAM, parsed: seal.memo.replace(/.$/, '0') }] } } } }))) as typeof fetch;
+    accountKeys: [{ pubkey: seal.fee_payer, signer: true }], instructions: [{ programId: MEMO_PROGRAM, parsed: seal.memo.replace(/.$/, c => c === '0' ? '1' : '0') }] } } } }))) as typeof fetch;
   assert.equal(text(await createMcpHandler({ fetcher: forged })(tool(2, 'verify_daily_proof', { day: newest.day }))).verdict, 'mismatch');
   const offline = text(await createMcpHandler({ fetcher: (async () => { throw new Error('down'); }) as typeof fetch })(tool(3, 'verify_daily_proof', {})));
   assert.equal(offline.verdict, 'unconfirmed'); assert.equal(offline.onchain.checked, false);
@@ -315,4 +316,18 @@ test('MCP redacts configured secrets from recover_swap and verify_daily_proof ou
   const raw = JSON.stringify(reply.body);
   assert.ok(!raw.includes('private-rpc-secret') && !raw.includes('leak'), raw);
   assert.match(raw, /\[redacted\]/);
+});
+
+test('MCP defensible_price and check_quote report no_api_key when COINGECKO_API_KEY is unset', async t => {
+  env(t, 'COINGECKO_API_KEY', '');
+  const { HttpClient } = await import('../src/http.ts');
+  const noKeyClient = () => new HttpClient({ cacheDir: '/nonexistent-cache-dir', fetch: async () => { throw new Error('should not fetch'); } });
+  const handler = createMcpHandler({ client: noKeyClient });
+  const price = text(await handler(tool(1, 'defensible_price', args)));
+  assert.equal(price.cause, 'no_api_key');
+  assert.match(price.reason, /This server has no CoinGecko key; the hosted site does/);
+  const quote = text(await handler(tool(2, 'check_quote', { ...args, price_usd: 100 })));
+  assert.equal(quote.verdict, 'could_not_determine');
+  assert.equal(quote.tier.cause, 'no_api_key');
+  assert.equal(quote.receipt.refusal.cause, 'no_api_key');
 });

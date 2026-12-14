@@ -216,7 +216,7 @@ export function studioFooter() {
     ${col('product',[['./#demo','live demo'],['app.html#/case','price checker'],['app.html#/run','daily runs'],['app.html#/method','how it works']])}
     ${col('proof',[['app.html#/seal','verify a proof'],['app.html#/case/ai_idle_pool','a refusal'],['./#benchmarks','benchmark'],['app.html#/run','fresh wallets']])}
     ${col('data',[['https://www.coingecko.com/en/api','coingecko api'],['https://www.geckoterminal.com/','geckoterminal'],['https://solscan.io/','solscan'],['app.html#/method','how it decides']])}
-    ${col('studio',[[githubUrl,'source'],[`${githubUrl}#readme`,'readme'],['https://cryptobebra.xyz','cryptobebra.xyz'],['https://cryptobebra.xyz/privacy','privacy'],['https://cryptobebra.xyz/terms','terms']])}
+    ${col('studio',[[githubUrl,'source'],[`${githubUrl}#readme`,'readme'],['https://youtu.be/_-z64BaKc1o','81s demo'],['https://cryptobebra.xyz','cryptobebra.xyz'],['https://cryptobebra.xyz/privacy','privacy'],['https://cryptobebra.xyz/terms','terms']])}
     <p class="colophon">made at cryptobebra studio. market data from the coingecko api and geckoterminal; seals on solana mainnet.</p>
   </div>`;
 }

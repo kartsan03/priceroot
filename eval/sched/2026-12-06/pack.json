@@ -1,0 +1,534 @@
+{
+  "kind": "unpriced scheduled run",
+  "day": "2026-12-06",
+  "window": {
+    "from": "2026-12-06",
+    "to_exclusive": "next day UTC"
+  },
+  "method_commit": "fea907e",
+  "planner": "fixed",
+  "wallets": {
+    "27xB5gydCM7LPcDuJA6oNShGTVSAeNjmi5r95uB5z2cK": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "a2bfa6b9ee3bc0d4f26c48eb068729943293616682375bd5106c31a3b0531475",
+        "summary.json": "bfc18d8f5c5ff89a400e8f81b30a41909f787fbdb3adb2b825553955d5c02e78"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "2gJeokN2e2FkA7wSrPXgzBLmMUCk6hXQgiMPEmjEafZ4": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "e928c1e54a22b1e6ba9868423ad86a49b40ddf8d24aa2e8abe74fe40fd9ce914",
+        "summary.json": "de8a97e817153ce27a76f52bdb3e3bc7e9bfc51044322a09b7bf3d64ba6f8f1a"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "2p31Fmo5A5koaMVNWppXYZqA8S6wDCUzDcrmHF6ahH2p": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "b55b5cdf5afc448258c22ea7ae7b409ce6101dacfac2234c148ee9ba0a9b8127",
+        "events.csv": "8f7e52b4bd76512846954e97487095b35de43f21f81e809512081487d892fb6b",
+        "investigations.json": "26917529b31906f7b6c35fbe0679f4acf5c28259e67141a73b0fa65959ae087b",
+        "report.html": "682dbdfb4b17c3b871be13ac2daa5f2537dd48012cb627c972fd57b1e05a12b7",
+        "summary.json": "ec2c6de1b5e062ae03ef231210dad9d7e89628e343e5f5d75111f2741aa3d4f3"
+      },
+      "discovered": 6,
+      "investigated": 6,
+      "coingecko_calls": 38
+    },
+    "3tQsMZJogTLCyJ2YLi9YLCSJ6aVNeFKyBVdh8JJhmZ9U": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "a4bab55c0b9db54ff65885b6100355bc4088a8b7b2c449f1e6a966861dc3fce5",
+        "summary.json": "b3765e23d27efcb41c6642a425957f131ab13ac81138761accb3c548f445bdb1"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "54QZw1qALypA9xq72TsKv3fSKs6dZmZozBtXc5eopVdu": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "b80ee3283d4fbcc0d8a6df7612e2cb757bf5acd808bad1def26d155ea6379370",
+        "events.csv": "8d09fb0c5c84223169cd632c64c44169d582f42740accd2e6a2937a1bdb685a6",
+        "investigations.json": "f95461a582e940f5cf5f263f44e8a1670ade84e2389dcc15e40cabd1c1e31c2d",
+        "report.html": "75bbe1675e9927c1575800b35d95221edf3743f7a22c12e435d65f2b4f28a68d",
+        "summary.json": "20abdc9bff2ec9d1e2cf8a634634b1c324ed1dfbabbb013435d86a42b15f2c73"
+      },
+      "discovered": 2,
+      "investigated": 2,
+      "coingecko_calls": 14
+    },
+    "5X6aRgy8uuff8xZk77F1XYtyiJJChpkSbkWoCZBFTgN4": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "faa8b7c83d19d935db4374d49d2a78585a36862347f2225c3587a7b1292a9aea",
+        "summary.json": "040b724c4774119a1938a4a2faf16d8c0768ca2a69b52658284960bbd598306e"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "5d59ZyLJqssR9t5aR5CUUNd8QFLP3QjZGLePoSBLGdtx": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "16fc3c1fba3698414899cedebc9b6ee6d0c670adec3dfcacf05ed475aee4454e",
+        "summary.json": "8c6f2349e1ef681e6a5a89dc69a7933ddef0b20b143cc2f00812660ba832d9cd"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "5x4pPF8hCwQmz4cKEQftxgvqqjMXhyqyVvE33rH8EY16": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "cbe58e44adb81e88479e444f5a8cfdf5f9e8323a4b4fdfe392ce96a474e6f934",
+        "summary.json": "d28bc69bf76566cd0291f4a541a7595d85ae1e3abf9bce42848ff8701b0afe2f"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "6ZhJwthNyk4Qu7Cf3ymp9TSBcp8h1ZNMdfeD7LzsQmAB": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "a72224a96aeb70c54f11a44b31070c8ea719b64c0e0e6ba108efbe964c0294d0",
+        "summary.json": "3109aae9e8c9c692898fd52ad36e2c1b3416c3c7dff277dfa7f9d3bac82be168"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "6bCFu4zFAnWUvQ12vdMRwtEH8bQVwbvEUx3AbdX7NA7V": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "99796e6d50758add05b2dd2849a1ad381f2a95fe15e6951d4dd3cee6a9e4897a",
+        "summary.json": "1e29effaa4f4fddb8a4c3592e053d79fc9147d6beb02147794f0fcb330a6fe60"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "8bXzTJq3sNkzD8T1mXVCaMvg1D3CL1heYJBgSPM8WVow": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6afda5466f4b90589453224833082cc6d08e5c40e6b1da043b1e012d345ab1da",
+        "investigations.json": "8b87bb43381141f07060a39bc45e8491a64bbd729e8b8b5e77d9cf69a5470c15",
+        "report.html": "a2dc4370f28e884c499905d692adfdae6ed2b54a54cbeb6370a7328c74db8a78",
+        "summary.json": "ccceca6a802a7a641a6bf46a5c608ceffa7e7a5d51c30f34dbbc80ea3a80f8a4",
+        "koinly/9hrjmnLrou72rEkAHfxTbwybGEw9APmJ2t56hegYpump.csv": "2eed21fef89dfd6a5aff5c416c4e9ebff0fa486f5f825c7e84be9893cb0540bb"
+      },
+      "discovered": 1,
+      "investigated": 1,
+      "coingecko_calls": 4
+    },
+    "8e9bkF9q2cZqRpLqGNgimr19mhHarW7p1yvSreTC6qg6": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "a86c365bf920ab8de23e25287100cd16313bea59c85c210bdd18065e06d2fa86",
+        "events.csv": "cecfbdb52264bb44bf9bcd20c747a38efac8a6dbd564f8f61fb3f5e0eab0a140",
+        "investigations.json": "7a539178f142a7f3d22982b22477a9c380cff7deced60852148b04fdac1f11fb",
+        "report.html": "7df323f14a60fbd75fb08f4286da292c91f5212372ca2c52542f6fd086f70262",
+        "summary.json": "f83b7ac6333c7c73c951ca91706cbe36a31bcade4cf1a7ceef72f4303797903c"
+      },
+      "discovered": 6,
+      "investigated": 6,
+      "coingecko_calls": 38
+    },
+    "8effSDFjAZEG1issx37JRCEYM5TgiBPAxgyaUBcu4ftt": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "173bbe1e357fd140fc02ef820cdd1dbd6e5c2cf66045aec083c400fcd3673b1c",
+        "summary.json": "e293ce1740bdfe9d2a6bab40ff60f006ca6adba20dcf33dcc3d58138eae625da"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "98iLzmGrhYoMGD5c2erHoJBkRWfL7iN5Hf3NE8cNJNGe": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "2a692369deecf0a0169bf6499cea9aec3a027a7c0e68bb257be5b77d6a2dbdce",
+        "events.csv": "df9b3d24074dde01ac8aa497335b37caa96379e3357f198226a9dd8f67d185d7",
+        "investigations.json": "18e2c1d07d908d5836ada72c01a14f440ffc5277019a2846a444c29083a59e5b",
+        "report.html": "e3bd9ab8a37bdd4b4981af740308c007be6a5874c30e9e0226f4ae447d3fad8b",
+        "summary.json": "346eb98494ea5a684f6b47edb0c04aa3e2fe7224d5733e5f2d34ce0ac14b1abd",
+        "koinly/3NHiicKkoc19fP5FacvLKb9cWhCTLksxaMDdCPMVoo6C.csv": "dadc1665b80dec37d57bcb59908a35593a4c0fe7876aa78acce14c3b41c546c3",
+        "koinly/AhwKDCQT2tCty7ZC3TKQWdnMH4s8FueSBCDz7VLbpump.csv": "f5015231f9d8b7ac9055f99edb435b55a5ee4a6f5539827098a307d07a8fe0d7",
+        "koinly/D2cgJCiH8kBNBm1M1uNQTSjk7h3tsJS4jWL3dPGmpsyF.csv": "1ea7f3a88845847c2fa89d56d191a2387f76e56ba03c61f1dbeaf98a7df183c1",
+        "koinly/QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M.csv": "44a581a8467eef944d5fdc0960e5a3b30839fb20ff88defc60a8af834bc67823",
+        "koinly/WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp.csv": "c162a929241aba26c7a0c432a249e9723f4b47e4087667ce2a89d4ad04dd35ab"
+      },
+      "discovered": 87,
+      "investigated": 20,
+      "coingecko_calls": 46
+    },
+    "9QcSr3CnaXh6WCoFgv77WRZh99hKUjvMPEneJpaVpJD8": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "25be7e92f75dc205c0abea72c4044e700d731a803ff891861c025861d3b15ac6",
+        "summary.json": "6bc78ebf503d0aa861e335864800c5a9b99e7ffbd8771a5a5efd1ef32da46f56"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "9eZmNfqjrUH7JBJLnSKBrqk9PYgDsrLBzCRzYz6mxL6J": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "a5a62e01d05c076d3c3c6b945d28591982f7d2405aa60b4dcaad87a9f96fd653",
+        "investigations.json": "cc82c7c1b8bfdf97ce6097f2d236c11e53e922bef88faac1865f8c24283bea58",
+        "report.html": "2b65df092ef6c4e9da1b3877f33089748976ace03e0128843bc0fa0885518a21",
+        "summary.json": "d2bea8003365ecbc29fd35e5bbacf5f19ae31052c962dc30fa4a6903350c6ffc",
+        "koinly/EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB.csv": "feafbbe79939a49830a5cb44671a6a3a36b3dc86beee659fba3dc3eb5a6918f0"
+      },
+      "discovered": 1,
+      "investigated": 1,
+      "coingecko_calls": 3
+    },
+    "9kGPGogkW5TbjVtRNBY6XbBNRguH93sjnvmURZR6qGiL": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "0460338c65f8bc09d7ce7a2ffd817f159c909f06c809284949fdac977fdafccd",
+        "investigations.json": "1c07b969e14e49e5aea876a538c2513a216a65dae0fd858965194d1c2bbeabd7",
+        "report.html": "d1ef90e56c2a3d120c5028c56b38ccb2e374645e8fa68371792c6f1f7b95dd90",
+        "summary.json": "cb60fef221b63c6140315717d88152d404ac1e8b12f3814a08e55c4824a2093a",
+        "koinly/WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp.csv": "2f1afdfe4fa07298473453fc27fb94524d7e464151cda7a40825c7e7daebb015"
+      },
+      "discovered": 2,
+      "investigated": 2,
+      "coingecko_calls": 19
+    },
+    "9z332Pxs4xaz7CdE4sYPEHu9a9qrxcUTkbvMXVo1q1Q8": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "b1bc0ecdaf3cfe6ffc84ed357ced21e8510c5f937bc734d086d862e0688862c4",
+        "events.csv": "685d1f78e2ec0ded494a51be682898db7c2c720e5bdef810648c5ec5a0e39eea",
+        "investigations.json": "427766e2ed192e072bf08aea76633391f398ae70a13eab64cce9b7501015dbbf",
+        "report.html": "c01220ecb5732119ba50d6ee0bde17b70dc2b2eefc79ab2807764203419b6c42",
+        "summary.json": "f956a72becad380d4f669f3ee66a67fc65b796cc041d1d352118e312fd6630e5",
+        "koinly/7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5.csv": "a1aecdddb2da13230d616bc8b0006ac44c004363892e39ccffaa70be679d673e",
+        "koinly/DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R.csv": "eb69ec0058ac29e543f0c0a29e34fad7028ac7c02bed5138c76194cc826b98f2",
+        "koinly/EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX.csv": "4805086868797db8343ef883f34e432cb464e6baae840c4904d47b4384789a8b"
+      },
+      "discovered": 186,
+      "investigated": 20,
+      "coingecko_calls": 54
+    },
+    "AopLsufv1Y3DCjPJvf8D3txKTU8obfveR5ST6mSEyh4u": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "2497afcbae04c0a44a4f00dd5bf21178613456c64da5cfdc0a7242a418b03fb1",
+        "summary.json": "671a2fc27fe2e4f5c5be25f8b2d23d651365f51a067f72304a519e793cc0c8ec"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "8df859d6ebc16cddbecbb404922c6e8aec0af251ecd1286ee1855f0d2670a31c",
+        "events.csv": "eedd01438cb2fc614e54e267fe2c76cc781728e7c38db7b64fbe13a5e4d89e10",
+        "investigations.json": "593afbaf7358c16cd0bc1b081fc9801ec3e4caf23dabf56373faa1d4f83491cd",
+        "report.html": "a3f9866b88f7f2404cdce255476397445653ebb91a2b1315444e2cbc65f20ece",
+        "summary.json": "b92549f39c4be5d10e431997bcc7da5168443a8165bc262901356932c1ac3b6c",
+        "koinly/9hrjmnLrou72rEkAHfxTbwybGEw9APmJ2t56hegYpump.csv": "e705f76158e372ae667368755520ee47d11c30a779edbbd3a6e70a74ebe0726f"
+      },
+      "discovered": 3,
+      "investigated": 3,
+      "coingecko_calls": 15
+    },
+    "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "9aec1b83f18261bd524700c61f66f89ca7d3c28269b15e768eb2ed4ae6e307ad",
+        "investigations.json": "c199dadb28f324f2c03804ec905ec6de43a1c0a75eb274f0f9d42624be5c10ba",
+        "report.html": "d0a77d44e11281d8d517d3fb7810d4d0f2ecdaf43dbac63cc5e80804f909fd3e",
+        "summary.json": "97dd070f797d18d8bf3b987e1970d83c0cd2c3732a50efd2748fe854895841df",
+        "koinly/9hrjmnLrou72rEkAHfxTbwybGEw9APmJ2t56hegYpump.csv": "0cbb7785b948086a2ff983401f682bcfaf6b5c6e87357a051a4bf901539f5625"
+      },
+      "discovered": 1,
+      "investigated": 1,
+      "coingecko_calls": 4
+    },
+    "CwUHN4zTn5wiEYoZjsP4FrDvAT9heDWewCTQjhgwhJqS": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "ff74c436593b948ca7a6d20159fa0465f06b6d8b37779ae2f58b98b289a1bd0c",
+        "events.csv": "96f93ae2cd3f949a295b9cff2e5a342efc4def990b9212e2d3b1a67fa8dd24da",
+        "investigations.json": "4c9e59fb9a78d51ef0ee10098a369a14ffe06ba20184c7f68f9daf3d272b2f7c",
+        "report.html": "051333ae09daa2821da81018b44759988b1c669b9d578cd5e377041a303a9471",
+        "summary.json": "b3811af2263711291ad3dc1ee93917cc0c61c5d577f5fb54f11790b4cf3d404f",
+        "koinly/7CkokA3eqB86eq6ueWPYAq6LLKaafGPy3E4B6YDopump.csv": "a0deef26e677f56e7f32360634a001e0a484bba358e123e1204e37a9124f5878",
+        "koinly/9hrjmnLrou72rEkAHfxTbwybGEw9APmJ2t56hegYpump.csv": "271f9eb589de4e4c38de8948797983e34cbcd85711f0dc9227d23705ef50d271",
+        "koinly/BdmzKT8rNZeJUEeAPZyVKvzheyr5HkkZrA15PLUsETCH.csv": "d9e5537dd56bb8edac7a018105f9ee8e60bc1af1e26f9c272eb13f4a29b375d1",
+        "koinly/Fi2iQy4bX6Kr2kQTBVmW5gj2qTjVR2hPChQZ2gmp7FKu.csv": "75cc905bb28c6f7bf87a7716f3f467435396f0c1c386f5f6ecdec9b2cbb2e4a9",
+        "koinly/GgDNf5Q53YeDavfUshNgBEczyUzozN2FPrw1QxWSDUbW.csv": "815066eb1a3cdd7aa8adeb2da5c05324c1ef3a8fcf056684325fcc72023f28bb"
+      },
+      "discovered": 11,
+      "investigated": 11,
+      "coingecko_calls": 27
+    },
+    "DRuMN2dTEwaRuKHJFgY2qKmYGd6wzevV9qo4NK14jF1w": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "919d4b6a41c3bcaf0679268d00530c42e3e03a731b7b85f611cec8d4bf1ab525",
+        "summary.json": "a244ee5173ab218210cc45e6fc519a3d04a03b2bb4c960d16b2720538938f9d8"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "Ds57hh7gpkrN5gHWvGEgUBHNorxbjwp94raJ3rbRrJk3": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "b7b88c9566a2196b9dd66b66ede13cb741dcadedc4da784d602649d527355d41",
+        "summary.json": "4092ccc050f8184833ee052b681f1dab481fbdcfbcef03659f808501bdb2a42c"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "EJa8hKLxkSBvxT5ipKPyTfAvQCoSVUP87YoicTeuZ5xp": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "48e811dd6a8d23cd9c0257b0c93d82f70f28abe77443d434caf0dd1ed25cefd6",
+        "summary.json": "b98d462f64af1836c574c9089ce8141283d8115f60d233c468ad8e91ad25423a"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "EPzqisGz8Q9s1tLrgTXp8QZfdQSGwxLLFS998mr8d4v5": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "a710792df2b64313317802215e306923a66e00dce92b7d6560ad6ecad9f4bf50",
+        "events.csv": "046f649c9d26bbb5413c4a16c8a942dcd0478b54f2d5b87bc1fc3510c8de8bda",
+        "investigations.json": "4dd477ae7dbd33e74eabf52de095efdac033b3f82d541d02f7bff5c05ae58a69",
+        "report.html": "8c532aebe5082255987bf78d746c53553a625eb676e1c5bc7e5fd7605489a57b",
+        "summary.json": "382a730939b754dac6321b60239357b3bb9d7c2ae90de488fe53a6e731a5ef4f"
+      },
+      "discovered": 2,
+      "investigated": 2,
+      "coingecko_calls": 14
+    },
+    "FJwnuAqjMY1wUPXzc68bQ9ASqQb53QHB8MCa4iTqdDoL": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "1522b6c3a08bf22b0cf689cb6c5c059059a0f1d5b8c82acb61a4f67c409e1c1f",
+        "summary.json": "be3df36816f9e754be8c4cbcaa7d22fc72a75cecb88dc446da116ca67f36ad84"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "FjZqcxKwcZB59yUhB3zx3TzS6gQURQBALBWNPQgafEeh": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "88a5d2214f7d6a2b5c53187b7b4c7dd421adb69f55705ee308fb3c467ab7f299",
+        "summary.json": "27bd83cc76ff99caa8eee05addc186105230330ce82b4febcf3e41f19f32ca6f"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "FrQu49kEhbzvgAg6FmQCN2xrSDeh28bYimrDvGjP23iH": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "b496e9c47a13165e00b07298813834929d27de0750054e09b92c0542b0a46437",
+        "events.csv": "3595c66c3b20835f7eea34759a9b3e027767070cb3527bd5550d4bbba0304790",
+        "investigations.json": "574cf061a3589fb5c1b72d9e161ab11f0fa59749e71d4b3e62485d008fc136a5",
+        "report.html": "4b838e992ed83c76b445e60f26100daea1b58077225dc602162ecd78e3fb1582",
+        "summary.json": "dda98385ddeaea1303a3264338884a82be09d637ab72eafa0a128ee4c678836d"
+      },
+      "discovered": 1,
+      "investigated": 1,
+      "coingecko_calls": 2
+    },
+    "FtWj7MLjfwSSShy84MvLuqY79864fEVJ5hrXNKEWsYbL": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "27a9fed022e793e591634d758b273e843c3e618ea2f7ab03fda27b2304dc2ab1",
+        "summary.json": "cf48dd98acd9c2392e930e5c95f9e2ed3a167dcedc8852b50dabc73ebf6ab570"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "GgbCFRHHAPv5i1fqt1D1buf8FPNA31oKrkZvXDyZymsT": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "becdd67f574a97b3a18f662349a484bd8c6b757c5df983e05ae18c2ea4d1b08d",
+        "events.csv": "c9f9254ddb175e5290df448727f8d879afce3e92c7811c6c851f7d9dab0f45ef",
+        "investigations.json": "bd3b47198cf318e3c9c0e1faa39bd58de8269608a4709992d15547b9bd0ec2e4",
+        "report.html": "3212c0f4b3a08477eadccaa3ffe55ea54ebb63f40c8ce6717406018129ef847d",
+        "summary.json": "267f33c87dadeb0f0cd5e73a6701698c169eeed761928247f208d162827c8614",
+        "koinly/ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe.csv": "8a70550dac69d3651238deb510eb23825704f95d406e3511280b45a0e75fc55e",
+        "koinly/BTbP7QckBbsEqnkynYF4BcmAz8CQAnxYsuPHbtXYpump.csv": "b5c130009f5503e400211e51ad658e5521092f9d4dc57d46a4d984d0a9579d9d",
+        "koinly/C3E2P1bUTVeuKyCvEFgKKAq5xgqsjhXug1NVLWCRpump.csv": "382198dbd724fa59c2d89d662a20a761d00863d1a634a11e3b6ac17562524c09",
+        "koinly/WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp.csv": "3e61d2f52fdbea66dd6070feed7608f17c73c1b6cf13d9b43314c12478c10f01"
+      },
+      "discovered": 10,
+      "investigated": 10,
+      "coingecko_calls": 43
+    },
+    "GknXGg8RsBa2Ka4osTGVzpTzNn5PjR7AYnFKDn66NtmC": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "7d368adbe75f1bcfe675d5d341af5146eed9d516d14c3e5b93cef7d07cc1429d",
+        "summary.json": "ab041855f3ea8ea3ff7ad9f939c7b14dcc7e68ac0881d50f30794b8423c395e7"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "HANSS3wDJauvTw9Jd7izu63hhWtMCozrydzBkKAHv7Yx": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "700aca98f31355409573f841fe45354498f8d786442002d21daf49be0b4d1c54",
+        "summary.json": "f9b95af3b16a7cd34bada4c07a39ef096be417f644f02046be0dfd2e8fa5deb1"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "HNwmr8L4saZfiXbqkvCccVYqCsadhFVVHs8jCn4sYTud": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "7d6eea1f58a547f846f6b002ba6e1fb2bfdf1006b7a3863178a3d1791300be27",
+        "summary.json": "f30b8d8b5db70769adfe8d8c82896d3687c3cacf3010be34d59422244d641525"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "HTtAfcqjdxtZSznHPNfREcphmvKaKUsqT1WjsT95dKum": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "284fdd039acbc836e004bda26449e741df91f50bb07ac5a5fb843f4ce2f3accd",
+        "investigations.json": "b5f112f0e642a23662625a2cd36775875fbe09a6d52a9636abcc71b65195191a",
+        "report.html": "799092b035d38280d05ff420efb7598eb32ec7b0a02eb35af93cae7ad7748d10",
+        "summary.json": "3fc6190c8f2983b73c6eaefcf52ee491ab27c7b9072b1c11d5f24e1797903c5e",
+        "koinly/94qLLqCr19BjKvZnpN3ga6VeTToqNfmK27mCNutxpump.csv": "3e41df5e4e4e8053043a5d989147b4366566adf058aea99d7a981378ab30f5af",
+        "koinly/BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu.csv": "0b7696e5414df5a328142ac56f9ae948b30edb527de489cacda1e1ca2f055c98"
+      },
+      "discovered": 2,
+      "investigated": 2,
+      "coingecko_calls": 4
+    },
+    "ZWcsv3EoMwyGQQAsfVxRYGTEtMsQD26FD7qcXGZEybX": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "6e26794db4f2d6f5b00b9fcb8e346ad5dfa89608d7b151cc12c87818f2c6ae9a",
+        "investigations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "report.html": "dfbe94e716fa3700a5bf7233095a26fc111aa0b668b76fab2f9222d73ecda085",
+        "summary.json": "518df623185ee7a9cac0c15e22ee5394dcbe71a30fc5d6df1e53d7e3e0a700f4"
+      },
+      "discovered": 0,
+      "investigated": 0,
+      "coingecko_calls": 2
+    },
+    "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "d95a6dfa506349eced158f2a643570e8748da8e7b77190fbad09d34b836b0b4c",
+        "events.csv": "8803eec1fd74088514149fa679f6f0b56c22a3d0f2f83f99e76a1b14767c2666",
+        "investigations.json": "0081def526b1d0cfab1c339cc37b9d775dec291c16a4c4dce9541b38e5753430",
+        "report.html": "f0f5db5b9472a5d6ca9758669f98a41a844b255ad736089eeae3c27a1572e940",
+        "summary.json": "22e7d276b3b0350daeb1279a15b69344e0a165ac0f2ad6df4e1b0104b28ba867",
+        "koinly/9YrtnnaZRXZwbps8F4pzraQ7Ym9nJcwceXmtbLCCpump.csv": "acf35563814987774c4f9e103ea77e690301d82eef2aa18061d0b1b2a49480b6"
+      },
+      "discovered": 16,
+      "investigated": 16,
+      "coingecko_calls": 18
+    },
+    "yEyQQsFFCLm37LsYv6EwSrByLqshGBRd6BwrAMfytAF": {
+      "status": "ok",
+      "files": {
+        "escalations.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "events.csv": "7e61e6ef2aa7745b1aa5a18e69f75e22554f0ea9d1d2718cb905223258de7bda",
+        "investigations.json": "867d250bb8042669f2c858632ec07f5ba75cfed7ef6404a4caf07d333d25f731",
+        "report.html": "ef2806c4854457b8c8b494a92c6072865e20369c5893da4aa01aa809dbe77830",
+        "summary.json": "45afc2f7a799e0da4f4a2aa20f27495c36ed12e277ea6d0a3c699d41af58692a",
+        "koinly/9HFUEab7sompLDPTAaTGkryMNGbtBaFMhHMVpJEBpump.csv": "c43715ab5b3898f94f1136459b1b9f2008ef43762c57d44f67fad0e3dda5fa47",
+        "koinly/FNxVZo25dGerP4Tw49f4aHg9xac5qw1FER9F7EzK9cTs.csv": "e5a118cf03badf4ec92c8aece1c9d5ad6782343164d42f74b75262e44b676d02",
+        "koinly/kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD.csv": "cc399ee8a708ad0070e7775229789a51286778753af4850e1bfa222ef3d87430"
+      },
+      "discovered": 3,
+      "investigated": 3,
+      "coingecko_calls": 22
+    }
+  }
+}
