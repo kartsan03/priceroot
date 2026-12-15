@@ -180,6 +180,7 @@ export async function verifyDailyProof(args: any = {}, deps: Dependencies = {}) 
   const sum = (key: string) => day.wallets.reduce((n: number, w: any) => n + (w[key] ?? 0), 0);
   const [priced, refused, investigated] = ['priced', 'refused', 'investigated'].map(sum);
   const fresh = (await readRunsJson(runs, 'fresh.json').catch(() => []))[0];
+  const freshPaired = fresh ? (fresh.recovered_comparison?.paired_n ?? fresh.paired_n) : null;
   const pooled = (await readRunsJson(runs, 'eval_pooled.json').catch(() => null))?.pooled;
   const arm = (a: any) => a && { median_error: a.display.median, share_more_than_20pct_off: a.display.share_gt_20, rows_more_than_20pct_off: a.over_20, trades_more_than_20pct_off: a.over_20, median_95pct_interval: a.display.interval };
   return {
@@ -190,7 +191,7 @@ export async function verifyDailyProof(args: any = {}, deps: Dependencies = {}) 
     memo: seal.memo, memo_signature: seal.signature, solscan_url: solscan(seal.signature), slot: seal.slot, sealed_at: seal.confirmed_at, fee_payer: seal.fee_payer,
     onchain,
     rows: { wallets: day.wallets.length, checked: investigated, priced, price_range: investigated - priced - refused, refused },
-    latest_fresh_run: fresh ? { day: fresh.day, rule: fresh.rule, wallets: fresh.wallets_complete, paired_rows: fresh.paired_n, paired_trades: fresh.paired_n,
+    latest_fresh_run: fresh ? { day: fresh.day, rule: fresh.rule, wallets: fresh.wallets_complete, paired_rows: freshPaired, paired_trades: freshPaired,
       median_error: `${fresh.display.paired_agent}`, hourly_close_median_error: `${fresh.display.paired_naive}`,
       wallet_list_seal: solscan(fresh.universe_seal), run_seal: solscan(fresh.run_seal) } : null,
     pooled_benchmark: pooled ? { held_out_rows: pooled.n, held_out_trades: pooled.n, wallets: pooled.wallets, transactions: pooled.transactions,

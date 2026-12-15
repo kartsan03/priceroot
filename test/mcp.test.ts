@@ -273,6 +273,11 @@ test('MCP verify_daily_proof rehashes the newest pack, checks its Solana memo, a
   assert.equal(proof.pooled_benchmark.priceroot.trades_more_than_20pct_off, pooled.agent.over_20);
   assert.equal(proof.pooled_benchmark.hourly_close.rows_more_than_20pct_off, pooled.naive.over_20);
   assert.equal(proof.latest_fresh_run.paired_rows, proof.latest_fresh_run.paired_trades);
+  assert.equal(proof.latest_fresh_run.day, '2026-12-13');
+  assert.equal(proof.latest_fresh_run.wallets, 48);
+  assert.equal(proof.latest_fresh_run.paired_rows, 408);
+  assert.equal(proof.latest_fresh_run.median_error, '0.29%');
+  assert.equal(proof.latest_fresh_run.hourly_close_median_error, '4.97%');
   assert.match(proof.pooled_benchmark.basis, /row by row \(matched wallet-event rows/); assert.doesNotMatch(proof.pooled_benchmark.basis, /trade by trade/);
   assert.match(proofTool.description, /held_out_rows, paired_rows and rows_more_than_20pct_off count rows, and transactions counts distinct signatures/);
   assert.match(proofTool.description, /held_out_trades, paired_trades and trades_more_than_20pct_off fields are deprecated aliases/);
@@ -285,6 +290,23 @@ test('MCP verify_daily_proof rehashes the newest pack, checks its Solana memo, a
   assert.equal(text(await createMcpHandler({ fetcher: forged })(tool(2, 'verify_daily_proof', { day: newest.day }))).verdict, 'mismatch');
   const offline = text(await createMcpHandler({ fetcher: (async () => { throw new Error('down'); }) as typeof fetch })(tool(3, 'verify_daily_proof', {})));
   assert.equal(offline.verdict, 'unconfirmed'); assert.equal(offline.onchain.checked, false);
+  // A recovered fresh run reports its recovered_comparison.paired_n rather than 0.
+  const { mkdtemp, cp, writeFile, rm } = await import('node:fs/promises');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const { pathToFileURL } = await import('node:url');
+  const tmpRuns = await mkdtemp(join(tmpdir(), 'pr-fresh-rec-'));
+  try {
+    await cp(new URL('../web/runs', import.meta.url), tmpRuns, { recursive: true });
+    const freshAll = JSON.parse(await readFile(join(tmpRuns, 'fresh.json'), 'utf8'));
+    const dec10 = freshAll.find((r: any) => r.day === '2026-12-10');
+    assert.equal(dec10.paired_n, 0);
+    await writeFile(join(tmpRuns, 'fresh.json'), JSON.stringify([dec10]));
+    const recProof = text(await createMcpHandler({ fetcher, runs: pathToFileURL(tmpRuns + '/') })(tool(6, 'verify_daily_proof', {})));
+    assert.equal(recProof.latest_fresh_run.day, '2026-12-10');
+    assert.equal(recProof.latest_fresh_run.paired_rows, 443);
+    assert.equal(recProof.latest_fresh_run.paired_trades, 443);
+  } finally { await rm(tmpRuns, { recursive: true, force: true }); }
   assert.equal((await handler(tool(4, 'verify_daily_proof', { day: 'yesterday' }))).error.code, -32602);
   assert.match((await handler(tool(5, 'verify_daily_proof', { day: '2020-01-01' }))).error.message, /Sealed days/);
 });

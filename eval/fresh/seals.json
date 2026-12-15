@@ -158,5 +158,65 @@
   "slot": 480267657,
   "confirmed_at": "2026-12-11T16:22:15.309Z",
   "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+ },
+ {
+  "kind": "universe",
+  "file": "../validation/2026-12-11/universe.json",
+  "sha256": "465e28092ecd183ab8d361cc58e91fc4d694122ac3865aab927456a296b36adc",
+  "memo": "unpriced:v1:universe:465e28092ecd183ab8d361cc58e91fc4d694122ac3865aab927456a296b36adc",
+  "signature": "51vZRqKH36PvaXppKwvJbVtkqGSXBy8CVhBFzD9wPY1hpvvCquiGqVCa4u211Cd9kR5uKH69S2SE9YU14HxofQP",
+  "slot": 480516342,
+  "confirmed_at": "2026-12-12T07:10:50.813Z",
+  "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+ },
+ {
+  "kind": "run",
+  "file": "../validation/2026-12-11/summary.json",
+  "sha256": "28bb66139b46c3867389f065d77829864a874cdde3c0dcb8532abb0187731403",
+  "memo": "unpriced:v1:run:28bb66139b46c3867389f065d77829864a874cdde3c0dcb8532abb0187731403",
+  "signature": "5nmv4ZUj17Ns45gnmcV9oB8tc9hjNq7aig7Ui4Z2GodLLgk2gQ8nwyZPHXNa1Xzfd7MeWmnmtLQQe6NqQA2pwGF1",
+  "slot": 480537243,
+  "confirmed_at": "2026-12-12T08:25:11.076Z",
+  "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+ },
+ {
+  "kind": "universe",
+  "file": "../validation/2026-12-12/universe.json",
+  "sha256": "d820cd7f7867562ba5f97d54b30fca9ec86edb3aeb08d6b037853cfc360a3550",
+  "memo": "unpriced:v1:universe:d820cd7f7867562ba5f97d54b30fca9ec86edb3aeb08d6b037853cfc360a3550",
+  "signature": "4fh2GH4itKTemW6eHtX3umRV8j8PXL57ivfLEhnQkX43n1YCg5CK6tBF4wHfuCD8Ggp2vKrKH9sfgbTwbBWQy81u",
+  "slot": 480919110,
+  "confirmed_at": "2026-12-13T07:10:54.648Z",
+  "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+ },
+ {
+  "kind": "run",
+  "file": "../validation/2026-12-12/summary.json",
+  "sha256": "a27034ab59193f673380f0d7cd4529e45733a0d135e6e268327c47100342aa7d",
+  "memo": "unpriced:v1:run:a27034ab59193f673380f0d7cd4529e45733a0d135e6e268327c47100342aa7d",
+  "signature": "5PB7iurMK7H1CdYESKbGyGXYm46SA6cf9B4RyAWGe2tu8AdZi8YATa1jSy56WnTkvdgS73gS4RkqZXZ3N7NeHZMH",
+  "slot": 480936277,
+  "confirmed_at": "2026-12-13T08:12:16.915Z",
+  "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+ },
+ {
+  "kind": "universe",
+  "file": "../validation/2026-12-13/universe.json",
+  "sha256": "96645a9a1ced1073e977cbcab19b28fedfff1c0e4c70a7354eed4f2532cab2db",
+  "memo": "unpriced:v1:universe:96645a9a1ced1073e977cbcab19b28fedfff1c0e4c70a7354eed4f2532cab2db",
+  "signature": "5b1VeynaGg9jSQVUF54UfLCfHnC73NboETNsx3BsnBGoBy3dASTooHia47umWpWuiCTFrUwdJQkRCvVGJpfKienT",
+  "slot": 481321328,
+  "confirmed_at": "2026-12-14T07:10:49.525Z",
+  "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
+ },
+ {
+  "kind": "run",
+  "file": "../validation/2026-12-13/summary.json",
+  "sha256": "412d29960cca46f21b0b05beabd1cc51852158dff7c4365f5c505f61c7e6a9d9",
+  "memo": "unpriced:v1:run:412d29960cca46f21b0b05beabd1cc51852158dff7c4365f5c505f61c7e6a9d9",
+  "signature": "4HrD2agiwoWizZ6ayt22wpYyA76jAyxftn5HDME2XaPEo98jQ5Uwg6omkdMv1s1w6aq9eELi9o58Rxnov1YrxLuC",
+  "slot": 481333210,
+  "confirmed_at": "2026-12-14T07:54:27.641Z",
+  "fee_payer": "EK6yHj9snddYte8WLrd1tcNgvvEfmAopcPtQMowzhRoT"
  }
 ]

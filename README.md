@@ -157,7 +157,7 @@ Every price carries an inline **Data provided by CoinGecko** (pools: GeckoTermin
 
 ## Scheduled runs & stress tests
 
-The agent runs unattended: a cron job prices the 38-wallet watchlist every day and seals the result on Solana before anyone sees it. From Dec 4 to Dec 14 it wrote 43 Memo seals from one keypair, all confirmed; every sealed pack in `eval/sched/` and validation summary in `eval/validation/` hashes to its memo (open `/app.html#/seal` or call `verify_daily_proof`). Daily 38-wallet watchlist + pre-sealed fresh runs grew to 32 under [rule 3](eval/fresh/pick_r3.py) and 48 under [rule 4](eval/fresh/pick_r4.py); full history in [docs/EVIDENCE_LEDGER.md](docs/EVIDENCE_LEDGER.md), [eval/runs/ledger.jsonl](eval/runs/ledger.jsonl), and [eval/fresh/ledger.jsonl](eval/fresh/ledger.jsonl).
+The agent ran unattended from Dec 4 to Dec 14: a cron job priced the 38-wallet watchlist each morning and sealed the result on Solana before anyone saw it (the daily crons are paused during judging so every mainnet memo matches a published pack). From Dec 4 to Dec 14 it wrote 43 Memo seals from one keypair, all confirmed; every sealed pack in `eval/sched/` and validation summary in `eval/validation/` hashes to its memo (open `/app.html#/seal` or call `verify_daily_proof`). Daily 38-wallet watchlist + pre-sealed fresh runs grew to 32 under [rule 3](eval/fresh/pick_r3.py) and 48 under [rule 4](eval/fresh/pick_r4.py); full history in [docs/EVIDENCE_LEDGER.md](docs/EVIDENCE_LEDGER.md), [eval/runs/ledger.jsonl](eval/runs/ledger.jsonl), and [eval/fresh/ledger.jsonl](eval/fresh/ledger.jsonl).
 
 | Run (data day) | Wallets | Priced / Refused / Benchmark | Seal |
 |---|---|---|---|

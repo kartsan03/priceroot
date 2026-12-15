@@ -27,8 +27,11 @@ test('fresh packer derives only ledger rows, preserves both rules per day, match
     assert.equal(display.investigated,row.investigated.toLocaleString('en-US'));
   }
   assert.equal(result.length,f.ledger.length);assert.equal(result[0].rule,'fresh-r4');
-  assert.equal(result[0].paired_n,0);
-  assert.equal(result[0].display.paired_n,'443');
+  assert.equal(result[0].day,'2026-12-13');assert.equal(result[0].wallets_complete,48);
+  assert.equal(result[0].paired_n,408);assert.equal(result[0].display.paired_n,'408');
+  const dec10=result.find((d:any)=>d.day==='2026-12-10');
+  assert.equal(dec10.paired_n,0);
+  assert.equal(dec10.display.paired_n,'443');
   assert.match(renderFresh(result), /443 rows · replayed baseline/);
   assert.deepEqual(result,await read('web/runs/fresh.json'));
   const html=renderFresh(result),values=leaves(result);

@@ -206,7 +206,7 @@ canvas.scene { position: absolute; left: 0; top: 0; display: block; image-render
 
 /* The MCP quote receipt in the bento */
 .rpc-label { margin: 14px 2px 6px; color: #626269; font: 500 11.5px/1.35 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
-#live { scroll-margin-top: 90px; }
+#live { scroll-margin-top: 195px; }
 .rpc-req { padding: 9px 12px; border-radius: 12px; background: var(--soft2); font-size: 13.5px; overflow-wrap: anywhere; }
 .rpc .receipt-fields { padding: 4px 2px 2px; }
 .quote-why { margin: 8px 2px 0; color: #55555f; font-size: 14.5px; line-height: 1.45; }
