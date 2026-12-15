@@ -63,8 +63,8 @@ Endpoint: `https://priceroot.cryptobebra.xyz/mcp` (stateless streamable HTTP JSO
 ```sh
 # Claude Code (remote)
 claude mcp add --transport http priceroot https://priceroot.cryptobebra.xyz/mcp
-# Local stdio (set COINGECKO_API_KEY for live prices)
-claude mcp add priceroot -- node src/mcp.ts
+# Local stdio, from the repo root (reads COINGECKO_API_KEY from .env for live prices)
+claude mcp add priceroot -- node --env-file-if-exists=.env src/mcp.ts
 ```
 
 Cursor / MCP JSON: `{ "mcpServers": { "priceroot": { "url": "https://priceroot.cryptobebra.xyz/mcp" } } }`
@@ -179,7 +179,7 @@ The agent ran unattended from Dec 4 to Dec 14: a cron job priced the 38-wallet w
 
 ## Local setup, limits & license
 
-Node 22.18+. Offline checks need no credentials. For live requests, copy [.env.example](.env.example) to `.env`, set server-side `COINGECKO_API_KEY` and `SOLANA_RPC_URL`, then run `npm run web` (`http://localhost:3000`) or CLI (`node src/cli.ts --wallet <addr> --from ... --to ... --out out/w`).
+Node 22.18+. Offline checks need no credentials. For live requests, copy [.env.example](.env.example) to `.env`, set server-side `COINGECKO_API_KEY` and `SOLANA_RPC_URL`, then run `npm run web` (`http://localhost:3000`) or CLI (`node --env-file=.env src/cli.ts --wallet <addr> --from YYYY-MM-DD --to YYYY-MM-DD --out out/w`).
 
 ![PriceRoot landing page with quote and swap tools](docs/img/landing.png)
 
