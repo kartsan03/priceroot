@@ -69,6 +69,14 @@ claude mcp add priceroot -- node src/mcp.ts
 
 Cursor / MCP JSON: `{ "mcpServers": { "priceroot": { "url": "https://priceroot.cryptobebra.xyz/mcp" } } }`
 
+**From a separate agent.** [examples/mcp_client.ts](examples/mcp_client.ts) runs the stock MCP TypeScript SDK client against the hosted endpoint. It holds the $829 quote, records $103.66 in a CSV, then retries the call without adding a second row. Every call returns a receipt with a new digest, so the CSV is keyed on mint and quoted second. Only this example needs the install; `package.json` keeps zero dependencies.
+
+```sh
+npm install --no-save @modelcontextprotocol/sdk@1.32.2
+node examples/mcp_client.ts
+cat out/mcp-client/valuations.csv
+```
+
 | Tool | What it does |
 |---|---|
 | `defensible_price(mint, time)` | CoinGecko trade-backed price at that second, range, or refusal with cause |

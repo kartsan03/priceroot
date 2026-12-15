@@ -41,3 +41,4 @@ import './providers.test.ts';
 import './r2-fixes.test.ts';
 import './valuation.test.ts';
 import './ledger.test.ts';
+import './mcp-client.test.ts';
