@@ -56,7 +56,7 @@ test('wallet CLI writes the HTTP retry count to its summary', async t => {
   const run = fakeNode(dir, 'cli.ts', ['--wallet', wallet, '--from', '2026-06-01', '--to', '2026-06-02', '--out', out], 2);
   assert.equal(run.status, 0, run.stderr || run.error?.message);
   const summary = JSON.parse(await readFile(join(out, 'summary.json'), 'utf8'));
-  assert.equal(summary.http_retries, 2);
+  assert.equal(summary.http_retries, 3); // Two CoinGecko retries plus the null transaction fallback.
 });
 
 test('drill injects 429 and timeout retries, exits after a flushed wallet write and resumes byte-identically', async t => {
@@ -72,7 +72,7 @@ test('drill injects 429 and timeout retries, exits after a flushed wallet write 
   await assert.rejects(readFile(join(out, 'summary.json')), { code: 'ENOENT' });
   await assert.rejects(readFile(join(out, 'summary.md')), { code: 'ENOENT' });
   const file = join(out, 'wallets', wallet + '.json'), first = await readFile(file), before = await stat(file);
-  assert.equal(JSON.parse(first.toString()).http_retries, 3);
+  assert.equal(JSON.parse(first.toString()).http_retries, 4);
   assert.equal(JSON.parse(first.toString()).eval.results.length, 1);
   assert.equal(JSON.parse(first.toString()).run.rows.length, 1);
   const readSteps = async () => (await readFile(log, 'utf8')).trimEnd().split('\n').map(line => JSON.parse(line));
@@ -80,7 +80,7 @@ test('drill injects 429 and timeout retries, exits after a flushed wallet write 
   assert.deepEqual(steps.map(s => s.step), ['start', 'cg_429', 'cg_429', 'rpc_slow', 'retry', 'wallet_written', 'stop']);
   assert.deepEqual(steps[0].argv, stopArgs);
   assert.equal(steps[0].universe_sha256, digest(await readFile(universe)));
-  assert.equal(steps[4].http_retries, 3);
+  assert.equal(steps[4].http_retries, 4);
   assert.equal(steps[6].exit_code, 75);
 
   const resumed = fakeNode(dir, 'drill.ts', args);
@@ -89,7 +89,7 @@ test('drill injects 429 and timeout retries, exits after a flushed wallet write 
   assert.equal((await stat(file)).mtimeMs, before.mtimeMs);
   const summary = await readFile(join(out, 'summary.json'));
   const parsed = JSON.parse(summary.toString());
-  assert.equal(parsed.http_retries, 3);
+  assert.equal(parsed.http_retries, 6);
   assert.deepEqual(parsed.wallets.map(w => w.status), ['complete', 'complete']);
   assert.deepEqual(parsed.wallets.map(w => w.heldout_n), [1, 1]);
   const completed = await readSteps();
@@ -98,7 +98,7 @@ test('drill injects 429 and timeout retries, exits after a flushed wallet write 
   assert.equal(completed[steps.length + 1].wallets_reused, 1);
   assert.equal(completed[steps.length + 1].wallets_to_run, 1);
   assert.deepEqual(completed.at(-1), { at: completed.at(-1).at, step: 'summary', sha256: digest(summary),
-    http_retries: 3, duplicate_event_ids: 0 });
+    http_retries: 6, duplicate_event_ids: 0 });
   assert.ok(completed.every(s => new Date(s.at).toISOString() === s.at));
   const statuses = (await readFile(join(record, 'index.jsonl'), 'utf8')).trim().split('\n').map(line => JSON.parse(line).status);
   assert.equal(statuses.filter(status => status === 429).length, 2);

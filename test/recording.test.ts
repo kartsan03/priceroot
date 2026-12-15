@@ -59,7 +59,7 @@ test('CG and RPC pacing use independently configurable minimum intervals', async
   let now = 0; const starts: number[] = [];
   const http = new HttpClient({ cacheDir: await temp(t), now: () => now, sleep: async ms => { now += ms; },
     fetch: async () => { starts.push(now); return json({ result: null }); } });
-  await http.cg('/a'); await http.cg('/b'); await http.rpc('a'); await http.rpc('b');
+  await http.cg('/a'); await http.cg('/b'); await http.rpc('a', 'getAccountInfo'); await http.rpc('b', 'getAccountInfo');
   assert.deepEqual(starts, [0, 400, 400, 1100]);
   env(t, 'CG_MIN_INTERVAL_MS', '-1'); assert.throws(() => new HttpClient(), /Invalid CG_MIN_INTERVAL_MS/);
 });

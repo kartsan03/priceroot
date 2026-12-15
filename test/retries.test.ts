@@ -11,17 +11,20 @@ async function temporary(t:any) {
   t.after(()=>rm(dir,{recursive:true,force:true}));return dir;
 }
 test('HTTP retry counters count actual retried CG and RPC requests, excluding first attempts, caches and other clients',async t=>{
-  env(t,'COINGECKO_API_KEY');env(t,'SOLANA_RPC_URL','https://rpc.invalid');
+  env(t,'COINGECKO_API_KEY');const primary=env(t,'SOLANA_RPC_URL','https://rpc.invalid');
   const cacheDir=await temporary(t);let now=0,calls=0;
-  const http=new HttpClient({cacheDir,now:()=>now,sleep:async ms=>{now+=ms;},fetch:async()=>{
-    calls++;if(calls===1)return json({},429);if(calls===2)return json({},503);if(calls===3||calls===6)throw new Error('dropped');
+  const endpoints: string[]=[];
+  const http=new HttpClient({cacheDir,now:()=>now,sleep:async ms=>{now+=ms;},fetch:async(url,init)=>{
+    if(init?.method==='POST')endpoints.push(String(url));
+    calls++;if(calls===1)return json({},429);if(calls===2)return json({},503);if(calls===3)throw new Error('dropped');
     if(calls===5)return json({},500);return json({result:{ok:true}});
   }});
   assert.equal(http.retries,0);await http.cg('/retry');assert.equal(http.retries,3);assert.equal(http.calls,4);
-  await http.rpc('signature');assert.equal(http.retries,5);assert.equal(calls,7);assert.equal(http.calls,4);
-  await http.cg('/retry');assert.equal(http.retries,5);assert.equal(calls,7);
+  assert.deepEqual(await http.rpc('signature'),{result:{ok:true}});assert.equal(http.retries,4);assert.equal(calls,6);assert.equal(http.calls,4);
+  assert.deepEqual(endpoints,[primary,'https://api.mainnet-beta.solana.com']);
+  await http.cg('/retry');await http.rpc('signature');assert.equal(http.retries,4);assert.equal(calls,6);
   const warm=new HttpClient({cacheDir,now:()=>now,fetch:async()=>{throw new Error('Must hit cache');}});
-  await warm.cg('/retry');assert.equal(warm.retries,0);assert.equal(warm.calls,0);assert.equal(http.retries,5);
+  await warm.cg('/retry');assert.equal(warm.retries,0);assert.equal(warm.calls,0);assert.equal(http.retries,4);
 });
 test('HTTP exhausted retries, non-retryable errors and call caps retain existing behavior and count only attempts made',async t=>{
   env(t,'COINGECKO_API_KEY');const dir=await temporary(t);

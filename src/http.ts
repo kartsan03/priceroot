@@ -2,6 +2,7 @@ import { createHash, randomUUID } from 'node:crypto';
 import { appendFile, mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import type { Evidence } from './types.ts';
+import { PUBLIC_RPC } from './recover.ts';
 
 export const CG_BASE = 'https://pro-api.coingecko.com/api/v3';
 export class CallCapError extends Error {
@@ -14,14 +15,88 @@ export class HttpError extends Error {
   status: number;
   constructor(status: number) { super(`Upstream request failed (HTTP ${status})`); this.status = status; }
 }
+export class RpcResponseError extends Error {
+  constructor() { super('Solana RPC returned an error'); }
+}
 
 // Used at every persistence/output boundary. Upstream error bodies are never surfaced.
 export function redact(text: string): string {
-  const secrets = [process.env.COINGECKO_API_KEY, process.env.SOLANA_RPC_URL, process.env.OPENAI_API_KEY];
+  const secrets = [process.env.COINGECKO_API_KEY, process.env.SOLANA_RPC_URL?.trim(), process.env.OPENAI_API_KEY];
   for (const secret of secrets) {
     if (secret) text = text.split(secret).join('[redacted]').split(encodeURIComponent(secret)).join('[redacted]');
   }
   return text.replace(/([?&](?:api[_-]?key|key|token|access_token)=)[^&\s"<>]*/gi, '$1[redacted]');
+}
+
+function rpcEndpoints(rpcUrl?: string): string[] {
+  if (rpcUrl !== undefined) return [rpcUrl];
+  const primary = process.env.SOLANA_RPC_URL?.trim() ?? '';
+  const url = URL.parse(primary);
+  if (url) url.hash = '';
+  return url?.protocol === 'https:' && url.href !== `${PUBLIC_RPC}/` ? [primary, PUBLIC_RPC] : [PUBLIC_RPC];
+}
+
+function redactRpcPayload(payload: any, endpoints: string[]) {
+  const json = JSON.stringify(payload);
+  const secrets = endpoints.flatMap(endpoint => {
+    const url = URL.parse(endpoint);
+    return url ? [endpoint, url.href, url.host, url.hostname, url.username, url.password,
+      ...url.pathname.split('/'), ...url.searchParams.values()] : [];
+  }).filter(secret => secret.length >= 4 && json.includes(JSON.stringify(secret).slice(1, -1)));
+  if (!secrets.length) return payload;
+  // Only rewrite JSON strings, including keys, so a credential cannot change the JSON syntax.
+  return JSON.parse(json.replace(/"(?:[^"\\]|\\.)*"/g, quoted => {
+    let value = JSON.parse(quoted);
+    for (const secret of secrets) value = value.replaceAll(secret, '[redacted]');
+    return JSON.stringify(value);
+  }));
+}
+
+type RpcBody = { jsonrpc: '2.0'; id: number; method: string; params: unknown[] };
+type RpcOptions = { timeoutMs: number; fetchImpl?: typeof fetch; rpcUrl?: string; acceptJson?: boolean;
+  beforeAttempt?: (index: number) => Promise<void>;
+  recordAttempt?: (status: number, data: any) => Promise<void> };
+
+export async function postRpc(body: RpcBody, { timeoutMs, fetchImpl = fetch, rpcUrl, acceptJson, beforeAttempt, recordAttempt }: RpcOptions) {
+  const endpoints = rpcEndpoints(rpcUrl);
+  const request = JSON.stringify(body);
+  const headers: Record<string, string> = { 'content-type': 'application/json' };
+  if (acceptJson) headers.accept = 'application/json';
+  let failure: Error | undefined;
+  for (const [index, endpoint] of endpoints.entries()) {
+    const hasFallback = index < endpoints.length - 1;
+    await beforeAttempt?.(index);
+    let response: Response;
+    try {
+      response = await fetchImpl(endpoint, { method: 'POST', headers, redirect: 'error', body: request,
+        signal: AbortSignal.timeout(hasFallback ? Math.min(timeoutMs, 6000) : timeoutMs) });
+    } catch {
+      failure = new Error('Upstream connection failed');
+      await recordAttempt?.(0, null);
+      continue;
+    }
+    if (!response.ok) {
+      failure = new HttpError(response.status);
+      await recordAttempt?.(response.status, null);
+      continue;
+    }
+    let data: any;
+    try { data = await response.json(); } catch {
+      failure = new Error('Upstream returned invalid JSON');
+      await recordAttempt?.(response.status, null);
+      continue;
+    }
+    if (data?.error) {
+      failure = new RpcResponseError();
+      await recordAttempt?.(response.status, { error: { message: failure.message } });
+      continue;
+    }
+    const safe = redactRpcPayload(data, endpoints);
+    await recordAttempt?.(response.status, safe);
+    if (hasFallback && body.method === 'getTransaction' && data?.result === null) continue;
+    return safe;
+  }
+  throw failure;
 }
 
 export function cgUrl(path: string, params: Query = {}): string {
@@ -77,17 +152,27 @@ export class HttpClient {
 
   async cg(path: string, params: Query = {}, ttlMs = 3_600_000): Promise<any> {
     const url = cgUrl(path, params);
-    return this.request('cg', url, url, undefined, ttlMs);
+    return this.request('cg', url, ttlMs, () => this.requestCg(url));
   }
 
   async rpc(signature: string, method: 'getTransaction' | 'getAccountInfo' = 'getTransaction'): Promise<any> {
-    const url = this.rpcUrl ?? process.env.SOLANA_RPC_URL;
-    if (!url || new URL(url).protocol !== 'https:') throw new Error('Set SOLANA_RPC_URL to an HTTPS RPC endpoint');
-    const body = JSON.stringify({ jsonrpc: '2.0', id: 1, method, params: [signature, { encoding: 'jsonParsed', commitment: 'confirmed',
+    const body: RpcBody = { jsonrpc: '2.0', id: 1, method, params: [signature, { encoding: 'jsonParsed', commitment: 'confirmed',
       ...(method === 'getTransaction' ? { maxSupportedTransactionVersion: 1 } : {}),
-    }] });
+    }] };
     // RPC endpoints often have credentials in their path. Only public method/params identify the cache.
-    return this.request('rpc', url, `solana:${method}:jsonParsed:${method === 'getTransaction' ? 'v1:' : ''}${signature}`, body, 86_400_000);
+    const identity = `solana:${method}:jsonParsed:${method === 'getTransaction' ? 'v1:' : ''}${signature}`;
+    return this.request('rpc', identity, 86_400_000, () => postRpc(body, {
+      timeoutMs: 30_000, rpcUrl: this.rpcUrl, acceptJson: true, fetchImpl: this.fetcher,
+      beforeAttempt: async index => {
+        await this.pace('rpc');
+        if (index > 0) this.retries++;
+      },
+      recordAttempt: async (status, data) => {
+        const fetchedAt = new Date(this.now()).toISOString();
+        await this.record('rpc', identity, status, data, fetchedAt);
+        if (status !== 0) this.evidence.set(identity, { url: identity, fetched_at: fetchedAt });
+      },
+    }));
   }
 
   private async pace(lane: 'cg' | 'rpc'): Promise<void> {
@@ -112,7 +197,7 @@ export class HttpClient {
     await appendFile(join(this.recordDir, 'index.jsonl'), JSON.stringify({ key, file, status, fetched_at: fetchedAt }) + '\n', { mode: 0o600 });
   }
 
-  private async request(lane: 'cg' | 'rpc', url: string, identity: string, body: string | undefined, ttl: number): Promise<any> {
+  private async request(lane: 'cg' | 'rpc', identity: string, ttl: number, load: () => Promise<any>): Promise<any> {
     const file = join(this.cacheDir, createHash('sha256').update(identity).digest('hex') + '.json');
     let cached: any;
     try {
@@ -120,27 +205,40 @@ export class HttpClient {
     } catch { /* Missing, malformed or expired caches are fetched again. */ }
     if (cached && this.now() - cached.savedAt < ttl && cached.savedAt <= this.now()) {
       // Include cache hits so the recording is self-contained even with a warm live cache.
-      await this.record(lane, identity, 200, cached.data, new Date(cached.savedAt).toISOString());
+      const data = lane === 'rpc' ? redactRpcPayload(cached.data, rpcEndpoints(this.rpcUrl)) : cached.data;
+      await this.record(lane, identity, 200, data, new Date(cached.savedAt).toISOString());
       this.evidence.set(identity, { url: identity, fetched_at: new Date(cached.savedAt).toISOString() });
-      return cached.data;
+      return data;
     }
+    const data = await load();
+    const safe = redact(JSON.stringify(data));
+    // A null RPC result can be transient; never persist it.
+    if (!(lane === 'rpc' && data.result === null)) {
+      await mkdir(this.cacheDir, { recursive: true });
+      const temp = file + '.' + randomUUID() + '.tmp';
+      try {
+        await writeFile(temp, `{"savedAt":${this.now()},"data":${safe}}`, { mode: 0o600 });
+        await rename(temp, file);
+      } finally { await rm(temp, { force: true }); }
+    }
+    return JSON.parse(safe);
+  }
+
+  private async requestCg(url: string): Promise<any> {
     for (let attempt = 0; attempt < 4; attempt++) {
-      await this.pace(lane);
-      if (lane === 'cg' && this.calls >= this.callCap) throw new CallCapError();
-      const headers: Record<string, string> = { accept: 'application/json' };
-      if (lane === 'cg') {
-        const key = process.env.COINGECKO_API_KEY;
-        if (!key) throw new NoApiKeyError();
-        headers['x-cg-pro-api-key'] = key;
-        this.calls++;
-      } else headers['content-type'] = 'application/json';
+      await this.pace('cg');
+      if (this.calls >= this.callCap) throw new CallCapError();
+      const key = process.env.COINGECKO_API_KEY;
+      if (!key) throw new NoApiKeyError();
+      const headers = { accept: 'application/json', 'x-cg-pro-api-key': key };
+      this.calls++;
       if (attempt > 0) this.retries++;
       let response: Response;
       try {
-        response = await this.fetcher(url, { method: body ? 'POST' : 'GET', headers, body,
+        response = await this.fetcher(url, { method: 'GET', headers,
           redirect: 'error', signal: AbortSignal.timeout(30_000) });
       } catch {
-        await this.record(lane, identity, 0, null, new Date(this.now()).toISOString());
+        await this.record('cg', url, 0, null, new Date(this.now()).toISOString());
         if (attempt < 3) { await this.sleep(1000 * 2 ** attempt); continue; } // dropped connection or timeout: retry
         throw new Error('Upstream connection failed');
       }
@@ -148,28 +246,17 @@ export class HttpClient {
       let data: any, validJson = true;
       const raw = await response.text();
       try { data = JSON.parse(raw); } catch { data = raw; validJson = false; }
-      await this.record(lane, identity, response.status, data, fetchedAt);
+      await this.record('cg', url, response.status, data, fetchedAt);
       if ((response.status === 408 || response.status === 429 || response.status >= 500) && attempt < 3) {
         const retry = response.headers.get('retry-after');
         const delay = retry ? (Number.isFinite(Number(retry)) ? Number(retry) * 1000 : Date.parse(retry) - this.now()) : 0;
         await this.sleep(Math.min(30_000, Math.max(1000 * 2 ** attempt, delay || 0)));
         continue;
       }
-      this.evidence.set(identity, { url: identity, fetched_at: fetchedAt });
+      this.evidence.set(url, { url, fetched_at: fetchedAt });
       if (!response.ok) throw new HttpError(response.status);
       if (!validJson) throw new Error('Upstream returned invalid JSON');
-      if (lane === 'rpc' && data.error) throw new Error('Solana RPC returned an error');
-      const safe = redact(JSON.stringify(data));
-      // A null RPC result can be transient; never persist it.
-      if (!(lane === 'rpc' && data.result === null)) {
-        await mkdir(this.cacheDir, { recursive: true });
-        const temp = file + '.' + randomUUID() + '.tmp';
-        try {
-          await writeFile(temp, `{"savedAt":${this.now()},"data":${safe}}`, { mode: 0o600 });
-          await rename(temp, file);
-        } finally { await rm(temp, { force: true }); }
-      }
-      return JSON.parse(safe);
+      return data;
     }
     throw new Error('Request retry limit reached');
   }

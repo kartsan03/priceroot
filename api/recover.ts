@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os';
 import { ask } from '../src/ask.ts';
 import { HttpClient, redact, type DataClient } from '../src/http.ts';
 import { envNumber } from '../src/cli.ts';
-import { fromAsk, fromCase, parseSignature, PUBLIC_RPC } from '../src/recover.ts';
+import { fromAsk, fromCase, parseSignature } from '../src/recover.ts';
 
 // POST {text}: one pasted Solana transaction signature (or explorer link) priced by the same engine as /api/ask.
 // The server's CoinGecko key prices it live; the transaction itself comes from SOLANA_RPC_URL or the public mainnet RPC.
@@ -43,7 +43,7 @@ const REPLAYED = 'replayed the verified recorded evidence for this transaction i
 // Live attempts are bounded: 8 s for a signature with a recorded fallback, 18 s for any other signature.
 export function createRecoverer(deps: Deps = {}) {
   const investigate = deps.investigate ?? ask;
-  const client = deps.client ?? ((callCap?: number) => new HttpClient({ rpcUrl: process.env.SOLANA_RPC_URL || PUBLIC_RPC,
+  const client = deps.client ?? ((callCap?: number) => new HttpClient({
     callCap: Math.min(envNumber('RECOVER_CALL_CAP', 60), callCap ?? Infinity), cacheDir: process.env.VERCEL ? join(tmpdir(), 'missing-price-cache') : 'data/cache' }));
   const live = deps.live ?? (() => Boolean(process.env.COINGECKO_API_KEY));
   const now = deps.now ?? Date.now, concurrent = deps.concurrent ?? 2;

@@ -7,11 +7,14 @@ import type { IncomingMessage, ServerResponse } from 'node:http';
 import { SEAL_PAYER, createHandler, sealRequest } from '../api/seal-rpc.ts';
 import { verifyReceipt } from '../web/receipt.js';
 import { changeOneDigit, changeReceiptDigit } from '../web/shell.js';
+import { env } from './helpers.ts';
 
 const sig = '4Db4VfqgZZX38tZBvDiXhybR9rSEM7v9cfqvE43CvmowaheyX3K5uptktaiVBGdwGBqkAj9oGN8Emh6QdGS3KF8j';
 const txConfig = { encoding: 'jsonParsed', maxSupportedTransactionVersion: 1, commitment: 'confirmed' };
 const call = (method: string, params: unknown[]) => ({ jsonrpc: '2.0', id: 7, method, params });
 const tx = (payer: string) => ({ meta: { err: null }, transaction: { message: { accountKeys: [{ pubkey: payer, signer: true }], instructions: [] } } });
+const PUBLIC_RPC = 'https://api.mainnet-beta.solana.com';
+const PRIMARY_RPC = 'https://rpc.example/?api-key=SECRET';
 
 async function post(handler: ReturnType<typeof createHandler>, body: unknown) {
   const req = Object.assign(Readable.from([typeof body === 'string' ? body : JSON.stringify(body)]), { method: 'POST' });
@@ -58,6 +61,58 @@ test('the relay forwards to the server RPC, passes only seal-account transaction
   const failed = await post(handler, call('getTransaction', [sig, txConfig]));
   assert.equal(failed.code, 502); assert.ok(!failed.text.includes('secret-path-key'));
   assert.equal((await post(handler, '{bad json')).code, 400);
+});
+
+test('the seal relay uses one RPC at the configured or public timeout', async t => {
+  env(t, 'SOLANA_RPC_URL', '');
+  delete process.env.SOLANA_RPC_URL;
+  const timeout = t.mock.method(AbortSignal, 'timeout', () => new AbortController().signal);
+  const fetcher = t.mock.fn<typeof fetch>(async () => Response.json({ result: tx(SEAL_PAYER) }));
+  const handler = createHandler(fetcher);
+  assert.equal((await post(handler, call('getTransaction', [sig, txConfig]))).code, 200);
+  process.env.SOLANA_RPC_URL = `  ${PRIMARY_RPC}  `;
+  assert.equal((await post(handler, call('getTransaction', [sig, txConfig]))).code, 200);
+  assert.deepEqual(fetcher.mock.calls.map(call => call.arguments[0]), [PUBLIC_RPC, PRIMARY_RPC]);
+  assert.deepEqual(timeout.mock.calls.map(call => call.arguments[0]), [20_000, 6000]);
+});
+
+test('the seal relay falls back on transport, HTTP, JSON, RPC and null transaction failures', async t => {
+  env(t, 'SOLANA_RPC_URL', PRIMARY_RPC);
+  const timeout = t.mock.method(AbortSignal, 'timeout', () => new AbortController().signal);
+  for (const fail of [
+    () => { throw new Error(PRIMARY_RPC); },
+    () => new Response(null, { status: 429 }),
+    () => new Response('invalid JSON'),
+    () => Response.json({ error: { message: PRIMARY_RPC } }),
+    () => Response.json({ result: null }),
+  ]) {
+    const fetcher = t.mock.fn<typeof fetch>(async url => url === PRIMARY_RPC ? fail() : Response.json({ result: tx(SEAL_PAYER) }));
+    const result = await post(createHandler(fetcher), call('getTransaction', [sig, txConfig]));
+    assert.equal(result.code, 200);
+    assert.deepEqual(result.body.result, tx(SEAL_PAYER));
+    assert.deepEqual(fetcher.mock.calls.map(call => call.arguments[0]), [PRIMARY_RPC, PUBLIC_RPC]);
+    assert.equal(fetcher.mock.calls[0].arguments[1]?.body, fetcher.mock.calls[1].arguments[1]?.body);
+  }
+  assert.deepEqual(timeout.mock.calls.map(call => call.arguments[0]), [6000, 20_000, 6000, 20_000, 6000, 20_000, 6000, 20_000, 6000, 20_000]);
+});
+
+test('the seal relay strips RPC credentials from reflected results and keeps the existing 502', async t => {
+  env(t, 'SOLANA_RPC_URL', PRIMARY_RPC);
+  const transaction = tx(SEAL_PAYER);
+  const fetcher: typeof fetch = async () => Response.json({ result: {
+    ...transaction, meta: { ...transaction.meta, logMessages: [`${PRIMARY_RPC} SECRET`] },
+  } });
+  const success = await post(createHandler(fetcher), call('getTransaction', [sig, txConfig]));
+  assert.equal(success.code, 200);
+  assert.deepEqual(success.body.result.meta.logMessages, ['[redacted] [redacted]']);
+  const fail: typeof fetch = async url => {
+    if (url === PRIMARY_RPC) throw new Error(PRIMARY_RPC);
+    return Response.json({ error: { message: `SECRET at ${url}` } });
+  };
+  const failure = await post(createHandler(fail), call('getTransaction', [sig, txConfig]));
+  assert.equal(failure.code, 502);
+  assert.deepEqual(failure.body.error, { code: -32000, message: 'RPC unavailable' });
+  assert.doesNotMatch(failure.text, /SECRET|rpc\.example|mainnet-beta/);
 });
 
 test('tamper panel compares the daily pack bytes with the original published digest', async () => {

@@ -9,7 +9,7 @@ import { pathToFileURL } from 'node:url';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { envNumber } from './cli.ts';
-import { CallCapError, HttpClient, NoApiKeyError, redact } from './http.ts';
+import { CallCapError, HttpClient, HttpError, NoApiKeyError, postRpc, redact, RpcResponseError } from './http.ts';
 import type { DataClient } from './http.ts';
 import { FixtureMiss } from './fixtures.ts';
 import { preCoverage } from './causes.ts';
@@ -20,7 +20,7 @@ import { resolveTier } from './tiers.ts';
 import { createDataTools } from './tools/index.ts';
 import { TOKEN_2022 } from './tools/forensics.ts';
 import { solscan } from './types.ts';
-import { parseSignature, PUBLIC_RPC } from './recover.ts';
+import { parseSignature } from './recover.ts';
 import { createRecoverer, recordedCases } from '../api/recover.ts';
 import { caseKoinlyCsv } from '../web/case.js';
 import { memoText, verifySeal } from '../web/seal.js';
@@ -154,14 +154,17 @@ export const proofTool = { name: 'verify_daily_proof', title: 'Verify the daily 
 const runsDir = new URL('../web/runs/', import.meta.url);
 const readRunsJson = async (runs: URL, name: string) => JSON.parse(await readFile(new URL(name, runs), 'utf8'));
 async function readMemo(seal: any, computed: string, deps: Dependencies) {
+  const missing = { checked: false, reason: 'Solana RPC did not return the transaction; open the Solscan link instead.' };
   try {
-    const response = await (deps.fetcher ?? fetch)(deps.rpcUrl?.() ?? (process.env.SOLANA_RPC_URL || PUBLIC_RPC), { method: 'POST',
-      headers: { 'content-type': 'application/json' }, redirect: 'error', signal: AbortSignal.timeout(4_000),
-      body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'getTransaction', params: [seal.signature, { encoding: 'jsonParsed', maxSupportedTransactionVersion: 0, commitment: 'confirmed' }] }) });
-    const data = response.ok ? await response.json() : null;
-    if (!data?.result) return { checked: false, reason: 'Solana RPC did not return the transaction; open the Solscan link instead.' };
+    const data = await postRpc({ jsonrpc: '2.0', id: 1, method: 'getTransaction',
+      params: [seal.signature, { encoding: 'jsonParsed', maxSupportedTransactionVersion: 0, commitment: 'confirmed' }] },
+    { timeoutMs: 4_000, fetchImpl: deps.fetcher, rpcUrl: deps.rpcUrl?.() });
+    if (!data?.result) return missing;
     return { checked: true, memo_matches: verifySeal(data, { ...seal, sha256: computed }) };
-  } catch { return { checked: false, reason: 'Solana RPC unavailable; open the Solscan link instead.' }; }
+  } catch (error) {
+    if (error instanceof HttpError || error instanceof RpcResponseError) return missing;
+    return { checked: false, reason: 'Solana RPC unavailable; open the Solscan link instead.' };
+  }
 }
 export async function verifyDailyProof(args: any = {}, deps: Dependencies = {}) {
   if (args === undefined || args === null) args = {};

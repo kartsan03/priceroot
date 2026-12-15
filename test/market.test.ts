@@ -139,14 +139,21 @@ test('exact trade still derives missing USD leg prices, skips anomalies and matc
   assert.equal(exactTrade(event, [trade('match', { tx_hash: event.tx_hash, price_to_in_usd: null })])?.price_usd, 2);
   assert.equal(exactTrade(event, [trade('bad', { tx_hash: event.tx_hash, is_anomalous: true })]), null);
 });
-test('live client still requests version 1 RPC, retries connections, and never caches null transactions', async t => {
-  env(t, 'SOLANA_RPC_URL', 'https://rpc.invalid/private'); let attempts = 0;
-  const http = new HttpClient({ cacheDir: await temp(t), sleep: async () => {}, fetch: async (_url, init) => {
-    attempts++; if (attempts === 1) throw new TypeError('dropped');
+test('live client requests version 1 RPC at both endpoints and never caches null transactions', async t => {
+  const primary = env(t, 'SOLANA_RPC_URL', 'https://rpc.invalid/private');
+  const fallback = 'https://api.mainnet-beta.solana.com';
+  const attempts: string[] = [];
+  const timeout = t.mock.method(AbortSignal, 'timeout', () => new AbortController().signal);
+  const http = new HttpClient({ cacheDir: await temp(t), sleep: async () => {}, fetch: async (url, init) => {
+    attempts.push(String(url));
     assert.equal(JSON.parse(String(init?.body)).params[1].maxSupportedTransactionVersion, 1);
+    if (attempts.length === 1) throw new TypeError('dropped');
     return json({ result: null });
   } });
-  await http.rpc('Sig'); await http.rpc('Sig'); assert.equal(attempts, 3);
+  assert.deepEqual(await http.rpc('Sig'), { result: null });
+  assert.deepEqual(await http.rpc('Sig'), { result: null });
+  assert.deepEqual(attempts, [primary, fallback, primary, fallback]);
+  assert.deepEqual(timeout.mock.calls.map(call => call.arguments[0]), [6000, 30_000, 6000, 30_000]);
 });
 test('prior contact remains bounded by fetched history and cannot assert ownership', async () => {
   const result = await prior_contact(wallet, 'Sender', time, [transfer('old', { block_timestamp: '2026-05-01T00:00:00Z' }), transfer()], { from: '2026-01-01', to: '2026-07-01', complete: true });

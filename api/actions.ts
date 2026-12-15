@@ -1,5 +1,6 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { readFile } from 'node:fs/promises';
+import { postRpc } from '../src/http.ts';
 import { base58Decode, memoMessage } from '../src/seal.ts';
 
 // Solana Action (Blink) that lets any wallet co-sign a sealed PriceRoot pack: the wallet signs a Memo transaction
@@ -47,17 +48,16 @@ function origin(req: IncomingMessage) {
 type Deps = { packs?: () => Promise<Pack[]>; fetcher?: typeof fetch; upstream?: () => string; perMinute?: number; now?: () => number };
 export function createHandler(deps: Deps = {}) {
   const packs = deps.packs ?? (() => sealedPacks()), fetcher = deps.fetcher ?? fetch, now = deps.now ?? Date.now, perMinute = deps.perMinute ?? 20;
-  const upstream = deps.upstream ?? (() => process.env.SOLANA_RPC_URL || 'https://api.mainnet-beta.solana.com');
   const hits = new Map<string, number[]>();
   const send = (res: ServerResponse, status: number, body: unknown, extra: Record<string, string> = {}) => {
     res.writeHead(status, { ...ACTION_HEADERS, 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...extra });
     res.end(body === undefined ? undefined : JSON.stringify(body));
   };
   async function blockhash() {
-    const response = await fetcher(upstream(), { method: 'POST', headers: { 'content-type': 'application/json' }, redirect: 'error',
-      body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'getLatestBlockhash', params: [{ commitment: 'confirmed' }] }), signal: AbortSignal.timeout(10_000) });
-    const hash = (await response.json())?.result?.value?.blockhash;
-    if (!response.ok || typeof hash !== 'string') throw new Error('No blockhash');
+    const data = await postRpc({ jsonrpc: '2.0', id: 1, method: 'getLatestBlockhash', params: [{ commitment: 'confirmed' }] },
+      { timeoutMs: 10_000, fetchImpl: fetcher, rpcUrl: deps.upstream?.() });
+    const hash = data?.result?.value?.blockhash;
+    if (typeof hash !== 'string') throw new Error('No blockhash');
     return hash;
   }
   return async (req: IncomingMessage & { body?: any }, res: ServerResponse) => {

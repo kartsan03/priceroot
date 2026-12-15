@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from 'node:http';
-import { redact } from '../src/http.ts';
+import { postRpc, redact } from '../src/http.ts';
 
 // Read-only relay for the page's seal checks. Some networks get 403 from the public RPC when a browser sends an
 // Origin header, so the page asks this function instead. Two methods only, seal-shaped parameters only, and a
@@ -27,7 +27,7 @@ export function sealResult(method: string, result: any) {
   return (typeof payer === 'string' ? payer : payer?.pubkey) === SEAL_PAYER ? result : null;
 }
 
-export function createHandler(fetcher: typeof fetch = fetch, upstream = () => process.env.SOLANA_RPC_URL || 'https://api.mainnet-beta.solana.com') {
+export function createHandler(fetcher: typeof fetch = fetch, upstream?: () => string) {
   return async (req: IncomingMessage & { body?: any }, res: ServerResponse) => {
     if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); res.writeHead(405).end(); return; }
     let body = req.body;
@@ -49,10 +49,9 @@ export function createHandler(fetcher: typeof fetch = fetch, upstream = () => pr
     const id = typeof message?.id === 'number' || typeof message?.id === 'string' ? message.id : null;
     if (!request) { send(400, { jsonrpc: '2.0', id, error: { code: -32602, message: 'Only seal reads are relayed' } }); return; }
     try {
-      const response = await fetcher(upstream(), { method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ jsonrpc: '2.0', id: 1, ...request }), signal: AbortSignal.timeout(20_000) });
-      const data: any = response.ok ? await response.json() : null;
-      if (!data || data.error) { send(502, { jsonrpc: '2.0', id, error: { code: -32000, message: 'RPC unavailable' } }); return; }
+      const data = await postRpc({ jsonrpc: '2.0', id: 1, ...request },
+        { timeoutMs: 20_000, fetchImpl: fetcher, rpcUrl: upstream?.() });
+      if (!data) { send(502, { jsonrpc: '2.0', id, error: { code: -32000, message: 'RPC unavailable' } }); return; }
       send(200, { jsonrpc: '2.0', id, result: sealResult(request.method, data.result) });
     } catch {
       send(502, { jsonrpc: '2.0', id, error: { code: -32000, message: 'RPC unavailable' } });
